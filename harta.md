@@ -110,7 +110,7 @@
       * 의역 : 그의 나무를 내가 빼앗는다.
     * yha nayane yha. nayaya.
       * 직역 : 나를 내가 나에게 주다. 내가 (그 상황을) 되돌리다
-      * 의역 : 내가 범죄를 저지르다.
+      * 의역 : Yha nayane yha. Nayaya : 나 자신에 대한 자유를 잃을 짓을 하다, 내가 범죄를 저지르다.
 * **ron** : 끼워넣다, 사이에 배치하다
   * 활용법
     * [O] [S]ron ~ : ~에 끼워넣다, 박다, 찌르다
@@ -209,9 +209,9 @@
 
 **감정 표현**
 
-* nacoon. nayatorates.toracoon. nata. nayahuyates. toracoonya. nata. coonya nayatorates. (그가 좋다. 내가 생각하다. 상황이 좋다. 그가 만들다. 내가 원하다. 하지만, 상황이 나쁘다. 그가 만들다. 나쁜 것을 내가 느끼다.)
+* nacoon. nayatorates.toracoon. nata. nayahuyates. toracoonya. nata. coonya nayatorates. (그가 좋다. 내가 생각하다. 상황이 좋다. 그가 만들다. 내가 원하다. 하지만, 상황이 나쁘다. 그가 만들다. 나쁜 것을 내가 느끼다.) -> 실망감
 
-(나는 그에게 실망하다)
+* Yha nani hu nayara.  Na un nayara os nayaya. Coonya nayatorates. (그 어떤 것이 우리를 흉내낸다. 그 어떤 것과 우리는 다르다. 나는 나쁜 것을 느낀다.) -> 불쾌한 골짜기
 
 **일반문**
 
@@ -230,3 +230,6 @@
 * Na ariisoosha : (일상적 표현적으로) 잠수함
 * ariisoos : 금속 물고기, 물고기 모양의 금속 인공물
 * yha soosni saoya tenoira. : (금속이 물 아래에서 자신을 이동시키다) -> 잠수함
+
+* Tenoiraca : 뜨거운 물
+* Na Tenoiracaha : 용암, 마그마(분출 전후를 구분하지 않음)

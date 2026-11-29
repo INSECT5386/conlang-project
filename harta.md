@@ -228,9 +228,6 @@
 * Ha yha ariisaora : 물고기가 나는 것처럼 보이다 -> (일상 표현적으로) 비행기
 * Na yha ariisaora : 물고기가 진짜로 난다 -> 날치
 
-* Ha sai : (다른 표현법) 비행기
-* Na sai : 진짜 새
-
 * Ha ariisoos : (일상적 표현적으로) 잠수함
 * Na ariisoos : 금속 물고기, 물고기 모양의 금속 인공물
 * Na yha soosni saoya tenoira. : (금속이 물 아래에서 자신을 이동시키다) -> 잠수함

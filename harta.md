@@ -207,10 +207,7 @@
 
 **감정 표현**
 
-* nacoon. nayatorates. (그가 좋다. 내가 생각하다.)
-* toracoon. nata. nayahuyates. (상황이 좋다. 그가 만들다. 내가 원하다.)
-* toracoonya. nata. (상황이 나쁘다. 그가 만들다)
-* coonya nayatorates. (나쁜 것을 내가 느끼다)
+* nacoon. nayatorates.toracoon. nata. nayahuyates. toracoonya. nata. coonya nayatorates. (그가 좋다. 내가 생각하다. 상황이 좋다. 그가 만들다. 내가 원하다. 하지만, 상황이 나쁘다. 그가 만들다. 나쁜 것을 내가 느끼다.)
 
 (나는 그에게 실망하다)
 
@@ -222,7 +219,7 @@
 
 **조어론 구분**
 
-* Ha yha tosaora : 땅이 자신을 공중에 배치하는 것처럼 보이다 
+* Ha yha tosaora : 땅이 자신을 공중에 배치하는 것처럼 보이다 -> 구름
 * Na yha tosaora : 땅이 진짜로 난다 -> 하늘섬
 
 * Ha yha ariisaora : 물고기가 나는 것처럼 보이다 -> (일상 표현적으로) 비행기

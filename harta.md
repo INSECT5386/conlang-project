@@ -33,8 +33,10 @@
 * **ray** : 3
 * **cay** : 5
 * **sey** : 7
-* **ca** : 따뜻하다, 뜨겁다, 불타다
-  * caya : 시원하다, 차갑다, 얼다
+* **ca** : 따뜻하다, 뜨겁다
+  * caya : 시원하다, 차갑다
+  * cara : 불타다
+  * cayara : 얼다
   * canoi : 밝다
   * cayanoi : 어둡다
 * **te** : 구부리다, 시도하다 / 곡선
@@ -53,9 +55,8 @@
   * totora : 더럽다, 오염된
     * totoraya : 깨끗하다, 청결한
 * **coi** : 나무
-  * na coitenoi : 나무 섬유, 종이
-  * ha yha coisaora : 번개
-  * na coita : 과일, 열매
+  * coitenoi : 나무 섬유, 종이
+  * na yha coisaoraha : 번개
 * **soos** : 금속
 * **sai** : 조류, 새
 * **arii** : 어류, 물고기
@@ -214,7 +215,7 @@
 
 **일반문**
 
-* cicanoi nata oron, ci nahar. na naticorra. nayata. (작은 것이 밝다 그것이 그 상황을 만들다 그렇다는 조건하에, 작은 것을 그것이 보다[작은 것을 밝게 만드는 조건하에 작은 것을 보는 그 어떤 것]. 그것을 저것이 자르다. 내가 그 상황을 만들다.)
+* cicanoi nata oron, ci naha. na naticorra. nayata. (작은 것이 밝다 그것이 그 상황을 만들다 그렇다는 조건하에, 작은 것을 그것이 보다[작은 것을 밝게 만드는 조건하에 작은 것을 보는 그 어떤 것]. 그것을 저것이 자르다. 내가 그 상황을 만들다.)
 
 (나는 저것이 광학 현미경을 자르게 만들다)
 

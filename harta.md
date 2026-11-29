@@ -214,18 +214,18 @@
 
 **일반문**
 
-* na cicanoi nata oron, ci nahar. na naticorra. nayata. (작은 것이 밝다 그것이 그 상황을 만들다 그렇다는 조건하에, 작은 것을 그것이 보다[작은 것을 밝게 만드는 조건하에 작은 것을 보는 2번 조어론을 따르는 어떤 것]. 그것을 저것이 자르다. 내가 그 상황을 만들다.)
+* cicanoi nata oron, ci nahar. na naticorra. nayata. (작은 것이 밝다 그것이 그 상황을 만들다 그렇다는 조건하에, 작은 것을 그것이 보다[작은 것을 밝게 만드는 조건하에 작은 것을 보는 그 어떤 것]. 그것을 저것이 자르다. 내가 그 상황을 만들다.)
 
 (나는 저것이 광학 현미경을 자르게 만들다)
 
 **조어론 구분**
 
-* Ha yha tosaora : 땅이 자신을 공중에 배치하는 것처럼 보이다 -> 구름
-* Na yha tosaora : 땅이 진짜로 난다 -> 하늘섬
+* Na yha tosaoraha : 땅이 자신을 공중에 배치하는 것처럼 보이다 -> 구름
+* yha tosaora : 땅이 진짜로 난다 -> 하늘섬
 
-* Ha yha ariisaora : 물고기가 나는 것처럼 보이다 -> (일상 표현적으로) 비행기
-* Na yha ariisaora : 물고기가 진짜로 난다 -> 날치
+* na yha ariisaoraha : 물고기가 나는 것처럼 보이다 -> (일상 표현적으로) 비행기
+* yha ariisaora : 물고기가 진짜로 난다 -> 날치
 
-* Ha ariisoos : (일상적 표현적으로) 잠수함
-* Na ariisoos : 금속 물고기, 물고기 모양의 금속 인공물
-* Na yha soosni saoya tenoira. : (금속이 물 아래에서 자신을 이동시키다) -> 잠수함
+* Na ariisoosha : (일상적 표현적으로) 잠수함
+* ariisoos : 금속 물고기, 물고기 모양의 금속 인공물
+* yha soosni saoya tenoira. : (금속이 물 아래에서 자신을 이동시키다) -> 잠수함

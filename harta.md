@@ -211,7 +211,7 @@
 
 * nacoon. nayatorates.toracoon. nata. nayahuyates. toracoonya. nata. coonya nayatorates. (그가 좋다. 내가 생각하다. 상황이 좋다. 그가 만들다. 내가 원하다. 하지만, 상황이 나쁘다. 그가 만들다. 나쁜 것을 내가 느끼다.) -> 실망감
 
-* Yha nani hu nayara.  Na un nayara os nayaya. Coonya nayatorates. (그 어떤 것이 우리를 흉내낸다. 그 어떤 것과 우리는 다르다. 나는 나쁜 것을 느낀다.) -> 불쾌한 골짜기
+* Yha nani hu nayara. Na on nayara os nayaya. Coonya nayatorates. (그 어떤 것이 우리를 흉내낸다. 그 어떤 것과 우리는 다르다. 나는 나쁜 것을 느낀다.) -> 불쾌한 골짜기
 
 **일반문**
 

@@ -59,15 +59,14 @@
 * **arii** : 어류이다
 * **nai** : 소리이다, 파동이다
 * **rio** : 냄새이다, 공기이다
-* **na** : 거리, 그 어떤 것
+* **na** : 멀다, 먼 것, 저것, 그것
   * 접미사형 : -인 것, -하는 것
+  * naya : 가깝다, 가까운 것, 이것
+  * nara : 모든 것, 전체
   * nayaya : 다른 것
     * A on Bnayaya. : A와 B는 서로 다르다
-  * naya : 나
-    * nayara : 우리
-  * nara : 모든, 전체
-  * naci : 근처에, 가까운, 이것
-  * nati : 먼 곳에, 먼, 저것
+* **ei** : 나
+  * eira : 우리
 * **sa**: 휘두르다, 흔들다, 노동시키다, 사용하다
   * 활용법
     * -. [S]sa. : - 방법을 사용하다.
@@ -83,16 +82,16 @@
     * [O] toranasi : [O]의 수명
     * [O] tenoiranasi : [O]의 피, 혈액
   * 활용 예문
-    * naya si. te
+    * ei si. te
       * 직역 : 나를 그가 살리다. 그가 (그 상황을) 구부리다
       * 의역 : 그가 나를 치료하다
 * **ta** : 시작하다, 탄생시키다
   * tanoi : 이름이다
   * 활용 예문
-    * naya on naci. ta
+    * ei on naya. ta
       * 직역 : 나와 이자를 그자가 만들다
       * 의역 : 나와 이자는 형제이다, 그자는 나와 이자의 부모이다, 나와 이자는 그자의 자식이다
-    * nayaneya. narata.
+    * eineya. narata.
       * 직역 : 내가 안에 있다. 모두가 (그 상황을) 강제하다
       * 모두가 나를 가두다
 * **ne** : 넣다, 참여시키다, 주다 / 내부의 것, 안에, 안에서
@@ -105,10 +104,10 @@
       * [O] [S]ne yha : 가지다
       * yha [S]ne ~ : ~에 입장하다, 참여하다
   * 활용 예문
-    * coi nane naya. nayata.
+    * coi nane ei. eita.
       * 직역 : 나무를 그가 나에게 주다. 내가 (그 상황을) 강제하다
       * 의역 : 그의 나무를 내가 빼앗는다.
-    * yha nayane yha. nayaya.
+    * yha eine yha. eiya.
       * 직역 : 나를 내가 나에게 주다. 내가 (그 상황을) 되돌리다
       * 의역 : 나 자신에 대한 자유를 잃을 짓을 하다, 내가 범죄를 저지르다.
 * **ron** : 끼워넣다, 사이에 배치하다
@@ -127,7 +126,7 @@
     * [O] [S]sao yha : 들다, 지탱하다, 돕다
       * yha [S]sao yha : 서다
   * 활용 예문
-    * yha saora nara. nayata.
+    * yha saora nara. eita.
       * 직역 : 자신을 그가 모든 것에 올려놓지 않다. 내가 (그 상황을) 강제하다
       * 의역 : 그의 모든 자유를 내가 박탈한다. (노예화, 식민지화, 통제)
 * **hu** : 뒤에 놓다, 숨기다, 보호하다 / 뒤쪽의 것, 뒤에, 뒤에서
@@ -140,9 +139,9 @@
     * nanai [S]ha : (언어가 아닌 소리를) 듣다
     * nario [S]ha : 맡다
   * 활용 예문
-    * to. natito. na nayaha ron na on nati. na-ti. 임시.
-      * 직역 : 그 땅과 저 땅 중에 그 땅을 고르다. 그 땅이 크다.
-      * 의역 : 그 땅이 저 땅보다 더 크다
+    * to. nayato. na eiha ron na on nayato. nati.
+      * 직역 : 내가 그 땅과 이 땅 중에 그 땅을 고르다. 그 땅이 크다.
+      * 의역 : 그 땅이 이 땅보다 더 크다
 * **tes** : 먹다, 삼키다, 마시다
   * 접미사형 : 맛, 감정
     * torates : 느끼다, 생각하다
@@ -206,9 +205,10 @@
 
 **감정 표현**
 
-* yha si. nayacoontes. toranacoonya. ta. nayacoonyates.
-* yha ni hu nayara. na on nayaranayaya. nayacoonyates.
+* yha si. eicoontes.. toranacoonya. ta. eicoonyates.
+* yha ni hu eira. na on eiranayaya. eicoonyates.
 
 **일반문**
 
-* cinacanoi. ta. oron, cina ha. na naticorra. nayata.
+* cinacanoi. ta. oron, cina ha. na naticorra. eita.
+

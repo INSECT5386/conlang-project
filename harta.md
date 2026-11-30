@@ -205,10 +205,9 @@
 
 **감정 표현**
 
-* yha si. eicoontes.. toranacoonya. ta. eicoonyates.
-* yha ni hu eira. na on eiranayaya. eicoonyates.
+* yha si. eicoontes. toranacoonya. ta. eicoonyates. (그것은 생물이다. 나는 좋은 기분을 느끼다. 상황이 나쁘다. 그것이 만들다. 나는 나쁜 기분을 느끼다) -> 실망감
+* yha ni hu eira. na on eiranayaya. eicoonyates. (그것이 우리를 흉내내다. 그것과 우리는 다르다. 나는 나쁜 기분을 느끼다) -> 불쾌한 골짜기
 
 **일반문**
 
-* cinacanoi. ta. oron, cina ha. na nayacorra. eita.
-
+* cinacanoi. ta. oron, cina ha. na nayacorra. eita. (작은 것이 밝다. 그것이 강제하다. 그렇다는 조건하에, 작은 것을 그것이 보다. 그것을 이자가 자르다. 내가 강제하다) -> 나는 그가 광학 현미경을 자르게 강제하다

@@ -20,8 +20,6 @@
   * **접속사, 접속 부사**
     * on : 그리고, 추가적으로
     * oron : 그렇다는 조건하에, 그러면
-  * **계사**
-    * A os B : A는 B이다
   * **접미사**
     * ra : 초과
     * ya : 대척점, 되돌리다
@@ -40,56 +38,58 @@
   * canoi : 밝다
   * cayanoi : 어둡다
 * **te** : 구부리다, 시도하다 / 곡선
-  * tenoi : 부드럽다, 유연성
-    * tenoira : 흐르다, 액체
-  * teya : 곧게 펴다 / 직선
-    * teyanoi : 딱딱하다, 단단하다, 고체
-  * tera : 꺾다, 부러뜨리다, 이기다 / 각
-    * teranoi : 취성
-* **coon** : 좋다
-  * coonya : 나쁘다
+  * tenoi : 부드럽다, 유연하다
+    * tenoira : 흐르다, 액체이다
+  * teya : 곧게 펴다 / 직선이다
+    * teyanoi : 딱딱하다, 단단하다, 고체이다
+  * tera : 꺾다, 부러뜨리다, 이기다
+    * teranoi : 취성을 가지다
+* **coon** : 좋다, 좋은 것이다
+  * coonya : 나쁘다, 나쁜 것이다
 * **ci** : 작다
 * **ti** : 크다
-* **to** : 흙, 땅
-  * tora : 시간, 상황
-  * totora : 더럽다, 오염된
-    * totoraya : 깨끗하다, 청결한
-* **coi** : 나무
+* **to** : 흙이다, 땅이다
+  * tora : 시간이다, 상황이다
+  * totora : 더럽다, 오염된 것이다
+    * totoraya : 깨끗하다, 깨끗한 것이다
+* **coi** : 나무이다
   * coitenoi : 나무 섬유, 종이
-  * na yha coisaoraha : 번개
-* **soos** : 금속
-* **sai** : 조류, 새
-* **arii** : 어류, 물고기
-* **nai** : 소리, 파동
-* **rio** : 냄새, 공기
+* **soos** : 금속이다
+* **sai** : 조류이다
+* **arii** : 어류이다
+* **nai** : 소리이다, 파동이다
+* **rio** : 냄새이다, 공기이다
 * **na** : 거리, 그 어떤 것
+  * 접미사형 : -인 것, -하는 것
   * nayaya : 다른 것
-    * A on B os nayaya : A와 B는 서로 다르다
+    * A on Bnayaya. : A와 B는 서로 다르다
   * naya : 나
     * nayara : 우리
   * nara : 모든, 전체
   * naci : 근처에, 가까운, 이것
   * nati : 먼 곳에, 먼, 저것
-* **sa**: 휘두르다, 흔들다, 노동시키다, 사용하다 / 신체, 방법
-  * nasa : 어떤 방법, 어떻게
-* **si** : 살려두다, 지속하다 / 생물, 시스템
+* **sa**: 휘두르다, 흔들다, 노동시키다, 사용하다
+  * 활용법
+    * -. [S]sa. : - 방법을 사용하다.
+    * [O] [S]sa. : [S]의 도구인 [O]
+    * yha [S]sa : 신체
+* **si** : 살려두다, 지속하다
   * 접미사형 : ~을 반복하다, 지속하다
-  * sici : 곤충이 아닌 작은 생물
-  * sirayysy : 곤충
   * 활용법
     * 조건-1 : 만약 ~ 가 생물이라면
     * [O] [S]si ne ~ : ~에 거주시키다, 조건-1(~를 [O]에 감염시키다)
       * yha [S]si ne ~ : ~에서 살다, ~에 살아있다, 조건-1(~에 기생하다)
-    * [O] torasi : [O]의 수명
-    * [O] tenoirasi : [O]의 피, 혈액
+      * yha [S]si : 시스템이다, 생물이다
+    * [O] toranasi : [O]의 수명
+    * [O] tenoiranasi : [O]의 피, 혈액
   * 활용 예문
-    * naya nasi. nate.
+    * naya si. te
       * 직역 : 나를 그가 살리다. 그가 (그 상황을) 구부리다
       * 의역 : 그가 나를 치료하다
 * **ta** : 시작하다, 탄생시키다
-  * tanoi : 이름
+  * tanoi : 이름이다
   * 활용 예문
-    * naya on naci nasita.
+    * naya on naci. ta
       * 직역 : 나와 이자를 그자가 만들다
       * 의역 : 나와 이자는 형제이다, 그자는 나와 이자의 부모이다, 나와 이자는 그자의 자식이다
     * nayaneya. narata.
@@ -110,7 +110,7 @@
       * 의역 : 그의 나무를 내가 빼앗는다.
     * yha nayane yha. nayaya.
       * 직역 : 나를 내가 나에게 주다. 내가 (그 상황을) 되돌리다
-      * 의역 : Yha nayane yha. Nayaya : 나 자신에 대한 자유를 잃을 짓을 하다, 내가 범죄를 저지르다.
+      * 의역 : 나 자신에 대한 자유를 잃을 짓을 하다, 내가 범죄를 저지르다.
 * **ron** : 끼워넣다, 사이에 배치하다
   * 활용법
     * [O] [S]ron ~ : ~에 끼워넣다, 박다, 찌르다
@@ -127,7 +127,7 @@
     * [O] [S]sao yha : 들다, 지탱하다, 돕다
       * yha [S]sao yha : 서다
   * 활용 예문
-    * yha nasaoya nara. nayata.
+    * yha saora nara. nayata.
       * 직역 : 자신을 그가 모든 것에 올려놓지 않다. 내가 (그 상황을) 강제하다
       * 의역 : 그의 모든 자유를 내가 박탈한다. (노예화, 식민지화, 통제)
 * **hu** : 뒤에 놓다, 숨기다, 보호하다 / 뒤쪽의 것, 뒤에, 뒤에서
@@ -140,7 +140,7 @@
     * nanai [S]ha : (언어가 아닌 소리를) 듣다
     * nario [S]ha : 맡다
   * 활용 예문
-    * nato nayaha ron nato on natito. natoti.
+    * to. natito. na nayaha ron na on nati. na-ti. 임시.
       * 직역 : 그 땅과 저 땅 중에 그 땅을 고르다. 그 땅이 크다.
       * 의역 : 그 땅이 저 땅보다 더 크다
 * **tes** : 먹다, 삼키다, 마시다
@@ -148,40 +148,39 @@
     * torates : 느끼다, 생각하다
     * hutes : 원하지 않는다
     * huyates : 원하다
-      * huyatesnoi : 어떤 이유, 왜
+    * coontes : 맛있다, 좋은 기분을 느끼다
+    * coonyates : 맛없다, 나쁜 기분을 느끼다
   * 활용법
     * [O] [S]tes : 먹다
-    * rio [S]tes : 숨 쉬다
-    * naneya. na [S]tes : 핥다, 겉을 먹다
-    * yha [S]torates : [S]의 자아
+    * riona [S]tes : 숨 쉬다
+    * neya. [S]tes : 핥다, 겉을 먹다
+    * yha [S]torates : [S]가 자아를 가지다
 * **cor** : 할퀴다, 찢다
   * corra : 자르다, 끊다
   * 활용법
-    * [O] [S1]cor. [O] [S2]ya : (자른 것을)꿰매다, 봉합하다
-    * [O] [S1]corra. [O] [S2]ya : (자른 것을)붙이다, 연결하다
-    * naneya. na [S]corra. : 갈다, 긁다, 깎다
-    * nane. na [S]corra : 뚫다
+    * [O] [S1]cor. [S2]ya : (자른 것을)꿰매다, 봉합하다
+    * [O] [S1]corra. [S2]ya : (자른 것을)붙이다, 연결하다
+    * neya. [S]corra. : 갈다, 긁다, 깎다
+    * ne. [S]corra : 뚫다
 * **ceh** : 밀다, 밀치다
   * cehya : 당기다
 * **ry** : 통과시키다, 합격시키다
 * **yu** : 걸다, 매달다
 * **ni** : 이동시키다
   * 활용법
-    * ni sao te : 곡선 위에서 이동시키다
-    * ni sao teya : 직선 위에서 이동시키다
-    * ni sao tenoira : 물 위에서 이동시키다
-    * ni saoya tenoira : 물 아래에서 이동시키다
-    * [O] [S]ni hu ~ : ~로 위장시키다
+    * ni sao tena : 곡선 위에서 이동시키다
+    * ni sao teyana : 직선 위에서 이동시키다
+    * ni sao tenoirana : 물 위에서 이동시키다
+    * ni saoya tenoirana : 물 아래에서 이동시키다
+    * [O] [S]ni hu ~ : ~로 위장시키다, ~로 변환하다
       * yha [S]ni hu ~ ~로 위장하다, ~인 척하다, ~를 흉내내다
+      * A on B [S]ni hu yno : 합치다, 섞다
 
 ---
 
 * **1번 활용, 조어**
-1. 어떤 것을 보이는 모습대로 서술하거나 비슷해 보이는 모양에 은유한다.
-* 1번 조어론의 조건 : 새로운 단어를 만들어내는 과정에서 새 단어의 뜻이 그 단어의 구성 요소들과 완전히 다르거나 의미 도약이 심한 경우.
-* 형태 : na -ha. : (1번 조어론을 따르는, -하는 것처럼 보이는) 그 어떤 것
-2. 표현하고자 하는 대상의 기능, 실체, 용도, 원리 등을 문장형으로 표현한다.
-* 2번 조어론의 조건 : 새로운 단어를 만들어내는 문장과 실제 대상의 뜻이 거의 일치하거나 완벽히 일치하며 비유가 사용되지 않음.
+1. 표현하고자 하는 대상의 기능, 실체, 용도, 원리 등을 문장형으로 표현한다.
+* 조건 : 새로운 단어를 만들어내는 문장과 실제 대상의 뜻이 거의 일치하거나 완벽히 일치하며 비유가 사용되지 않음.
 * 형태 : 문장과 동일
 * **2번 활용**
 1. 문장 요소 받아오기-1 : 'A BC. A DE'
@@ -190,10 +189,8 @@
 * 1. A Bta. B : A의 부모/조상 B ~
 3. 문장 받아오기 : 'A BC. DE.'
 * 1. ~. [S]ta.: 그 상황을 만들다, 강제하다, -하게 만들다
-* 2. A os B. [S]ta. : A를 B로 만들다
-* 3. A on B os yno. [S]ta. : 하나로 만들다, 합치다, 섞다
-* 4. -. [S]ron ~. : -을 ~에게 약속하다
-* 5. -. [S]ne ~. : -을 ~에게 가르치다, 말하다, ~에 녹음하다, 기록하다, [S]에게 배우다, (언어로) 듣다
+* 2. -. [S]ron ~. : -을 ~에게 약속하다
+* 3. -. [S]ne ~. : -을 ~에게 가르치다, 말하다, ~에 녹음하다, 기록하다, [S]에게 배우다, (언어로) 듣다
 * **3번 활용**
 * 1. 해야하는 것, 원하는 것, 할 수 있는 것 등이 서로 반대이거나 다른 것일 때 두 문장 사이에 '하지만' 이 있다고 해석한다.
 * 2. 해야하는 것, 할 수 있는 것, 원하는 것이 무엇인지 앞 문장에서 서술했는데, 그 다음에 완전 다른 행동을 했다면 두 문장 사이에 '하지만' 이 있다고 해석한다.
@@ -209,27 +206,9 @@
 
 **감정 표현**
 
-* nacoon. nayatorates.toracoon. nata. nayahuyates. toracoonya. nata. coonya nayatorates. (그가 좋다. 내가 생각하다. 상황이 좋다. 그가 만들다. 내가 원하다. 하지만, 상황이 나쁘다. 그가 만들다. 나쁜 것을 내가 느끼다.) -> 실망감
-
-* Yha nani hu nayara. Na on nayara os nayaya. Coonya nayatorates. (그 어떤 것이 우리를 흉내낸다. 그 어떤 것과 우리는 다르다. 나는 나쁜 것을 느낀다.) -> 불쾌한 골짜기
+* yha si. nayacoontes. toranacoonya. ta. nayacoonyates.
+* yha ni hu nayara. na on nayaranayaya. nayacoonyates.
 
 **일반문**
 
-* cicanoi nata oron, ci naha. na naticorra. nayata. (작은 것이 밝다 그것이 그 상황을 만들다 그렇다는 조건하에, 작은 것을 그것이 보다[작은 것을 밝게 만드는 조건하에 작은 것을 보는 그 어떤 것]. 그것을 저것이 자르다. 내가 그 상황을 만들다.)
-
-(나는 저것이 광학 현미경을 자르게 만들다)
-
-**조어론 구분**
-
-* Na yha tosaoraha : 땅이 자신을 공중에 배치하는 것처럼 보이다 -> 구름
-* yha tosaora : 땅이 진짜로 난다 -> 하늘섬
-
-* na yha ariisaoraha : 물고기가 나는 것처럼 보이다 -> (일상 표현적으로) 비행기
-* yha ariisaora : 물고기가 진짜로 난다 -> 날치
-
-* Na ariisoosha : (일상적 표현적으로) 잠수함
-* ariisoos : 금속 물고기, 물고기 모양의 금속 인공물
-* yha soosni saoya tenoira. : (금속이 물 아래에서 자신을 이동시키다) -> 잠수함
-
-* Tenoiraca : 뜨거운 물
-* Na Tenoiracaha : 용암, 마그마(분출 전후를 구분하지 않음)
+* cinacanoi. ta. oron, cina ha. na naticorra. nayata.

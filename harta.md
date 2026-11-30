@@ -137,8 +137,8 @@
   * 활용법
     * [O] [S]ha ron [O] on A : [O]와 [A] 중에서 [O]를 고르다
     * [S1]ta. [O] [S2]ha : [O]에게 겨누다/기울이다, [O]을 향해 돌리다, [O]을 지목하다
-    * nanai [S]ha : (언어가 아닌 소리를) 듣다
-    * nario [S]ha : 맡다
+    * naina [S]ha : (언어가 아닌 소리를) 듣다
+    * riona [S]ha : 맡다
   * 활용 예문
     * to. nayato. na eiha ron na on nayato. naciya.
       * 직역 : 내가 그 땅과 이 땅 중에 그 땅을 고르다. 그 땅이 크다.

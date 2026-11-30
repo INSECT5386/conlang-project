@@ -47,7 +47,7 @@
 * **coon** : 좋다, 좋은 것이다
   * coonya : 나쁘다, 나쁜 것이다
 * **ci** : 작다
-* **ti** : 크다
+  * ciya : 크다
 * **to** : 흙이다, 땅이다
   * tora : 시간이다, 상황이다
   * totora : 더럽다, 오염된 것이다
@@ -139,7 +139,7 @@
     * nanai [S]ha : (언어가 아닌 소리를) 듣다
     * nario [S]ha : 맡다
   * 활용 예문
-    * to. nayato. na eiha ron na on nayato. nati.
+    * to. nayato. na eiha ron na on nayato. naciya.
       * 직역 : 내가 그 땅과 이 땅 중에 그 땅을 고르다. 그 땅이 크다.
       * 의역 : 그 땅이 이 땅보다 더 크다
 * **tes** : 먹다, 삼키다, 마시다

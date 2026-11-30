@@ -210,5 +210,5 @@
 
 **일반문**
 
-* cinacanoi. ta. oron, cina ha. na naticorra. eita.
+* cinacanoi. ta. oron, cina ha. na nayacorra. eita.
 

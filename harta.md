@@ -176,7 +176,7 @@
 4. 문장 구조
 * 1. XY. X onYnayaya. : X는 Y를 흉내내다, 인 척하다, 위장하다
 * 2. XY. : X는 Y이다
-* 3. X ZY : Z가 X를 Y로 대체하다, 변환하다, 위장시키다
+* 3. X ZY : Z가 X를 Y로 변화시키다, 위장시키다
 * **3번 활용**
 * 1. 해야하는 것, 원하는 것, 할 수 있는 것 등이 서로 반대이거나 다른 것일 때 두 문장 사이에 '하지만' 이 있다고 해석한다.
 * 2. 해야하는 것, 할 수 있는 것, 원하는 것이 무엇인지 앞 문장에서 서술했는데, 그 다음에 완전 다른 행동을 했다면 두 문장 사이에 '하지만' 이 있다고 해석한다.
@@ -192,10 +192,10 @@
 
 **감정 표현**
 
-* si. eicoontes. torana coonya. eicoonyates.
-* naeira. na on eiranayaya. eicoonyates.
+* si. eicoontes. torana coonya. eicoonyates. (그것은 생물이다. 나는 좋은 기분을 느끼다. 상황을 그것이 나쁘게 변화시키다. 나는 나쁜 기분을 느끼다) -> 실망감
+* naeira. na on eiranayaya. eicoonyates. ([우리와는 다른] 그것이 우리를 흉내내다. 나는 나쁜 기분을 느끼다) -> 불쾌한 골짜기
 
 **일반문**
 
-* cina canoi. oron, cina ha. na nayacor. eita.
-* ei nararon ne.
+* cina canoi. oron, cina ha. na nayacor. eita. (작은 것을 그것이 밝게 변화시키다. 그렇다는 조건하에, 작은 것을 그것이 보다. 그것을 이것이 자르다. 내가 그 상황을 강제하다) -> 나는 이것이 광핫 현미경을 자르게 시키다
+* ei nararon ne. (나를 모두가 안에 고정하다) -> 나를 모두가 가두다

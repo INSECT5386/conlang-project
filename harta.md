@@ -112,8 +112,8 @@
   * 활용법
     * [O] [S]ha ron [O] on A : [O]와 [A] 중에서 [O]를 고르다
     * [O] [S1]ha. [S2]ta. : [O]에게 겨누다/기울이다, [O]을 향해 돌리다/순환시키다, [O]을 지목하다
-    * naina [S]ha : (언어가 아닌 소리를) 듣다
-    * riona [S]ha : 맡다
+    * nai [S]ha : (언어가 아닌 소리를) 듣다
+    * rio [S]ha : 맡다
 * **tes** : 먹힌 것, 삼켜진 것
   * 접미사형 : 맛, 감정
     * torates : 느끼다, 생각하다
@@ -123,16 +123,16 @@
     * coonyates : 맛없다, 나쁜 기분을 느끼다
   * 활용법
     * [O] [S]tes : 먹다
-    * riona [S]tes : 숨 쉬다
+    * rio [S]tes : 숨 쉬다
     * neya. [S]tes : 핥아진 것이다, 겉이 먹힌 것이다
     * [S]torates : [S]가 자아를 가지다
 * **ni** : 이동된 것이다
   * niya : 멈추어진 것이다, 중지된 것이다
   * 활용법
-    * ni sao tena : 곡선 위에서 이동시키다
-    * ni sao teyana : 직선 위에서 이동시키다
-    * ni sao tenoirana : 물 위에서 이동시키다
-    * ni saoya tenoirana : 물 아래에서 이동시키다
+    * ni rah te : 곡선 위에서 이동시키다
+    * ni rah teya : 직선 위에서 이동시키다
+    * ni rah tenoira : 물 위에서 이동시키다
+    * ni rahya tenoira : 물 아래에서 이동시키다
     * A on B [S]ni hu yno : 합치다, 섞다
     * A [S]ni hu B on C : A를 B와 C로 분리하다, 분해하다
 * **cor** : 찢어진 것이다, 잘린 것이다

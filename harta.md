@@ -119,9 +119,9 @@
      * hutes[S] : 원하다
      * coontes[S] : 맛있다, 좋은 기분을 느끼다
      * coonyates[S] : 맛없다, 나쁜 기분을 느끼다
-     * [O] [S]tes : 먹다
-     * rio [S]tes : 숨 쉬다
-     * neya. [S]tes : 핥아진 것이다, 겉이 먹힌 것이다
+     * [O]tes[S] : 먹다
+     * riotes[S] : 숨 쉬다
+     * neya. nates[S] : 핥아진 것이다, 겉이 먹힌 것이다
 * **cor** : 찢어진 것이다, 잘린 것이다
   * 활용법
     * [O]corya[S]. : 꿰매다, 봉합하다

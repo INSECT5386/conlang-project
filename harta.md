@@ -176,10 +176,7 @@
 **일반문**
 
 * cinassoosraan, cihasoos. sooscornaya. taei. (작은 것을 그것이 밝게 변화시키다. 그렇다는 조건하에, 작은 것을 그것이 보다. 그것을 이것이 자르다. 내가 그 상황을 강제하다) -> 나는 이것이 광학 현미경을 자르게 시키다
-* eironnara ne. (나를 모두가 안에 고정하다) -> 나를 모두가 가두다
-* ei on nayata. (나와 이자는 형제이다, 그자는 나와 이자의 부모이다, 나와 이자는 그자의 자식이다)
-* coineei. taei. (그의 나무를 내가 빼앗는다.)
-* eineya yha. (나 자신에 대한 자유를 잃을 짓을 하다, 내가 범죄를 저지르다.)
+* coineei. taei. eineya yha. eironnara ne (그의 나무를 내가 빼앗는다. 나 자신에 대한 자유를 잃을 짓을 하다. 나를 모두가 안에 고정하다) -> 내가 그의 나무를 빼앗다. 내가 범죄를 저지르다. 모두가 나를 가두다.
 * to. nayato. nahaei ron na on naya. naciya. (내가 그 땅과 이 땅 중에 그 땅을 고르다. 그땅이 크다)
 * rahna yha. torayaei. (그의 자유를 내가 박탈한다, 노예화, 식민지화, 통제)
 * coiciya : 나무인 것은 크다

@@ -179,10 +179,8 @@
 * coineei. taei. eineya yha. eironnara ne (그의 나무를 내가 빼앗는다. 나 자신에 대한 자유를 잃을 짓을 하다. 나를 모두가 안에 고정하다) -> 내가 그의 나무를 빼앗다. 내가 범죄를 저지르다. 모두가 나를 가두다.
 * rahya. taei. : (그/그것은 종속된 것이다. 내가 그 상황을 강제하다) -> 노예화, 식민지화, 통제
 * to. nayato. nahaei ron na on naya. naciya. (내가 그 땅과 이 땅 중에 그 땅을 고르다. 그땅이 크다)
-* coiciya : 나무인 것은 크다
-* coi. naciya : 그 나무는 크다
-* saisi. : 새인 것은 살아있는 것이다
-* sai. nasi. : 그 새는 살아있다
+* coiciya. saisi (나무인 것은 크다. 새인 것은 살아있는 것이다) -> 모든 나무는 크고 모든 새는 살아있다
+* coi. naciya. nayasai. nayasi (그것은 나무이다. 그것은 크다. 이것은 새이다. 이것은 살아있다) -> 그것은 나무이고, 이 새는 살아있다.
 
 ---
 

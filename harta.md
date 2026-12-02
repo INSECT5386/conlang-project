@@ -168,7 +168,7 @@
 * 2. seycay on yno : 36
 * 3. rayysy : 6
 
-**감정 표현**
+**예문**
 
 * sina. coontesei. toracoonyana. coonyatesei. (그것은 생물이다. 나는 좋은 기분을 느끼다. 상황을 그것이 나쁘게 변화시키다. 나는 나쁜 기분을 느끼다) -> 실망감
 * naeira. na on eiranayaya. coonyatesei. ([우리와는 다른] 그것이 우리를 흉내내다. 나는 나쁜 기분을 느끼다) -> 불쾌한 골짜기

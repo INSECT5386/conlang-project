@@ -172,9 +172,6 @@
 
 * sina. coontesei. toracoonyana. coonyatesei. (그것은 생물이다. 나는 좋은 기분을 느끼다. 상황을 그것이 나쁘게 변화시키다. 나는 나쁜 기분을 느끼다) -> 실망감
 * naeira. na on eiranayaya. coonyatesei. ([우리와는 다른] 그것이 우리를 흉내내다. 나는 나쁜 기분을 느끼다) -> 불쾌한 골짜기
-
-**일반문**
-
 * cinassoosraan, cihasoos. sooscornaya. taei. (작은 것을 그것이 밝게 변화시키다. 그렇다는 조건하에, 작은 것을 그것이 보다. 그것을 이것이 자르다. 내가 그 상황을 강제하다) -> 나는 이것이 광학 현미경을 자르게 시키다
 * coineei. taei. eineya yha. eironnara ne (그의 나무를 내가 빼앗는다. 나 자신에 대한 자유를 잃을 짓을 하다. 나를 모두가 안에 고정하다) -> 내가 그의 나무를 빼앗다. 내가 범죄를 저지르다. 모두가 나를 가두다.
 * rahya. taei. : (그/그것은 종속된 것이다. 내가 그 상황을 강제하다) -> 노예화, 식민지화, 통제

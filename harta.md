@@ -160,8 +160,8 @@
   * 직역 : 내가 버려진 것이 되다. 이자가 유지된 것이 아니게 되다. 내가 원인이다. 내가 안에 고정된 것이 되다. 그가 원인이다. 그것은 상황이다. 그것이 유지된 것이 아니게 되가. 내가 원인이다.
   * 실제 뜻 : 나는 내가 버려지고 이자가 죽게 된 것의 원인이다. 그는 내가 가두어진 원인이다. 나는 내가 탈출한 원인이다.
 * cihatairaan, ciha. soostai. sooscor. nayatai. tora. nata. eitai.
-  * 직역 : 
-  * 실제 뜻 : 
+  * 직역 : 작은 것이 보여진 이유라는 조건하에 작은 것은 보여진 것이 되다. 원인은 금속이다. 금속이 잘린 것이 되다. 이자가 원인이다. 그것은 상황이다. 그것은 만들어진 것이다. 내가 원인이다.
+  * 실제 뜻 : 나는 이자가 광학 현미경을 자르게 강제하다.
 * naraserne. nane soos. nahuha ron nahuha on hahuya. nahunuitairaan, nahusa. naratai. nasiraan, yhasa. tora. nanuiya. naratai. on, yhasarahya. tora. nane soos. raan, yharah soos. eiratai. tora. nanuiya. eitai.
 
 ---

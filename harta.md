@@ -38,7 +38,7 @@
   * totora : 더럽다, 오염된 것이다
     * totoraya : 깨끗하다
 * **coi** : 나무이다
-  * coitenoi : 나무 섬유, 종이
+  * coitetai : 나무 섬유, 종이
 * **soos** : 금속이다
 * **sai** : 조류이다
 * **arii** : 어류이다

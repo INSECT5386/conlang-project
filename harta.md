@@ -153,7 +153,7 @@
 
 **예문**
 
-* eineya. nayasiya. eitai. eiron ne. natai. tora. nasiya. eita.
+* eineya. nayasiya. eitai. eiron ne. natai. tora. nasiya. eitai.
   * 직역 : 내가 버려진 것이 되다. 이자가 유지된 것이 아니게 되다. 내가 원인이다. 내가 안에 고정된 것이 되다. 그가 원인이다. 그것은 상황이다. 그것이 유지된 것이 아니게 되가. 내가 원인이다.
   * 실제 뜻 : 나는 내가 버려지고 이자가 죽게 된 것의 원인이다. 그는 내가 가두어진 원인이다. 나는 내가 탈출한 원인이다.
 * cihatairaan, ciha. soostai. sooscor. nayatai. tora. nata. eitai.

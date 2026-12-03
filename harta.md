@@ -163,6 +163,8 @@
   * 직역 : 작은 것이 보여진 이유라는 조건하에 작은 것은 보여진 것이 되다. 원인은 금속이다. 금속이 잘린 것이 되다. 이자가 원인이다. 그것은 상황이다. 그것은 만들어진 것이다. 내가 원인이다.
   * 실제 뜻 : 나는 이자가 광학 현미경을 자르게 강제하다.
 * naraserne. nane soos. nahuha ron nahuha on hahuya. nahunuitairaan, nahusa. naratai. nasiraan, yhasa. tora. nanuiya. naratai. on, yhasarahya. tora. nane soos. raan, yharah soos. eiratai. tora. nanuiya. eitai.
+  * 직역 : 
+  * 실제 뜻 : 
 
 ---
 

@@ -159,7 +159,7 @@
 
 * eineya. nayasiya. tora. nanui. eitai. eiron ne. natai. nasiya. eita.
 * cihatairaan, ciha. soostai. sooscor. nayatai. tora. nata. eitai.
-* 
+* naraserne. nane soos. nahuha ron nahuha on hahuya. nahunuitairaan, nahusa. naratai. nasiraan, yhasa. tora. nanuiya. naratai. on, yhasarahya. tora. nane soos. raan, yharah soos. eiratai. tora. nanuiya. eitai.
 
 ---
 

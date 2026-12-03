@@ -157,6 +157,8 @@
 
 **예문**
 
+* eineya. nayasiya. tora. nanui. eitai. eiron ne. natai. nasiya. eita.
+* cihatairaan, ciha. soostai. sooscor. nayatai. tora. nata. eitai.
 * 
 
 ---

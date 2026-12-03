@@ -162,8 +162,8 @@
 * cihatairaan, ciha. soostai. sooscor. nayatai. tora. nata. eitai.
   * 직역 : 작은 것이 보여진 이유라는 조건하에 작은 것은 보여진 것이 되다. 원인은 금속이다. 금속이 잘린 것이 되다. 이자가 원인이다. 그것은 상황이다. 그것은 만들어진 것이다. 내가 원인이다.
   * 실제 뜻 : 나는 이자가 광학 현미경을 자르게 강제하다.
-* naraserne. nane soos. nahuha ron nahuha on hahuya. nahunuitairaan, nahusa. naratai. nasiraan, yhasa. tora. nanuiya. naratai. on, yhasarahya. tora. nane soos. raan, yharah soos. eiratai. tora. nanuiya. eitai.
-  * 직역 : 
+* naraserne. nane soos. nahuha ron nahu on nahuya. nahunuitairaan, nahusa. eiratai. tora. nasiraan, yhasa. tora. nanuiya. eiratai. on, yhasarahya. tora. nane soos. raan, yharahya soos. eiratai.
+  * 직역 : 모든 것이 생각될 수 있는 능력이다. 그것이 금속 안에 있는 것이다. 그것 이후와 그것 이전 사이에서 그것 이후가 보여진 것이다 그것 이후가 목표의 원인이라면, 그것 이후는 사용된 것이 되다. 우리가 원인이다. 그것은 상황이다. 그것이 지속된 것이 된다면, 자기 자신이 사용된 것이 되다. 그것은 상황이다. 그것은 기피된 것이 되다. 우리가 원인이다. 그리고, 자기 자신이 사용된 것이 되다. 그것은 상황이다. 그것이 금속 안에 있는 것이다. 그렇다는 조건하에, 자기 자신이 지배받는 것이 되다. 우리가 원인이다.
   * 실제 뜻 : 
 
 ---

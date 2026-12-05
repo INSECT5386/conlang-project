@@ -142,7 +142,7 @@
 * 1. XY. X on Y nayaya. : X는 Y를 흉내내다, 인 척하다, 위장하다, Y인 것처럼 보이다
 * 2. XY. : X는 Y이다, 가 되다
 * 3 XY Z. : X는 Y인 동시에 Z이다, 가 되다
-* 4. tora. nata. ~tai. : ~가 상황을 강제하다, 만들다, 가공하다
+* 4. tora. ~tai. : ~가 상황을 강제하다
 * 5. [A] on [B] [O][S] : 섞다, 합치다, 융합하다
 * 6. [O] [A] on [B] [S] : 분리하다, 분해하다
 * **2번 활용**
@@ -163,7 +163,7 @@
 * eineya. nayasiya. eitai. eine ron. natai. tora. nasiya. eitai.
   * 직역 : 내가 버려진 것이 되다. 이자가 유지된 것이 아니게 되다. 내가 원인이다. 내가 안에 놓인 것인 동시에 고정된 것이 되다. 그가 원인이다. 그것은 상황이다. 그것이 유지된 것이 아니게 되가. 내가 원인이다.
   * 실제 뜻 : 나는 내가 버려지고 이자가 죽게 된 것의 원인이다. 그는 내가 가두어진 원인이다. 나는 내가 탈출한 원인이다.
-* cihatai ha. soostai. sooscor. nayatai. tora. nata. eitai.
+* cihatai ha. soostai. sooscor. nayatai. tora. eitai.
   * 직역 : 작은 것이 밝은 동시에 보여지는 것이 되다. 원인은 금속이다. 금속이 잘린 것이 되다. 이자가 원인이다. 그것은 상황이다. 그것은 만들어진 것이다. 내가 원인이다.
   * 실제 뜻 : 나는 이자가 광학 현미경을 자르게 강제하다.
 * naraserne. soos nane. nahu on nahuya eiraron. nahunuitai. eira nahuharaan, nahusa. eiratai. tora. nasiraan, yhasa. tora. nanuiya. eiratai. on yhasarahya. tora. soos naneraan, soos yharahya. eiratai.

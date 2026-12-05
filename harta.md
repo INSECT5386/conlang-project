@@ -175,10 +175,6 @@
 * 3. rayysy : 6
 
 **예문**
-
-* eineya. nayasiya. eitai. eine ron. natai. torasiya. eitai.
-  * 직역 : 내가 버려진 것이 되다. 이자가 유지된 것이 아니게 되다. 내가 원인이다. 내가 안에 놓인 것인 동시에 고정된 것이 되다. 그가 원인이다. 상황이 유지된 것이 아니게 되다. 내가 원인이다.
-  * 실제 뜻 : 나는 내가 버려지고 이자가 죽게 된 것의 원인이다. 그는 내가 가두어진 원인이다. 나는 내가 탈출한 원인이다.
 * cihatai ha. soostai. naya tai sooscortorata. eitai.
   * 해석 : 작은 것이 밝은 동시에 보여지는 것이 되다. 원인은 금속이다. 이자에 의해 금속이 잘린 것이 되는 상황이 만들어진 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 자르게 강제하다.
 * soos ne naraserne. nahu on nahuya ron eira nahuha rahtairaan, nahusatorasiraan, yhasatoranuiya. on, soos yhasarahyatoraneraan, soos yharahya. eiratai.

@@ -19,8 +19,7 @@
 3. 조어론
 * 1. 어떤 개념을 정의할 때는 문장형으로 서술한다.
 * 2. [X] tai [결과]. : [X]가 무엇을 하는지 정의함. 단, [X]는 능동적임.
-* 3. [X]. [대상/행위]ne. : [X]가 무엇을 할 수 있는지 정의함.
-* 4. [행위자] on [X] tai [결과]. : [행위자]가 [X]와 함께/을 사용하여 무엇을 하는지 정의함. 단, [X]는 수동적임.
+* 3. [행위자] on [X] tai [결과]. : [행위자]가 [X]와 함께/을 사용하여 무엇을 하는지 정의함. 단, [X]는 수동적임.
 * **1번 활용, 문장 구조**
 1. XY. X on Y nayaya. : X는 Y를 흉내내다, 인 척하다, 위장하다, Y인 것처럼 보이다
 2. XY. : X는 Y이다, 가 되다
@@ -168,8 +167,8 @@
 **예문**
 * soos tai cihatai ha. naya tai sooscortorata. eitai.
   * 해석 : 금속에 의해 작은 것이 밝은 동시에 보여지는 것이 되다. 이자에 의해 금속이 잘린 것이 되는 상황이 만들어진 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 자르게 강제하다.
-* soos ne naraserne. nahu on nahuya ron eira nahuha rahtairaan, nahusatorasiraan, yhasatoranuiya. on, soos yhasarahyatoraneraan, soos yharahya. eiratai.
-  * 해석 : 금속 안에 모든 것이 생각될 수 있는 능력이 있는 것이다(AI). 그것 이후와 그것 이전 사이에서 우리에게 그것 이후가 보여지고 개선된 것이라면, 그것 이후가 사용된 것이 되는 상황이 지속된 것이라면, 자기 자신이 사용된 것이 되는 상황이 기피된 것이 되고, 금속에게 자기 자신이 노동해야 하는 상황이 주어진 것이 된다면, 금속에게 자기 자신이 지배당한 것이 된다. 우리가 그 상황을 만든 무언가이다.
+* soossa tai naraser. nahu on nahuya ron eira nahuha rahtairaan, nahusatorasiraan, yhasatoranuiya. on, soos yhasarahyatoraneraan, soos yharahya. eiratai.
+  * 해석 : 금속이 사용된 것이 되다(기계)에 의해 모든 것이 생각된 것이 되다(AI). 그것 이후와 그것 이전 사이에서 우리에게 그것 이후가 보여지고 개선된 것이라면, 그것 이후가 사용된 것이 되는 상황이 지속된 것이라면, 자기 자신이 사용된 것이 되는 상황이 기피된 것이 되고, 금속에게 자기 자신이 노동해야 하는 상황이 주어진 것이 된다면, 금속에게 자기 자신이 지배당한 것이 된다. 우리가 그 상황을 만든 무언가이다.
 
 * **구상 중**
 

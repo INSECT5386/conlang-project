@@ -22,9 +22,9 @@
 1. A on B on C : A + B + C
 2. ABC : A * B * C
 3. 곱 연산은 큰 수일 수록 A에 가까이 위치함.
-  * 1. cayray : 15
-  * 2. seycay on yno : 36
-  * 3. rayysy : 6
+  * cayray : 15
+  * seycay on yno : 36
+  * rayysy : 6
 1. 어근의 형태는 어두 자음군이 허용되지만 어말 자음군은 허용되지 않는 1음절이다.
 ## 사전
 * **특수 어휘**

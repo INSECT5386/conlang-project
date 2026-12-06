@@ -146,6 +146,7 @@
     * hu ronte : 밀려난 것이다
       * hu ronteya : 당겨진 것이다
   * 활용법
+    * ~ [S]ron : ~에 박힌 것이다. 고정된 것이다
     * A on B [S]ron : A와 B 사이에 있는 것이다, 가로막는 것이다
       * A on B ron -- : A와 B 사이에/에서
     * ~ -toraron. : - 상황을 ~에게 약속하다

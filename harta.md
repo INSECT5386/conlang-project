@@ -122,22 +122,22 @@
     * -. ~ -tora[S]ne. : -상황이 ~에게/에 가르쳐진 것이다, 말해진 것이다, 녹음된 것이다, 기록된 것이다
     * [S] ne A on B : [S]는 A와 B가 섞인 것이다, 합쳐진 것이다, 통합된 것이다
     * [S] neya A on B : A와 B는 [S]가 분해된 것이다, 분리된 것이다
-* **rah** : 위에 놓인 것이다, 집권된 것이다, 지도자이다
+* **san** : 위에 놓인 것이다, 집권된 것이다, 지도자이다
   * 접미사형 : 권한/자격이 있다
-  * rahte : 위로 이동된 것이다, 긍정적인 면이 강조된 것이다, 신뢰/칭찬받는 것이다
-    * rahtera : 날려진 것이다, 던져진 것이다, 발사된 것이다, 되돌릴 수 없는 것이다
-  * rahsi : 쌓인 것이다, 누적된 것이다
-  * rahtai : 개선된 것이다, 발전된 것이다
-  * rahya : 아래에 놓인 것이다, 지배받는 것이다, 종속된 것이다
+  * sante : 위로 이동된 것이다, 긍정적인 면이 강조된 것이다, 신뢰/칭찬받는 것이다
+    * santera : 날려진 것이다, 던져진 것이다, 발사된 것이다, 되돌릴 수 없는 것이다
+  * sansi : 쌓인 것이다, 누적된 것이다
+  * santai : 개선된 것이다, 발전된 것이다
+  * sanya : 아래에 놓인 것이다, 지배받는 것이다, 종속된 것이다
     * 접미사형 : 의무가 있다
-    * rahyate : 아래로 이동된 것이다, 부정적인 면이 강조된 것이다, 불신/비난의 대상이다
-    * rahyatai : 쇠퇴한 것이다, 망쳐진 것이다
+    * sanyate : 아래로 이동된 것이다, 부정적인 면이 강조된 것이다, 불신/비난의 대상이다
+    * sanyatai : 쇠퇴한 것이다, 망쳐진 것이다
   * 활용법
-    * [S]rah : 서있는 것이다
-      * ~ [S]rah : ~ 위에 놓인 것이다, ~의 자유를 얻은 것이다, ~가 [S]를 들다, 지탱하다
-        * ~ rah -- : ~ 위에/에서
-    * ~ [S]rahya : ~ 아래에 놓인 것이다, ~에게 지배받는 것이다
-      * ~ rahya -- : ~ 아래에/에서
+    * [S]san : 서있는 것이다
+      * ~ [S]san : ~ 위에 놓인 것이다, ~의 자유를 얻은 것이다, ~가 [S]를 들다, 지탱하다
+        * ~ san -- : ~ 위에/에서
+    * ~ [S]sanya : ~ 아래에 놓인 것이다, ~에게 지배받는 것이다
+      * ~ sanya -- : ~ 아래에/에서
 * **ron** : 박힌 것이다, 고정된 것이다, 사이에 있는 것이다
   * ronte : 찔린 것이다, 눌린 것이다
   * ronra : 뚫린 것이다
@@ -170,7 +170,7 @@
 **예문**
 * eira on soosnetai tai ciyatri ha. naya tai soosysytatetorata. eitai.
   * 해석 : 우리의 금속이 사용되는 것이 된 것(기계)에 의해 작은 것이 밝은 것인 동시에 감지된 것이 되다. 이자에 의해 금속이 두 조각으로 잘린 것이 되는 상황이 존재하는 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 부수는 상황을 강제하다.
-* soosnetai tai narahatate. nahu on nahuya ron rahtairaan, nahunetaitorasiraan, eiranetaitorahayate. on, soos eiranetairahyatoraneraan, soos eirarahya. eiratai.
+* soosnetai tai narahatate. nahu on nahuya ron santairaan, nahunetaitorasiraan, eiranetaitorahayate. on, soos eiranetaisanyatoraneraan, soos eirasanya. eiratai.
   * 해석 : 금속이 사용되는 것이 되다(기계)에 의해 모든 것이 생각된 것이 되다(AI). 그것 이후가 그것 이전보다 더 개선된 것이라면, 그것 이후가 사용된 것이 되는 상황이 지속된 것이라면, 우리가 사용된 것이 되는 상황이 기피된 것이 되고, 금속에게 우리가 노동해야 하는 상황이 주어진 것이 된다면, 금속에게 우리가 지배당한 것이 된다. 우리가 그 상황을 만든 무언가이다.
 
 * **구상 중**

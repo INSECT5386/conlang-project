@@ -170,7 +170,7 @@
 
 **예문**
 * eira on soosnetai tai ciyatri ha. naya tai soosysytatetorata. eitai.
-  * 해석 : 우리의 금속이 사용되는 것이 된 것(기계)에 의해 작은 것이 밝은 것인 동시에 감지된 것이 되다. 이자에 의해 금속이 두 조각으로 잘린 것이 되는 상황이 만들어진 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 부수는 상황을 강제하다.
+  * 해석 : 우리의 금속이 사용되는 것이 된 것(기계)에 의해 작은 것이 밝은 것인 동시에 감지된 것이 되다. 이자에 의해 금속이 두 조각으로 잘린 것이 되는 상황이 존재하는 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 부수는 상황을 강제하다.
 * soosnetai tai narahatate. nahu on nahuya ron rahtairaan, nahunetaitorasiraan, yhanetaitorahayate. on, soos yhanetairahyatoraneraan, soos yharahya. eiratai.
   * 해석 : 금속이 사용되는 것이 되다(기계)에 의해 모든 것이 생각된 것이 되다(AI). 그것 이후가 그것 이전보다 더 개선된 것이라면, 그것 이후가 사용된 것이 되는 상황이 지속된 것이라면, 자기 자신이 사용된 것이 되는 상황이 기피된 것이 되고, 금속에게 자기 자신이 노동해야 하는 상황이 주어진 것이 된다면, 금속에게 자기 자신이 지배당한 것이 된다. 우리가 그 상황을 만든 무언가이다.
 

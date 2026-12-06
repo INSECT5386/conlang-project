@@ -152,7 +152,7 @@
     * yha -toraron. : -상황을 결심하다, 결정하다
 * **ha**: 감지된 것이다, 느껴진 것이다
   * hanesi : 정보이다, 지식이다
-  * hatate : 생각된 것이다, 가공된 정보이다
+  * hatate : 생각된 것이다, 가공된 정보이다, 가공된 지식이다
   * hate : 추적된 것이다, 뒤쫓힌 것이다, 목표이다
     * hatetai : 좋은 것이다
   * haya : 감지되지 않은 것이다, 느껴진 것이 아니다
@@ -174,10 +174,8 @@
 **예문**
 * eira on soosnetai tai citri ha. naya tai soossiyatorata. eitai.
   * 해석 : 우리의 금속이 사용되는 것이 된 것(기계)에 의해 작은 것이 밝은 것인 동시에 감지된 것이 되다. 이자에 의해 금속이 유지되지 않은 것이 되는 상황이 만들어진 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 부수는 상황을 강제하다.
-* soosnetai tai naraser. nahu on nahuya ron eira nahuha rahtairaan, nahusatorasiraan, yhasatorahayate. on, soos yhasarahyatoraneraan, soos yharahya. eiratai.
+* soosnetai tai narahatate. nahu on nahuya ron eira nahuha rahtairaan, nahusatorasiraan, yhasatorahayate. on, soos yhasarahyatoraneraan, soos yharahya. eiratai.
   * 해석 : 금속이 사용되는 것이 되다(기계)에 의해 모든 것이 생각된 것이 되다(AI). 그것 이후와 그것 이전 사이에서 우리에게 그것 이후가 느껴지고 개선된 것이라면, 그것 이후가 사용된 것이 되는 상황이 지속된 것이라면, 자기 자신이 사용된 것이 되는 상황이 기피된 것이 되고, 금속에게 자기 자신이 노동해야 하는 상황이 주어진 것이 된다면, 금속에게 자기 자신이 지배당한 것이 된다. 우리가 그 상황을 만든 무언가이다.
-* soosnetai tai sertayaya. ei tai ei soosnetorahate.
-  * 해석 : 기계에 의해 생각된 것이 다시 만들어진 것이 되다(컴퓨터). 나에 의해 나에게 금속이 주어진 것이 된 상황이 목표가 되다.
 
 * **구상 중**
 

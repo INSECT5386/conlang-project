@@ -155,10 +155,10 @@
 ---
 
 **예문**
-* ciei on soos netera ra ciya tri on ha. naya ra soos citaya. ei ra
-  * 해석 : 우리의 금속이 사용되는 것이 된 것(기계)에 의해 작은 것이 밝은 것인 동시에 감지된 것이 되다. 이자에 의해 금속이 두 조각으로 잘린 것이 되는 상황이 존재하는 것이 되다. 내가 원인이다. / 나는 이자가 광학 현미경을 부수는 상황을 강제하다.
+* na on soos netera ra ciya tri on ha. naya ra soos citaya. ei ra
+  * 해석 : 그자와 금속에 의해 작은 것은 밝은 동시에 감지된 것이 되다(그의 광학 현미경). 이자에 의해 금속은 죽은 것이 되다. 나에 의한 것이다 (나는 이자가 그것을 부수게 시키다).
 * soos netera ra hura hatate. sooshu on sooshuya ron sooshu sanra on netera cito citaraan, ciei netera cito hayate. on, soos ciei neterasanya cito neteraan, soos sanya ciei ta. ciei ra.
-  * 해석 : 금속이 사용되는 것이 되다(기계)에 의해 모든 것이 생각된 것이 되다(AI). 그것 이후가 그것 이전보다 더 개선된 것이라면, 그것 이후가 사용된 것이 되는 상황이 지속된 것이라면, 우리가 사용된 것이 되는 상황이 기피된 것이 되고, 금속에게 우리가 노동해야 하는 상황이 주어진 것이 된다면, 금속에게 우리가 지배당한 것이 된다. 우리가 그 상황을 만든 무언가이다.
+  * 해석 : .
 
 * **구상 중**
 

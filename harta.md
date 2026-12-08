@@ -71,9 +71,11 @@
     * citayate : 공격받은 것이다, 충돌한 것이다
     * citayara : 손상된 것이다, 다친 것이다
 * **ra** : 근처에/에서, 이것
+  * 접미사형 : ~의 이유, ~상황을 만든 것
   * naya : 먼 곳에/에서, 저것, 그것
   * 활용법
     * ~ ra --. : ~에 가까운 곳에/에서, 관련된 것이
+    * ~. [S] ra. : '[S] ra' 이전에 나온 모든 문장의 원인은 [S]임을 표시함.
     * ~ cira --. : ~와 크게 관련되어/~의 원인이다
     * ~ rate --. : ~으로부터 가까운 곳을 향해
     * ~ raya --. : ~에 먼 곳에/에서, 무관한 것이
@@ -157,8 +159,8 @@
 ---
 
 **예문**
-* ciya tri cito non ha cira na netera soos. soos citaya cira naya. cira ei.
-  * 해석 : 
+* ciya tri cito non ha cira na netera soos. soos citaya cira naya ta. ei ra.
+  * 해석 : 작은 것이 밝은 동시에 관측된 것이 되는 것과 크게 관련되어 그에 의해 사용되는 것이 금속이다(그의 광학 현미경). 금속이 죽은 것이 되는 것과 크게 관련되어 이자는 존재하는 것이다. 내가 원인이다(이자는 광학 현미경이 부서진 것이 되는 것의 원인이며 내가 모든 일의 원인이다[내가 이자에게 명령했다]).
 * hura hatate cira netera soos. ciei neyatera cito hate cira soos nete ciei neterasanya ciei cito. cira sooshu non sooshuya ron sooshu sanra cito citahatate, soos sanya ciei cita cito citota.
   * 해석 : 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속에게 주어진 것이 우리에 의해 사용되야 하는 것이 우리인 상황이다(우리가 휴식을 추구하기 때문에 AI에게 우리가 일해야 하는 상황을 주다). ~와 크게 관련되어 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있다는 조건하에(그 때문에 이후 AI와 이전 AI 중에 이후 AI가 더 개선된 것인 상황이 지속된다면), 금속 아래에서 우리가 살아있는 상황이 현실이 되다(우리가 AI에게 종속되어 살아가는 상황이 현실이 되다).
 

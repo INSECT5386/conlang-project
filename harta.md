@@ -23,7 +23,7 @@
 * **1번 활용, 문장 구조**
 1. X Y non tate. : X는 Y를 흉내내다, 인 척하다, 위장하다, Y인 것처럼 보이다
 2. X Y. : X는 Y이다, 가 되다
-3. X Y on Z. : X는 Y인 동시에 Z이다, 가 되다
+3. X Y cito non Z. : X는 Y인 동시에 Z이다, 가 되다
 4. ~ cito -- : ~ 상황이 --된 것이다
 * **2번 활용, 수**
 1. 곱 연산은 큰 수일 수록 A에 가까이 위치함
@@ -157,7 +157,7 @@
 ---
 
 **예문**
-* na on soos netera ra ciya tri on ha. naya ra soos citaya. ei ra.
+* ciya tri cito non ha cira na netera soos. naya ra soos citaya. ei ra.
   * 해석 : 그자와 금속은 사용되는 것이다(기계)에 의해 작은 것은 밝은 동시에 감지된 것이 되다(그의 광학 현미경). 이자에 의해 금속은 죽은 것이 되다. 나에 의한 것이다 (나는 이자가 그것을 부수게 시키다).
 * hura hatate cira netera soos. ciei neyatera cito hate cira soos nete ciei neterasanya ciei cito. cira sooshu non sooshuya ron sooshu sanra cito citahatate, soos sanya ciei cita cito citota.
   * 해석 : 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속에게 주어진 것이 우리에 의해 사용되야 하는 것이 우리인 상황이다(우리가 휴식을 추구하기 때문에 AI에게 우리가 일해야 하는 상황을 주다). ~와 크게 관련되어 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있다는 조건하에(그 때문에 이후 AI와 이전 AI 중에 이후 AI가 더 개선된 것인 상황이 지속된다면), 금속 아래에서 우리가 살아있는 상황이 현실이 되다(우리가 AI에게 종속되어 살아가는 상황이 현실이 되다).

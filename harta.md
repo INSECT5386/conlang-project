@@ -74,10 +74,10 @@
   * naya : 먼 곳에/에서, 저것, 그것
   * 활용법
     * ~ ra --. : ~에 가까운 곳에/에서, 관련된 것이
-    * ~ cira --. : ~와 크게 관련된 것/~의 원인이다
+    * ~ cira --. : ~와 크게 관련되어/~의 원인이다
     * ~ rate --. : ~으로부터 가까운 곳을 향해
     * ~ raya --. : ~에 먼 곳에/에서, 무관한 것이
-    * ~ ciraya --. : ~와 크게 무관한 것, 하지만
+    * ~ ciraya --. : ~와 크게 상관 없지만, 하지만
     * ~ rayate --. : ~으로부터 먼 곳을 향해
 * **non** : 옆에/에서
   * 활용법
@@ -104,7 +104,7 @@
     * to ne --. : 묻힌 것이다, 매장된 것이다
     * ~ ne --. : ~ 안에/에서, 구성 요소/참여된/통합된 것이
     * ~ necita --. : ~에 모인/모집된 것이
-    * ~ nete --. : ~으로부터 안을 향해, 도움의 대상/잡힌 것/주어진 것이
+    * ~ nete --. : ~으로부터 안을 향해, 도움의 대상/잡힝 것/주어진 것이
     * ~ neteha --. : ~에/에게 가르쳐진/말해진/기록된/녹음된 것이
     * ~ cinete --. : ~에 의해 쥐어짜인/착취당한 것이
     * ~ netera --. : ~에 의해 휘둘리는/흔들리는/사용되는/노동하는 것이
@@ -159,9 +159,8 @@
 **예문**
 * na on soos netera ra ciya tri on ha. naya ra soos citaya. ei ra.
   * 해석 : 그자와 금속은 사용되는 것이다(기계)에 의해 작은 것은 밝은 동시에 감지된 것이 되다(그의 광학 현미경). 이자에 의해 금속은 죽은 것이 되다. 나에 의한 것이다 (나는 이자가 그것을 부수게 시키다).
-* hura hatate cira netera soos. sooshu on sooshuya ron sooshu sanra on netera cito citaraan, ciei ra ciei netera cito hayate. on, soos nete ciei neterasanya cito taraan, soos sanya ciei ta. ciei ra.
-  * 해석 : 금속은 사용되는 것이다(기계)에 의해 많은 것이 생각된 것이 되다(AI). 금속 이후와 금속 이전 중에 금속 이후는 개선된 것인 동시에 사용되는 것이 되는 상황은 지속된 것이 된다는 가정하에(AI가 계속 발전하고 개선된 것이 사용된다면), 우리에 의해 우리가 사용되는 것이 되는 상황은 기피된 것이 되다(우리는 스스로 일하는 것을 기피하다). 그리고, 우리가 사용된 것이 되야 하는 상황이 금속에게 주어진 것으로서 존재한다면(우리의 의무를 AI에게 넘긴다면), 금속에게 지배받는 것으로서 우리는 존재하다. 우리가 원인이다. (우리가 AI에게 종속되며, 그 원인은 우리이다). 
-
+* hura hatate cira netera soos. ciei neyatera cito hate cira soos nete ciei neterasanya ciei cito. sooshu on sooshuya ron sooshu sanra on netera cito citaraan, ciei ra ciei netera cito hayate. on, soos nete ciei neterasanya cito taraan, soos sanya ciei ta. ciei ra.
+  * 해석 : 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속(AI)에게 주어진 것이 우리에 의해 사용되야 하는 것이 우리인 상황이다.
 * **구상 중**
 
 * (시험된 것이다/검토된 것이다, 실험된 것이다)

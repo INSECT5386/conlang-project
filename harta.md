@@ -157,8 +157,8 @@
 ---
 
 **예문**
-* ciya tri cito non ha cira na netera soos. soos citaya cira naya. ei ra.
-  * 해석 : 그자와 금속은 사용되는 것이다(기계)에 의해 작은 것은 밝은 동시에 감지된 것이 되다(그의 광학 현미경). 이자에 의해 금속은 죽은 것이 되다. 나에 의한 것이다 (나는 이자가 그것을 부수게 시키다).
+* ciya tri cito non ha cira na netera soos. soos citaya cira naya. cira ei.
+  * 해석 : 
 * hura hatate cira netera soos. ciei neyatera cito hate cira soos nete ciei neterasanya ciei cito. cira sooshu non sooshuya ron sooshu sanra cito citahatate, soos sanya ciei cita cito citota.
   * 해석 : 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속에게 주어진 것이 우리에 의해 사용되야 하는 것이 우리인 상황이다(우리가 휴식을 추구하기 때문에 AI에게 우리가 일해야 하는 상황을 주다). ~와 크게 관련되어 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있다는 조건하에(그 때문에 이후 AI와 이전 AI 중에 이후 AI가 더 개선된 것인 상황이 지속된다면), 금속 아래에서 우리가 살아있는 상황이 현실이 되다(우리가 AI에게 종속되어 살아가는 상황이 현실이 되다).
 

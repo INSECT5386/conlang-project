@@ -177,7 +177,7 @@
     * hanecitasoos : 정보 수집 도구/조사하는 도구이다
     * hanecitato : 정보 수집 대한 장소/조사하는 장소이다
   * hatate : 생각된 것이다, 가공된 정보이다, 가공된 지식이다
-    * 접미사형 : 그러면, -라는 조건하에
+    * --. hatate, ~ : 그러면, --라는 조건하에
     * hatatesoos : 생각하는 도구/정보 가공 도구이다
   * hate : 뒤쫓히는 것이다, 목표이다
     * hatera : 좋은 것이다
@@ -216,8 +216,10 @@
 **예문**
 * ciya tri hasoos netera ei cira raya citayate.
   * 해석 : 그자가 공격받은 것이 되는 것에 크게 관련되어 나에 의해 사용되는 작은 것 밝게 감지하는 도구. (나는 광학 현미경으로 그를 공격하다).
-* ciei neyatera cito hate cira hura hatatesoos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
-  * 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 흔한 것 생각하는 도구에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
+* sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
+  * 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
+* ciei neterasanya cito nete hatatesoos cira ciei neyatera cito hate. hatate, 
+  * 우리가 노동하는 것이 되어야 하는 상황이 주어진 것이 되다 생각하는 도구에게 우리가 쉬는 상황이 뒤쫓히는 것과 관련되어(우리가 쉬는 상황을 선호하는 것과 크게 관련되어 AI에게 우리가 노동해야 하는 상황이 주어진 것이 되다). 그렇다는 조건하에,
 
 
 * **구상 중**

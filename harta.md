@@ -192,9 +192,13 @@
     * cisira : 흐르는 것이다, 액체이다
       * cisiranoa : 공기이다, 기체이다
   * sisoos : 자르는/찢는 도구이다, 푸는/여는 도구이다
+    * sisoosra : 날카롭다
+    * sisoosraya : 무디다
   * sito : 자르는/찢는 장소이다, 푸는/여는 장소이다
   * site : 베인 것이다, 할퀴어진 것이다
   * neyasi : 갈린 것이다, 긁힌 것이다
+    * neyasisoosra : 거칠다, 미끄럽지 않다
+    * neyasisoosraya : 매끄럽다, 미끄럽다
   * siteyara : 터뜨려진 것이다, 터진 것이다
   * siya : 붙여진 것이다, 꿰매진 것이다, 묶인 것이다, 닫힌 것이다
     * siyara : 단단하다, 강하다, 굵다, 두껍다

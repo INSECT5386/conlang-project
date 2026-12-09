@@ -169,7 +169,7 @@
   * 활용법
     * -- ron ~. : ~에/에게 박힌 것/고정된/약속된 것으로서
     * ron ~. : 결심된/결정된 것으로서
-    * A non B ron --. : A와 B 사이에/에서, A와 B 중에/에서
+    * -- ron A non B. : A와 B 사이에/에서, A와 B 중에/에서
 * **ha**: 감지된 것이다, 느껴진 것이다
   * hasoos : 감지하는 도구/센서/관측기이다
   * hato : 감지하는 장소/느끼는 장소/관측소이다
@@ -185,9 +185,9 @@
     * hayate : 기피되는 것이다, 피해지는 것이다
       * hayatera : 나쁜 것이다
   * 활용법
-    * ~ ra A ha, [S] ra. : A가 ~에 의해 감지된 것이 되다. 그 상황의 원인이 [S]임. / A를 지목하다, A를 향해 기울이다, A에게 겨누다
+    * A ha ra ~, [S] ra. : A가 ~에 의해 감지된 것이 되다. 그 상황의 원인이 [S]임. / A를 지목하다, A를 향해 기울이다, A에게 겨누다
       * A와 [S] 가 같다면, '~에 기댄 것이다, ~에 의존하는 것이다' 라고 해석함.
-    * ~ ra A hacita, [S] ra. : A가 ~방향으로 회전된 것이다, 순환된 것이다
+    * A hacita ra ~, [S] ra. : A가 ~방향으로 회전된 것이다, 순환된 것이다
 * **tes** : 먹힌 것이다, 삼켜진 것이다
    * teste : 씹힌 것이다, 깨물린 것이다
    * tesra : 먹힐 수 있는 성질, 음식이다
@@ -216,10 +216,8 @@
 **예문**
 * ciya tri hasoos netera ei cira raya citayate.
   * 해석 : 그자가 공격받은 것이 되는 것에 크게 관련되어 나에 의해 사용되는 작은 것 밝게 감지하는 도구. (나는 광학 현미경으로 그를 공격하다).
-* sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
-  * 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
-* ciei neterasanya cito nete hatatesoos cira ciei neyatera cito hate. hatate, 
-  * 우리가 노동하는 것이 되어야 하는 상황이 주어진 것이 되다 생각하는 도구에게 우리가 쉬는 상황이 뒤쫓히는 것과 관련되어(우리가 쉬는 상황을 선호하는 것과 크게 관련되어 AI에게 우리가 노동해야 하는 상황이 주어진 것이 되다). 그렇다는 조건하에,
+* ciei neterasanya cito nete hatatesoos cira ciei neyatera cito hate. hatate, ciei ha ra soos, ciei ra cito non soohu sanra ron sooshu non sooshuya cito cita cira ciei tane sanya soos.
+  * 우리가 노동하는 것이 되어야 하는 상황이 주어진 것이 되다 생각하는 도구에게 우리가 쉬는 상황이 뒤쫓히는 것과 관련되어(우리가 쉬는 상황을 선호하는 것과 크게 관련되어 AI에게 우리가 노동해야 하는 상황이 주어진 것이 되다). 그러면, 
 
 
 * **구상 중**

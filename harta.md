@@ -144,7 +144,7 @@
     * hayate : 기피되는 것이다, 피해지는 것이다
       * hayatera : 나쁜 것이다
   * 활용법
-    * ~ ra A ha. [S] ra. : A가 ~에 의해 감지된 것이 되다. 그 상황의 원인이 [S]임. / A를 지목하다, A를 향해 기울이다, A에게 겨누다
+    * ~ ra A ha, [S] ra. : A가 ~에 의해 감지된 것이 되다. 그 상황의 원인이 [S]임. / A를 지목하다, A를 향해 기울이다, A에게 겨누다
       * A와 [S] 가 같다면, '~에 기댄 것이다, ~에 의존하는 것이다' 라고 해석함.
     * ~ ra A hacita. [S] ra. : A가 ~방향으로 회전된 것이다, 순환된 것이다
 * **tes** : 먹힌 것이다, 삼켜진 것이다
@@ -162,8 +162,8 @@
 **예문**
 * ciya tri cito non ha cira raya netera soos. soos citaya cira ra ta. ei ra.
   * 해석 : 작은 것이 밝은 동시에 관측된 것이 되는 것과 크게 관련되어 그에 의해 사용되는 것이 금속이다(그의 광학 현미경). 금속이 죽은 것이 되는 것과 크게 관련되어 이자는 존재하는 것이다. 내가 원인이다(이자는 광학 현미경이 부서진 것이 되는 것의 원인이며 내가 모든 일의 원인이다[내가 이자에게 명령했다]).
-* hura hatate cira netera soos. ciei neyatera cito hate cira soos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non 
-  * 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되다. 
+* hura hatate cira netera soos. ciei neyatera cito hate cira soos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra.
+  * 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다.
 
 
 * **구상 중**

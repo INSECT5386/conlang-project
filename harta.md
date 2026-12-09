@@ -216,7 +216,7 @@
 **예문**
 * ciya tri hasoos netera ei cira raya citayate.
   * 해석 : 그자가 공격받은 것이 되는 것에 크게 관련되어 나에 의해 사용되는 작은 것 밝게 감지하는 도구. (나는 광학 현미경으로 그를 공격하다).
-* ciei neterasanya cito nete hatatesoos cira ciei neyatera cito hate. hatate, ciei ha ra soos, ciei ra cito non soohu sanra ron sooshu non sooshuya cito cita cira ciei tane sanya soos.
+* ciei neterasanya cito nete hatatesoos cira ciei neyatera cito hate. hatate, ciei ha ra soos, ciei ra cito non sooshu sanra ron sooshu non sooshuya cito cita cira ciei tane sanya soos.
   * 우리가 노동하는 것이 되어야 하는 상황이 주어진 것이 되다 생각하는 도구에게 우리가 쉬는 상황이 뒤쫓히는 것과 관련되어(우리가 쉬는 상황을 선호하는 것과 크게 관련되어 AI에게 우리가 노동해야 하는 상황이 주어진 것이 되다). 그러면, 
 
 

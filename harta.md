@@ -180,8 +180,8 @@
 **예문**
 * raya citayate cira ei netera ciya tri hasoos.
   * 해석 : 그자가 공격받은 것이 되는 것에 크게 관련되어 나에 의해 사용되는 작은 것 밝게 감지하는 도구. (나는 광학 현미경으로 그를 공격하다).
-* hura hatate cira netera soos. ciei neyatera cito hate cira soos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
-  * 흔한 것이 가공된 정보가 되는 것과 크게 관련되어 사용되는 것이 금속이다(AI). 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 금속에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
+* ciei neyatera cito hate cira hura hatatesoos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
+  * 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 흔한 것 생각하는 도구에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
 
 
 * **구상 중**

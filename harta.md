@@ -203,7 +203,7 @@
 * **hen**
   * 활용법
     * ~ hen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
-    * -- cu ~ hen cira --. : ~에게 기댄 것, ~에 의존하는 것
+    * -- cu ~ hen cira --. : ~에게 기댄 것이다, ~에 의존하는 것이다
     * ~ hencita. : ~의 방향으로 회전하는/순환하는 것
 * **tes** : 먹힌 것, 삼켜진 것
    * teste : 씹힌 것, 깨물린 것
@@ -232,8 +232,5 @@
 **예문**
 * raya cu citayate cira ciya tri hasoos cu ei netera.
   * 해석 : 그자가 공격받은 것이 되는 것의 원인으로서 작은 것 밝게 감지하는 도구는 나에 의해 사용되는 것이 되다. (나는 광학 현미경으로 그를 공격하다).
-* ciei neyatera cito hate cira hura hatatesoos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
-  * 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 흔한 것 생각하는 도구에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
-
-* ciei cusanya netera cito cu hatatesoos nete. netera, ciei cu neyatera. hate, sooshuya non sooshu ron sooshu cu sanra cito cu cita cito non
-  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 금속에게 주어진 것이 되는 방식으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 살아있는 것이 되는 동시에
+* ciei cusanya netera cito cu hatatesoos nete. netera, ciei cu neyatera. hate, sooshuya non sooshu ron sooshu cu sanra cito cu cita cito non ciei cu soos hen cira ciei. hatate, ciei cune soos sanya.
+  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 금속에게 주어진 것이 되는 방식으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다. 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

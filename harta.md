@@ -155,18 +155,18 @@
     * cisantesoos : 발사기/투척기/날리는 도구
     * cisanteto : 발사하는 장소/던지는 장소/날리는 장소
 * **ron**
-  * ronte : 찔린 것
-    * rontesoos : 찌르는 도구
-    * ronteto : 찌르는 장소
+    * ~ ron. : ~에 박힌 것/고정된 것, ~에게 약속된 것
+    * ~ ron cira ~. : ~에 의해 결심된/결정된 것
+    * A non B ron. : A와 B 사이에 위치하는 것
+    * ronte : 찔린 것
+      * rontesoos : 찌르는 도구
+      * ronteto : 찌르는 장소
     * cironte : 뚫린 것
       * cirontesoos : 뚫는 도구
       * cironteto : 뚫는 장소
     * ciyaronte : 눌린 것, 밟힌 것, 제압된 것
       * ciyarontesoos : 누르는 도구/제압 도구
       * ciyaronteto : 누르는 장소/제압하는 것들의 장소
-  * ~ ron. : ~에 박힌 것/고정된 것, ~에게 약속된 것
-  * ~ ron cira ~. : ~에 의해 결심된/결정된 것
-  * A non B ron. : A와 B 사이에 위치하는 것
 * **ha**: 감지된 것, 느껴진 것
   * hasoos : 감지하는 도구/센서/관측기
   * hato : 감지하는 장소/느끼는 장소/관측소
@@ -193,21 +193,21 @@
    * neyates : 핥아진 것, 겉이 먹힌 것
 * **si** : 잘린 것, 찢어진 것, 풀린 것, 열린 것
   * 분류사형 : 신체 부위, 생체 기관, 소기관
-  * sira : 부드러운 것, 얇은 것, 약한 것
-    * cisira : 흐르는 것, 액체
-      * cisiranoa : 공기, 기체
-  * sisoos : 자르는/찢는 도구, 푸는/여는 도구
-    * sisoosra : 날카로운 것
-    * sisoosraya : 무딘 것
   * sito : 자르는/찢는 장소, 푸는/여는 장소
   * site : 베인 것, 할퀴어진 것
-  * ciyasi : 갈린 것, 긁힌 것
-    * ciyasisoosra : 거친 것, 미끄럽지 않은 것
-    * ciyasisoosraya : 매끈한 것, 미끄러운 것
   * siya : 붙여진 것, 꿰매진 것, 묶인 것, 닫힌 것
     * siyara : 단단한 것, 강한 것, 굵은 것, 두꺼운 것
     * siyasoos : 붙이는/꿰매는 도구, 묶는/닫는 도구
     * siyato : 붙이는/꿰매는 장소, 묶는/닫는 장소
+  * sisoos : 자르는/찢는 도구, 푸는/여는 도구
+    * sisoosra : 날카로운 것
+    * sisoosraya : 무딘 것
+  * ciyasi : 갈린 것, 긁힌 것
+    * ciyasisoosra : 거친 것, 미끄럽지 않은 것
+    * ciyasisoosraya : 매끈한 것, 미끄러운 것
+  * sira : 부드러운 것, 얇은 것, 약한 것
+    * cisira : 흐르는 것, 액체
+      * cisiranoa : 공기, 기체
 ---
 
 **예문**

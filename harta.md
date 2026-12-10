@@ -25,7 +25,7 @@
   * 1. X cu Y non tate. : X는 Y를 흉내내다, 인 척하다, 위장하다, Y인 것처럼 보이다
   * 2. X cu Y. : X는 Y이다, 가 되다
   * 3. X cu Y cito non Z. : X는 Y인 동시에 Z이다, 가 되다
-* **2번 활용, 수**
+* **1번 활용, 수**
 1. 곱 연산은 큰 수일 수록 A에 가까이 위치함
 2. A nete B nete... : A + B + ...
 3. A neyate B neyate ... : A - B - ...

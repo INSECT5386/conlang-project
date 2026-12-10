@@ -47,7 +47,7 @@
 * **ray** : 세 개
 * **cay** : 다섯 개
 * **noa** : 눈에 보이지 않는 무언가, 투명한 것
-* **soos** : 금속
+* **ny** : 금속
   * 분류사형 : -상황의 원인인 인공물/도구/기계
 * **nana** : 어머니
   * nanara : 여자
@@ -67,16 +67,16 @@
   * ciya : 작은 것, 어린 것
     * 접두사형 : 작게
 * **tri** : 밝은 것
-  * trisoos : 밝히는 도구
+  * triny : 밝히는 도구
   * trito : 밝히는 장소
   * triya : 어두운 것
 * **ca** : 뜨거운 것, 따뜻한 것
-  * casoos : 가열하는 도구
+  * cany : 가열하는 도구
   * cato : 가열하는 장소
   * trica : 밝고 뜨거운 것, 항성
     * tricacito : 낮
   * caya : 차가운 것, 시원한 것
-    * cayasoos : 냉각하는 도구
+    * cayany : 냉각하는 도구
     * cayato : 냉각하는 장소
     * tricaya : 밝고 차가운 것, 달/위성
       * tricayacito : 밤
@@ -88,24 +88,24 @@
   * teya : 곧게 펴진 것, 직선, 승리한 것
   * cite : 꺾인 것, 부러진 것, 접힌 것, 패배한 것
 * **ta** : 위치하는 것, 존재하는 것
-  * tasoos : 만드는/창조하는 도구
+  * tany : 만드는/창조하는 도구
   * tato : 만드는/창조하는 장소
   * citota : 현실, 사실
   * taya : 위치하지 않는 것, 존재하지 않는 것, 0
-    * tayasoos : 완전히 없던 것으로 만드는 도구
+    * tayany : 완전히 없던 것으로 만드는 도구
     * tayato : 완전히 없던 것으로 만드는 장소
   * tate : 이동된 것, 변환된 것, 다른 것
-    * tatesoos : 이동시키는 도구, 변환기
+    * tateny : 이동시키는 도구, 변환기
     * tateto : 이동시키는 장소, 변환하는 장소
     * tatesi : 생물의 이동 기관
     * tatene : 변환될 가능성이 있다, 에너지
   * cita : 거주하는 것, 살아있는 것(생물)
     * 접미사형 : 살아있는(지속되는) 것
     * 거주하는 곳이 생물이라면, '기생하는 것' 로 해석함.
-    * citasoos : 기능/생명을 유지시키는 도구
+    * citany : 기능/생명을 유지시키는 도구
     * citato : 거주지/서식지/병원
   * citaya : 거주하지 않는 것, 죽은 것
-    * citayasoos : 기능/생명을 없애는 도구
+    * citayany : 기능/생명을 없애는 도구
     * citayato : 거주하지 않는 장소/죽이는 장소
     * citayate : 공격받은 것, 충돌한 것
     * citayara : 손상된 것, 다친 것
@@ -120,13 +120,13 @@
   * ~ cito non --. : ~와 동시에, ~와 함께
 * **hu** : 앞, 소모되는 것
   * 접미사형 : 이후, 미래
-  * husoos : 소모시키는 도구
+  * huny : 소모시키는 도구
   * huto : 소모시키는 장소
   * hute : 앞을 향해 이동된 것, 밀려난 것
   * hura : 흔한 것, 많은 것, 다수
     * cihura : 모든 것
   * huya : 뒤, 보호받는/숨겨진 것
-    * huyasoos : 보호하는/숨기는 도구
+    * huyany : 보호하는/숨기는 도구
     * huyato : 보호소, 숨기는 장소
     * 접미사형 : 이전, 과거
     * huyate : 뒤를 향해 이동된 것, 당겨진 것
@@ -134,28 +134,28 @@
 * **ne** : 안, 구성 요소
   * 접미사형 : 가능성이 있다
   * nete : 안을 향해 이동된 것, 참여/통합된 것, 잡힌/주어진 것
-    * netesoos : 참여/통합시키는 도구, 잡는 도구
+    * neteny : 참여/통합시키는 도구, 잡는 도구
     * neteto : 참여/통합시키는 장소, 잡는 장소
   * netera : 휘둘리는/흔들리는 것, 사용되는/노동하는 것
-    * neterasoos : 도구
+    * neterany : 도구
     * ~. netera, --. : ~ 방법/방식으로
   * cinete : 쥐어짜이는/착취당하는 것
-    * cinetesoos : 쥐어짜는 도구, 착취하는 도구
+    * cineteny : 쥐어짜는 도구, 착취하는 도구
     * cineteto : 쥐어짜는 장소, 착취하는 장소
   * netecita : 모인/모집된 것
-    * netecitasoos : 모으는/모집하는 도구
+    * netecitany : 모으는/모집하는 도구
     * netecitato : 모으는/모집하는 장소
   * neteha : 기록/녹음된 것, 알려진 것
-    * netehasoos : 기록하는/녹음하는 도구, 알리는 도구
+    * netehany : 기록하는/녹음하는 도구, 알리는 도구
     * netehato : 기록하는/녹음하는 장소, 알리는 장소
   * neya : 밖, 구성 요소가 아닌 것
     * 접미사형 : 가능성이 없다
     * neyate : 밖을 향해 이동된 것, 추출/퇴출/분리된 것, 버려진 것
-      * neyatesoos : 추출/퇴출/분리시키는 도구, 버리는 도구
+      * neyateny : 추출/퇴출/분리시키는 도구, 버리는 도구
       * neyateto : 추출/퇴출/분리시키는 장소, 버리는 장소
     * neyatera : 휘둘리지 않는/흔들리지 않는 것, 휴식하는 것, 잠든 것
     * neyacite : 퍼뜨려진/분산된 것
-      * neyacitesoos : 퍼뜨리는/분산시키는 도구
+      * neyaciteny : 퍼뜨리는/분산시키는 도구
       * neyaciteto : 퍼뜨리는/분산시키는 장소
     * neteranoa : 소리, 진동
 * **san** : 위, 지도자/상사, 지탱되는/들려있는 것
@@ -165,40 +165,40 @@
   * sante : 위를 향해 이동된 것, 신뢰받는 것
   * sanra : 개선된 것, 발전된 것
   * sancita : 쌓인/누적된 것
-    * sancitasoos : 쌓는/누적시키는 도구
+    * sancitany : 쌓는/누적시키는 도구
     * sancitato : 쌓는/누적시키는 장소
   * sanya : 아래, 종속된/지배받는 것
     * 접미사형 : 의무가 있다
-    * sanyasoos : 종속시키는/지배하는 도구, 운영하는 도구
+    * sanyany : 종속시키는/지배하는 도구, 운영하는 도구
     * sanyato : 종속시키는/지배하는 장소, 운영하는 장소
     * sanyate : 아래를 향해 이동된 것, 불신/비난의 대상
     * sanyara : 쇠퇴한 것, 망쳐진 것
   * cisan : 공중/하늘, 절대자
     * cisante : 날려진/던져진/발사된 것, 되돌릴 수 없는 것
-    * cisantesoos : 발사기/투척기/날리는 도구
+    * cisanteny : 발사기/투척기/날리는 도구
     * cisanteto : 발사하는 장소/던지는 장소/날리는 장소
 * **ron**
     * ~ ron. : ~에 박힌 것/고정된 것, ~에게 약속된 것
     * ~ ron cira ~. : ~에 의해 결심된/결정된 것
     * A non B ron. : A와 B 사이에 위치하는 것
     * ronte : 찔린 것
-      * rontesoos : 찌르는 도구
+      * ronteny : 찌르는 도구
       * ronteto : 찌르는 장소
     * cironte : 뚫린 것
-      * cirontesoos : 뚫는 도구
+      * cironteny : 뚫는 도구
       * cironteto : 뚫는 장소
     * ciyaronte : 눌린 것, 밟힌 것, 제압된 것
-      * ciyarontesoos : 누르는 도구/제압 도구
+      * ciyaronteny : 누르는 도구/제압 도구
       * ciyaronteto : 누르는 장소/제압하는 것들의 장소
 * **ha**: 감지된 것, 느껴진 것
   * hasoos : 감지하는 도구/센서/관측기
   * hato : 감지하는 장소/느끼는 장소/관측소
   * hanecita : 수집된 정보, 조사된 것
-    * hanecitasoos : 정보 수집 도구/조사하는 도구
+    * hanecitany : 정보 수집 도구/조사하는 도구
     * hanecitato : 정보 수집 대한 장소/조사하는 장소
   * hatate : 생각된 것, 가공된 정보, 가공된 지식
     * ~. hatate, --. : 그러면, ~라는 조건하에
-    * hatatesoos : 생각하는 도구/정보 가공 도구
+    * hatateny : 생각하는 도구/정보 가공 도구
   * hate : 뒤쫓히는 것, 목표
     * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
     * hatera : 좋은 것
@@ -216,18 +216,18 @@
    * neyates : 핥아진 것, 겉이 먹힌 것
 * **si** : 잘린 것, 찢어진 것, 풀린 것, 열린 것
   * 분류사형 : 신체 부위, 생체 기관, 소기관
-  * sisoos : 자르는/찢는 도구, 푸는/여는 도구
-    * sisoosra : 날카로운 것
-    * sisoosraya : 무딘 것
+  * siny : 자르는/찢는 도구, 푸는/여는 도구
+    * sinyra : 날카로운 것
+    * sinyraya : 무딘 것
   * sito : 자르는/찢는 장소, 푸는/여는 장소
   * site : 베인 것, 할퀴어진 것
   * siya : 붙여진 것, 꿰매진 것, 묶인 것, 닫힌 것
     * siyara : 단단한 것, 강한 것, 굵은 것, 두꺼운 것
-    * siyasoos : 붙이는/꿰매는 도구, 묶는/닫는 도구
+    * siyany : 붙이는/꿰매는 도구, 묶는/닫는 도구
     * siyato : 붙이는/꿰매는 장소, 묶는/닫는 장소
   * ciyasi : 갈린 것, 긁힌 것
-    * ciyasisoosra : 거친 것, 미끄럽지 않은 것
-    * ciyasisoosraya : 매끈한 것, 미끄러운 것
+    * ciyasinyra : 거친 것, 미끄럽지 않은 것
+    * ciyasinyraya : 매끈한 것, 미끄러운 것
   * sira : 부드러운 것, 얇은 것, 약한 것
     * cisira : 흐르는 것, 액체
       * cisiranoa : 공기, 기체

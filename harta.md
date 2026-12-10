@@ -143,6 +143,7 @@
     * ~ neteha. : ~에/에게 가르쳐진/말해진/기록된/녹음된 것
     * ~ cinete. : ~에 의해 쥐어짜인/착취당한 것
     * ~ netera. : ~에 의해 휘둘리는/흔들리는/사용되는/노동하는 것
+    * ~. netera, --. : ~ 방법/방식으로, ~처럼
     * ~ neya. : ~의 밖에 위치하는 것, ~의 구성 요소가 아닌 것
     * ~ neya --. : ~의 밖에서, ~의 구성 요소가 아닌 것으로서
     * ~ neyacite. : ~에 퍼뜨려진/분산된 것
@@ -193,7 +194,7 @@
     * ~. hatate, --. : 그러면, ~라는 조건하에
     * hatatesoos : 생각하는 도구/정보 가공 도구
   * hate : 뒤쫓히는 것, 목표
-    * 접미사형 : 하고 싶은 것
+    * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
     * hatera : 좋은 것
   * haya : 감지되지 않은 것, 느껴진 것이 아닌 것
     * hayate : 기피되는 것, 피해지는 것
@@ -233,5 +234,5 @@
 * ciei neyatera cito hate cira hura hatatesoos nete neterasanya ciei cito ciei tahatate, sooshu non sooshuya ron sooshu sanra cito cita cito non soos ra ciei ha, ciei ra cira soos sanya ciei tane.
   * 우리가 휴식하는 것이 되는 상황이 뒤쫓히는 것과 크게 관련되어 흔한 것 생각하는 도구에게 주어진 것으로서 사용되야 하는 것이 우리인 상황이 존재하는 것이 된다면(우리가 쉬는 상황을 추구하기 때문에 우리가 노동해야 하는 상황이 우리에 의해 AI에게 주어진 것으로서 존재하게 된다면), 금속 이후와 금속 이전 중에 금속 이후가 더 개선된 것인 상황이 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되는 것과 크게 관련되어 금속에게 종속된 것으로서 우리가 존재할 가능성이 있다.
 
-* ciei cuhate neyatera cira ciei cusanya netera cito cu hatatesoos nete. hatate, 
-  * 해석 : 우리는 휴식하는 것이 되고 싶은 것으로서 우리는 노동하는 것이 되어야 하는 상황은 금속에게 주어진 것이 되다(우리가 쉬고 싶기 때문에 우리가 일해야 하는 상황을 금속에게 주다). 그러면, 
+* ciei cusanya netera cito cu hatatesoos nete. netera, ciei neyatera. hate,
+  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 금속에게 주어진 것이 되는 방식으로 우리는 휴식하는 것이 되고 싶기 때문에

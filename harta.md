@@ -136,8 +136,12 @@
   * nete : 안을 향해 이동된 것, 참여/통합된 것, 잡힌/주어진 것
     * neteny : 참여/통합시키는 도구, 잡는 도구
     * neteto : 참여/통합시키는 장소, 잡는 장소
+    * netesi : 손, 발
   * netera : 휘둘리는/흔들리는 것, 사용되는/노동하는 것
     * neterany : 도구
+    * neterato : 사용하는/노동시키는 장소
+    * neterasi : 팔
+    * neteranoa : 소리, 파동
     * ~. netera, --. : ~ 방법/방식으로
   * cinete : 쥐어짜이는/착취당하는 것
     * cineteny : 쥐어짜는 도구, 착취하는 도구
@@ -157,11 +161,11 @@
     * encite : 퍼뜨려진/분산된 것
       * enciteny : 퍼뜨리는/분산시키는 도구
       * enciteto : 퍼뜨리는/분산시키는 장소
-    * neteranoa : 소리, 진동
 * **san** : 위, 지도자/상사, 지탱되는/들려있는 것
   * 접미사형 : 권한/자격이 있다
   * sanny : 집권시키는 도구, 지탱하는/들어올리는 도구
   * santo : 집권시키는 장소, 지탱하는/들어올리는 장소
+  * sansi : 다리
   * sante : 위를 향해 이동된 것, 신뢰받는 것
   * sanra : 개선된 것, 발전된 것
   * sancita : 쌓인/누적된 것
@@ -190,15 +194,22 @@
     * icronte : 눌린 것, 밟힌 것, 제압된 것
       * icronteny : 누르는 도구/제압 도구
       * icronteto : 누르는 장소/제압하는 것들의 장소
+      * icrontesi : 발
 * **ha**: 감지된 것, 느껴진 것
   * hany : 감지하는 도구/센서/관측기
   * hato : 감지하는 장소/느끼는 장소/관측소
+  * hasi : 감각 기관
+    * ti hasi : 눈, 시각
+    * noa hasi : 코, 후각
+    * neteranoa hasi : 귀, 청각
   * hanecita : 수집된 정보, 조사된 것
     * hanecitany : 정보 수집 도구/조사하는 도구
     * hanecitato : 정보 수집 대한 장소/조사하는 장소
   * hatate : 생각된 것, 가공된 정보, 가공된 지식
     * ~. hatate, --. : 그러면, ~라는 조건하에
     * hatateny : 생각하는 도구/정보 가공 도구
+    * hatateto : 생각하는 장소/정보 가공 장소
+    * hatatesi : 뇌
   * hate : 뒤쫓히는 것, 목표
     * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
     * hatera : 좋은 것
@@ -215,6 +226,7 @@
    * tesra : 먹힐 수 있는 성질, 음식
    * tesar : 독
    * entes : 핥아진 것, 겉이 먹힌 것
+   * tessi : 입-소화 기관
 * **si** : 잘린 것, 찢어진 것, 풀린 것, 열린 것
   * 분류사형 : 신체 부위, 생체 기관, 소기관
   * siny : 자르는/찢는 도구, 푸는/여는 도구
@@ -222,6 +234,7 @@
     * sinyar : 무딘 것
   * sito : 자르는/찢는 장소, 푸는/여는 장소
   * site : 베인 것, 할퀴어진 것
+    * sitesi : 손톱, 발톱
   * is : 붙여진 것, 꿰매진 것, 묶인 것, 닫힌 것
     * isra : 단단한 것, 강한 것, 굵은 것, 두꺼운 것
     * isny : 붙이는/꿰매는 도구, 묶는/닫는 도구
@@ -239,6 +252,5 @@
 * ic hany : 작은 것을 보는 도구, 현미경
 * ic ti hany : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteny cu cisante. netera, ciatny : 찌르는 도구를 던지는 방식으로 죽이는 도구, 투창 보조 기구
-* hatatesi : 뇌
 * ciei cunas netera cito cu hatateny nete. netera, ciei cu entera. hate, nyuh non nyhu ron nyhu cu sanra cito cu cita cito non ciei cu ny hen cira ciei. hatate, ciei cune ny nas.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 이전 AI와 이후 AI 중 이후 AI가 더 개선된 것인 상황은 지속되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

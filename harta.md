@@ -233,4 +233,4 @@
 * raya cu citayate cira ciya tri hasoos cu ei netera.
   * 해석 : 그자가 공격받은 것이 되는 것의 원인으로서 작은 것 밝게 감지하는 도구는 나에 의해 사용되는 것이 되다. (나는 광학 현미경으로 그를 공격하다).
 * ciei cusanya netera cito cu hatatesoos nete. netera, ciei cu neyatera. hate, sooshuya non sooshu ron sooshu cu sanra cito cu cita cito non ciei cu soos hen cira ciei. hatate, ciei cune soos sanya.
-  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 금속에게 주어진 것이 되는 방식으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다. 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.
+  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방식으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다. 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

@@ -66,20 +66,20 @@
   * 접두사형 : 크게
   * ciya : 작은 것, 어린 것
     * 접두사형 : 작게
-* **tri** : 밝은 것
-  * triny : 밝히는 도구
-  * trito : 밝히는 장소
-  * triya : 어두운 것
+* **ti** : 밝은 것
+  * tiny : 밝히는 도구
+  * tito : 밝히는 장소
+  * tiya : 어두운 것
 * **ca** : 뜨거운 것, 따뜻한 것
   * cany : 가열하는 도구
   * cato : 가열하는 장소
-  * trica : 밝고 뜨거운 것, 항성
-    * tricacito : 낮
+  * tica : 밝고 뜨거운 것, 항성
+    * ticacito : 낮
   * caya : 차가운 것, 시원한 것
     * cayany : 냉각하는 도구
     * cayato : 냉각하는 장소
-    * tricaya : 밝고 차가운 것, 달/위성
-      * tricayacito : 밤
+    * ticaya : 밝고 차가운 것, 달/위성
+      * ticayacito : 밤
 * **ei** : 나
   * ciei : 우리
 * **ya** : 반대의 것, 대칭점으로 이동된 것
@@ -237,7 +237,7 @@
 * raya ra hany : 먼 곳을 가깝게 보는 도구, 망원경
 * ra ci hany : 가까운 곳을 크게 보는 도구, 돋보기
 * ciya hany : 작은 것을 보는 도구, 현미경
-* ciya tri hany : 작은 것을 밝게 보는 도구, 광학 현미경
+* ciya ti hany : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteny cisante. netera, citayany : 찌르는 도구를 던지는 방식으로 죽이는 도구, 투창 보조 기구
 * hatatesi : 뇌
 * ciei cusanya netera cito cu hatateny nete. netera, ciei cu neyatera. hate, nyhuya non nyhu ron nyhu cu sanra cito cu cita cito non ciei cu ny hen cira ciei. hatate, ciei cune ny sanya.

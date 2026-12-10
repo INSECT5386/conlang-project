@@ -227,9 +227,9 @@
     * sisoosraya : 무딘 것
   * sito : 자르는/찢는 장소, 푸는/여는 장소
   * site : 베인 것, 할퀴어진 것
-  * neyasi : 갈린 것, 긁힌 것
-    * neyasisoosra : 거친 것, 미끄럽지 않은 것
-    * neyasisoosraya : 매끈한 것, 미끄러운 것
+  * ciyasi : 갈린 것, 긁힌 것
+    * ciyasisoosra : 거친 것, 미끄럽지 않은 것
+    * ciyasisoosraya : 매끈한 것, 미끄러운 것
   * siya : 붙여진 것, 꿰매진 것, 묶인 것, 닫힌 것
     * siyara : 단단한 것, 강한 것, 굵은 것, 두꺼운 것
     * siyasoos : 붙이는/꿰매는 도구, 묶는/닫는 도구

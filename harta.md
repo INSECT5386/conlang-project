@@ -233,6 +233,11 @@
       * cisiranoa : 공기, 기체
 ---
 
-**예문**
+**예문, 예시 조어**
+* raya ra hasoos : 먼 곳을 가깝게 보는 도구, 망원경
+* ra ci hasoos : 가까운 곳을 크게 보는 도구, 돋보기
+* ciya hasoos : 작은 것을 보는 도구, 현미경
+* ciya tri hasoos : 작은 것을 밝게 보는 도구, 광학 현미경
+* 
 * ciei cusanya netera cito cu hatatesoos nete. netera, ciei cu neyatera. hate, sooshuya non sooshu ron sooshu cu sanra cito cu cita cito non ciei cu soos hen cira ciei. hatate, ciei cune soos sanya.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 살아있는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 이전 AI와 이후 AI 중 이후 AI가 더 개선된 것인 상황은 지속되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

@@ -118,21 +118,21 @@
     * ciar : 크게 무관한 것, 원인이 아닌 것
 * **non** : 옆, 친구/동료
   * ~ cito non --. : ~와 동시에, ~와 함께
-* **hu** : 앞, 소모되는 것
+* **so** : 앞, 소모되는 것
   * 접미사형 : 이후, 미래
-  * huny : 소모시키는 도구
-  * huto : 소모시키는 장소
-  * husi : 몸통 앞면 전체
-  * hute : 앞을 향해 이동된 것, 밀려난 것
-  * hura : 흔한 것, 많은 것, 다수
-    * cihura : 모든 것
-  * uh : 뒤, 보호받는/숨겨진 것
+  * sony : 소모시키는 도구
+  * soto : 소모시키는 장소
+  * sosi : 몸통 앞면 전체
+  * sote : 앞을 향해 이동된 것, 밀려난 것
+  * sora : 흔한 것, 많은 것, 다수
+    * cisora : 모든 것
+  * os : 뒤, 보호받는/숨겨진 것
     * 접미사형 : 이전, 과거
-    * uhny : 보호하는/숨기는 도구
-    * uhto : 보호소, 숨기는 장소
-    * uhsi : 등, 몸통 뒷면 전체
-    * uhte : 뒤를 향해 이동된 것, 당겨진 것
-    * uhra : 희귀한 것, 적은 것, 소수
+    * osny : 보호하는/숨기는 도구
+    * osto : 보호소, 숨기는 장소
+    * ossi : 등, 몸통 뒷면 전체
+    * oste : 뒤를 향해 이동된 것, 당겨진 것
+    * osra : 희귀한 것, 적은 것, 소수
 * **ne** : 안, 구성 요소
   * 접미사형 : 가능성이 있다
   * nete : 안을 향해 이동된 것, 참여/통합된 것, 잡힌/주어진 것
@@ -249,5 +249,5 @@
 * ic hany : 작은 것을 보는 도구, 현미경
 * ic ti hany : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteny cu cisante. netera, atny : 찌르는 도구를 던지는 방식으로 죽이는 도구, 투창 보조 기구
-* ciei cunas netera cito cu tatehany nete. netera, ciei cu entera. hate, nyuh non nyhu ron nyhu cu sanra cito cu ta cito non ciei cu ny hen cira ciei. tateha, ciei cune ny nas.
+* ciei cunas netera cito cu tatehany nete. netera, ciei cu entera. hate, nyos non nyso ron nyso cu sanra cito cu ta cito non ciei cu ny hen cira ciei. tateha, ciei cune ny nas.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 이전 AI와 이후 AI 중 이후 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

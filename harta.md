@@ -111,12 +111,12 @@
     * raar- : 배치하는/이동시키는-
     * raarne : 이동될 가능성이 있다, 에너지
 * **so** : 앞, 소모되는 것, (앞을 향해 밀려나는 것)
-  * -- cito cu (~, 생략 가능) so. : --상황은 (~보다) 미래이다.
+  * -- cito (~, 생략 가능) so. : --상황은 (~보다) 미래이다.
   * so- : 앞면의-, 소모시키는-
   * sora : 흔한 것, 많은 것, 다수
     * cisora : 모든 것
   * os : 뒤, 보호받는/숨겨진 것, (뒤를 향해 당겨지는 것)
-    * -- cito cu (~, 생략 가능) os. : --상황은 (~보다) 과거이다.
+    * -- cito (~, 생략 가능) os. : --상황은 (~보다) 과거이다.
     * osra : 희귀한 것, 적은 것, 소수
     * os- : 뒷면의-, 보호하는/숨기는-
   * soos : 중심, 보통의/평범한/보편적인 것
@@ -177,7 +177,7 @@
       * 접미사형 : 하기 싫은 것
 * **hen**
   * ~ hen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
-  * A cu ~ hen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
+  * A ~ hen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
   * ~ henta. : ~의 방향으로 회전하는/순환하는 것
 * **tes** : 먹힌 것, 삼켜진 것
    * teste : 씹힌 것, 깨물린 것
@@ -211,8 +211,7 @@
 * ic hani : 작은 것을 보는 도구, 현미경
 * ic ti hani : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteni cu cisan. nera, atni : 찌르는 도구를 하늘로 이동시켜서 죽이는 도구, 투창 보조 기구
-* ciei cunas nera cito cu tahani ne. nera, ciei cu enra. hate, oscito ni sannas socito ni ron socito ni cu sanra cito cu ta cito sannas ciei cu ni hen cira ciei. taha, (ciei cune ni nas. cito so)
-  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.
-
+* ciei neranas cito tahani ne. nera, ciei enra. hate, oscito ni sannas socito ni ron socito ni sanra cito ta cito sannas ciei ni hen cira ciei. taha, ciei ni nas cito sone.
+  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 
 * 같은, 변환

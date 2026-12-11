@@ -157,7 +157,7 @@
   * cisan : 공중/하늘, 절대자, 되돌릴 수 없는 것
     * cisan- : 하늘로 이동시키는-, 발사/투척/날리는-
   * sannas : 옆, 친구/동료
-    * ~ cito sannas --. : ~와 동시에, ~와 함께
+    * ~ sannascito --. : ~와 동시에, ~와 함께
 * **ron**
     * ~ ron. : ~에 박힌 것/고정된 것, ~에게 약속된 것
     * ~ ron cira ~. : ~에 의해 결심된/결정된 것
@@ -211,7 +211,7 @@
 * ic hani : 작은 것을 보는 도구, 현미경
 * ic ti hani : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteni cu cisan. nera, atni : 찌르는 도구를 하늘로 이동시켜서 죽이는 도구, 투창 보조 기구
-* ciei neranas cito tahani ne. nera, ciei enra. hate, oscito ni sannas socito ni ron socito ni sanra cito ta cito sannas ciei ni hen cira ciei. taha, ciei ni nas cito sone.
+* ciei neranas cito tahani ne. nera, ciei enra. hate, oscito ni sannas socito ni ron socito ni sanra cito ta sannascito ciei ni hen cira ciei. taha, ciei ni nas cito sone.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 
 * 같은, 변환

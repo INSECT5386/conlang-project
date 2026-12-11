@@ -205,7 +205,7 @@
   * hasi : 감각 기관
     * ti hasi : 눈, 시각
     * noa hasi : 코, 후각
-    * neteranoa hasi : 귀, 청각
+    * neranoa hasi : 귀, 청각
   * hate : 뒤쫓히는 것, 목표
     * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
   * ah : 감지되지 않은 것, 느껴진 것이 아닌 것

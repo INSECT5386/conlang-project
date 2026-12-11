@@ -19,11 +19,11 @@
 3. 감정 어휘를 만드는 경우에는 상황을 서술하고 해당 상황에 대한 자신의 평가를 내리는 식으로 서술한다.
 4. 만약, '정의법' 을 사용해 조어할 수 없는 개념이라면, 해당 개념을 정의하는 식으로 서술한다.
 * **구조**
-* A B. : 'A가 B가 되다' 의 뜻을 가짐.
-* -- cito B : 문장 -- 를 A로 취급하여 B에게 넘김.
-* -- cito (?) [so/os] : --상황은 (?보다) [미래에/과거에] 있다.
+* A cu B. : 'A가 B가 되다' 의 뜻을 가짐.
+* -- cito cu B : 문장 -- 를 A로 취급하여 B에게 넘김.
+* -- cito cu (?) [so/os] : --상황은 (?보다) [미래에/과거에] 있다.
 1. 현재이라면, 'cito (~)...' 부분이 완전히 생략되며, '(?)' 는 비교 대상이 없다면 생략됨.
-* [ra/so/ne/san/ron 계열 단어] ~ : '~의 [위치]에 위치하는 것', '~의 [은유된 뜻]' 으로 해석됨.
+* ~ [ra/so/ne/san/ron 계열 단어] : '~의 [위치]에 위치하는 것', '~의 [은유된 뜻]' 으로 해석됨.
 1. 위 구조가 'B' 위치에 있다면, '~의 [위치]로 이동된 것' 으로 해석됨.
 * **수**
 1. 곱 연산은 큰 수일 수록 A에 가까이 위치함
@@ -174,7 +174,7 @@
       * 접미사형 : 하기 싫은 것
 * **hen**
   * ~ hen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
-  * A ~ hen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
+  * A cu ~ hen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
   * ~ henta. : ~의 방향으로 회전하는/순환하는 것
 * **tes** : 먹힌 것, 삼켜진 것
    * teste : 씹힌 것, 깨물린 것
@@ -208,7 +208,7 @@
 * ic hani : 작은 것을 보는 도구, 현미경
 * ic ti hani : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteni cisan. nera, atni : 찌르는 도구를 하늘로 이동시켜서 죽이는 도구, 투창 보조 기구
-* ciei neranas cito tahani ne. nera, ciei enra. hate, oscito ni sannas socito ni ron socito ni sanra cito ta sannascito ciei ni hen cira ciei. taha, ciei ni nas cito sone.
+* ciei cunas nera cito cu tahani ne. nera, ciei cu enra. hate, oscito ni sannas socito ni ron socito ni cu sanra cito cu ta sannascito ciei cu ni hen cira ciei. taha, ciei cune ni nas cito so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 
 * 같은, 변환

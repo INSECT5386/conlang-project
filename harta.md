@@ -24,7 +24,7 @@
 * 1. 문장 구조
   * 1. X cu Y non tate. : X는 Y를 흉내내다, 인 척하다, 위장하다, Y인 것처럼 보이다
   * 2. X cu Y. : X는 Y이다, 가 되다
-  * 3. X cu Y cito non Z. : X는 Y인 동시에 Z이다, 가 되다
+  * 3. X cu Y cito sannas Z. : X는 Y인 동시에 Z이다, 가 되다
 * 2. 구조에 따른 해석
   * 1. 위치와 관련된 단어가 문장에서 '~ [위치].' 형태로 쓰였다면, '~의 [위치]에 위치하는 것' 그리고, '~의 [은유된 뜻]' 으로 해석됨.
   * 2. 위치와 관련된 단어가 문장에서 '~ [위치] --.' 형태로 쓰였다면, '~의 [위치]에서' 그리고, '~의 [은유된 뜻]으로서' 으로 해석됨.
@@ -116,8 +116,6 @@
   * ar : 먼 곳, 무관한 것, 저것, 그것
     * arte : 먼 곳을 향해 이동된 것
     * ciar : 크게 무관한 것, 원인이 아닌 것
-* **non** : 옆, 친구/동료, 대등한 것
-  * ~ cito non --. : ~와 동시에, ~와 함께
 * **so** : 앞, 소모되는 것
   * 접미사형 : 이후, 미래
   * soni : 소모시키는 도구
@@ -187,10 +185,12 @@
     * cisanteni : 발사기/투척기/날리는 도구
     * cisanteto : 발사하는 장소/던지는 장소/날리는 장소
     * cisansi : 날개
+  * sannas : 옆, 친구/동료, 대등한 것
+    * ~ cito sannas --. : ~와 동시에, ~와 함께
 * **ron**
     * ~ ron. : ~에 박힌 것/고정된 것, ~에게 약속된 것
     * ~ ron cira ~. : ~에 의해 결심된/결정된 것
-    * A non B ron. : A와 B 사이에 위치하는 것
+    * A sannas B ron. : A와 B 사이에 위치하는 것
     * ronte : 찔린 것
       * ronteni : 찌르는 도구
       * ronteto : 찌르는 장소
@@ -249,5 +249,5 @@
 * ic hani : 작은 것을 보는 도구, 현미경
 * ic ti hani : 작은 것을 밝게 보는 도구, 광학 현미경
 * ronteni cu cisante. netera, atni : 찌르는 도구를 던지는 방식으로 죽이는 도구, 투창 보조 기구
-* ciei cunas netera cito cu tatehani nete. netera, ciei cu entera. hate, nios non niso ron niso cu sanra cito cu ta cito non ciei cu ni hen cira ciei. tateha, ciei cune ni nas.
+* ciei cunas netera cito cu tatehani nete. netera, ciei cu entera. hate, nios sannas niso ron niso cu sanra cito cu ta cito non ciei cu ni hen cira ciei. tateha, ciei cune ni nas.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 이전 AI와 이후 AI 중 이후 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

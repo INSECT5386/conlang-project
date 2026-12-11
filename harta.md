@@ -246,6 +246,6 @@
 * ra ci hani : 가까운 곳을 크게 보는 도구, 돋보기
 * ic hani : 작은 것을 보는 도구, 현미경
 * ic ti hani : 작은 것을 밝게 보는 도구, 광학 현미경
-* ronteni cu cisante. netera, atni : 찌르는 도구를 던지는 방식으로 죽이는 도구, 투창 보조 기구
-* ciei cunas netera cito cu tatehani nete. netera, ciei cu entera. hate, nios sannas niso ron niso cu sanra cito cu ta cito non ciei cu ni hen cira ciei. tateha, ciei cune ni nas.
+* ronteni cu cisan. nera, atni : 찌르는 도구를 하늘로 이동시켜서 죽이는 도구, 투창 보조 기구
+* ciei cunas nera cito cu tahani ne. nera, ciei cu enra. hate, nios sannas niso ron niso cu sanra cito cu ta cito sannas ciei cu ni hen cira ciei. taha, ciei cune ni nas.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 이전 AI와 이후 AI 중 이후 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성이 있다.

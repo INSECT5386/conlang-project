@@ -206,9 +206,9 @@
     * ti hasi : 눈, 시각
     * noa hasi : 코, 후각
     * neteranoa hasi : 귀, 청각
-  * hanecita : 수집된 정보, 조사된 것
-    * hanecitany : 정보 수집 도구/조사하는 도구
-    * hanecitato : 정보 수집 대한 장소/조사하는 장소
+  * hanetecita : 수집된 정보, 조사된 것
+    * hanetecitany : 정보 수집 도구/조사하는 도구
+    * hanetecitato : 정보 수집 대한 장소/조사하는 장소
   * hatate : 생각된 것, 가공된 정보, 가공된 지식
     * ~. hatate, --. : 그러면, ~라는 조건하에
     * hatateny : 생각하는 도구/정보 가공 도구

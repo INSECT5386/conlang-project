@@ -50,7 +50,7 @@
 * **noa** : 눈에 보이지 않는 무언가, 투명한 것, 기체, 냄새
   * tanoa : 산소
 * **ni** : 금속
-  * 분류사형 : -결과를 일으키는 인공물/도구/기계
+  * 분류사형 : -결과를 만드는 인공물/도구/기계
     * -nira : -도구의 성질
     * -niar : -도구와 무관한 성질
 * **nana** : 어머니
@@ -62,7 +62,7 @@
   * citata : 할아버지
   * ictatara : 남자 아이
 * **to** : 흙, 땅
-  * 분류사형 : -결과를 일으키는 장소/영역/시설
+  * 분류사형 : -결과를 만드는 장소/영역/시설
   * cito : 시간, 상황
     분류사형 : -결과의 시간
   * tocito : 더러운 것, 오염된 것
@@ -170,11 +170,11 @@
 ---
 
 **예문, 예시 조어**
-* ar ra hani : 먼 곳을 가깝게 보는 도구, 망원경
-* ra ci hani : 가까운 곳을 크게 보는 도구, 돋보기
-* ic hani : 작은 것을 보는 도구, 현미경
-* ic ti hani : 작은 것을 밝게 보는 도구, 광학 현미경
-* ronteni cu cisan. nera, atni : 찌르는 도구를 하늘로 이동시켜서 죽이는 도구, 투창 보조 기구
+* ar ra hani : 먼 곳이 가깝게 관측된 것으로 만드는 도구, 망원경
+* ra ci hani : 가까운 곳이 크게 관측된 것으로 만드는 도구, 돋보기
+* ic hani : 작은 것이 관측된 것으로 만드는 도구, 현미경
+* ic ti hani : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
+* ronteni cu cisan. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
 * ciei cunas nera cito cu tahani ne. nera, ciei cu enra. hate, oscito ni sannas socito ni ron socito ni cu sanra cito cu ta sannascito ciei cu ni hen cira ciei. taha, ciei cune ni nas cito cu so.

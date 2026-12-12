@@ -98,7 +98,12 @@
     * atte : 공격받은 것, 충돌한 것
     * atra : 손상된 것, 다친 것
     * ciat : 크게 죽은 것, 중간적인 부정
+    * citociat : 꿈, 환각
+  * taat : 죽은 것도 산 것도 아님. 
+    * taat cu B : 죽은 것이 생물인척 하다
+    * A cu taat : 생물이 죽은 척하다
   * taha : 생각된 것, 가공된 정보, 가공된 지식
+    * 분류사형 : 사상, 생각, 학문
 * **ra** : 근처/주변/가까운 곳, 관련된/비슷한/닮은 것, 이것
   * 접미사형 : ~의 이유, ~가 될 수 있는 상태
   * cira : 크게 관련된 것, 원인인 것
@@ -124,8 +129,10 @@
 * **ne** : 안, 구성 요소, 참여/통합된 것, 잡힌/주어진 것
   * 접미사형 : 가능성이 있다
   * neha : 기록/녹음된 것, 알려진 것
+    * nehaciat : 소문, 구전
   * nera : 휘둘리는/흔들리는 것, 사용되는/노동하는 것
     * neranoa : 소리, 파동
+    * neraciat : 노는 것, 쾌락적인 것
   * cine : 쥐어짜이는/착취당하는 것
   * neta : 모인/모집된 것
   * netaha : 수집된 정보, 조사된 것
@@ -137,19 +144,25 @@
     * neenciat : 지배-피지배 관계가 아니며 연결/상호의존의 상태인 것
 * **san** : 위, 지도자/상사, 지탱되는/들려있는 것
   * 접미사형 : 권한/자격이 있다
+  * sanciat : 지도자/상사가 아니지만 우대받는 것
   * sanra : 개선된 것, 발전된 것, 좋은/신뢰받는 것
     * sanraciat : 좋은 것도 나쁜 것도 아닌 것
   * santa : 쌓인/누적된 것
   * nas : 아래, 종속된/지배받는 것
     * 접미사형 : 의무가 있다
+    * nasciat : 피지배자/종속된 것이 아니지만 하대받는 것
     * nasra : 쇠퇴한 것, 망쳐진 것, 나쁜/비난받는/불신의 대상인 것
+      * nasraciat : 나쁜 것은 아니지만 무언가 결함이 있는 상태, 흠집
   * cisan : 공중/하늘, 절대자, 되돌릴 수 없는 것, (발사/투척/날려진 것)
   * sannas : 옆, 친구/동료
+    * sannasciat : 친하지 않지만 사회적 계층은 같은 것, 대등한 것, 이웃
 * **ha**: 감지된 것, 느껴진 것
   * hate : 뒤쫓히는 것, 목표
+    * hateciat : 뒤쫓는 것이나 목표 없이 행동하는 것
   * ah : 감지되지 않은 것, 느껴진 것이 아닌 것
     * ahte : 기피되는 것, 피해지는 것
       * 접미사형 : 하기 싫은 것
+      * ahteciat : 약간 기피됨. 따돌려지는 것, 불리하게 차별받는 것, 부정적 편향을 받는 것
 * **hen**
   * ~ hen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
   * A cu ~ hen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
@@ -187,5 +200,10 @@
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
 * ciei cunas nera cito cu tahani ne. nera, ciei cu enra. hate, oscito ni sannas socito ni raar socito ni cu sanra cito cu ta sannascito ciei cu ni hen cira ciei. taha, ciei cune ni nas cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
-
-* 같은, 변환
+* A cu B sannas. : A는 B와 친구/동료가 되다
+* A cu B sannasciat. : A가 B와 이웃이 되다, 대등해지다 (A가 나중에 대등해졌다)
+* A sannascito B cu sannasciat. : (A와 B는 원래 대등하다)
+* B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
+* B cu atte cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)
+* B cu nasciat cito cu at. hate, A sannascito B cu sannasciat. : B가 은근히 하대받는 상황이 존재하지 않는 것이 되다. 그것을 위하여, A와 B는 함께 대등한 이웃이 되다.
+* A sanciat cu soosciat ta nasraciat. : A를 우대하는 것은 (수가 적지 않으나 규범에서 벗어난) 시스템의 결함(흠집)이 되다.

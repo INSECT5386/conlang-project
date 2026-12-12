@@ -172,7 +172,7 @@
 * ra ci hani : 가까운 곳이 크게 관측된 것으로 만드는 도구, 돋보기
 * ic hani : 작은 것이 관측된 것으로 만드는 도구, 현미경
 * ic ti hani : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
-* ronteni cu cisan. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
+* nesiteni cu cisan. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
 * ciei cunas nera cito cu tahani ne. nera, ciei cu enra. hate, oscito ni sannas socito ni raar socito ni cu sanra cito cu ta sannascito ciei cu ni hen cira ciei. taha, ciei cune ni nas cito cu so.

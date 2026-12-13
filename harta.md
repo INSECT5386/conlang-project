@@ -222,10 +222,7 @@
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
 * tuut cusora nera cito cu hatateni ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni ichen cira tuut. hatate, tuut cune ni sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
-* A cu B soosra. : A는 B와 친구/동료가 되다
-* A cu B soosraciat. : A가 B와 이웃이 되다, 대등해지다 (A가 나중에 대등해졌다)
-* A soos B cu soosraciat. : (A와 B는 원래 대등하다)
 * B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
-* B cu atte cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)
+* B cu athente cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)
 * B cu soraciat cito cu at. hate, A soos B cu soosraciat. : B가 은근히 하대받는 상황이 존재하지 않는 것이 되다. 그것을 위하여, A와 B는 함께 대등한 이웃이 되다.
 * A osraciat cu soosciat ta ahteraciat. : A를 우대하는 것은 (수가 적지 않으나 규범에서 벗어난) 시스템의 결함(흠집)이 되다.

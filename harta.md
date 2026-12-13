@@ -181,15 +181,15 @@
   * tesar : 독
   * entes : 핥아진 것, 겉이 먹힌 것
 * **si** : 잘린 것, 찢어진 것, 풀린 것, 열린 것
-  * sinira : 날카로운 것
-  * siniar : 무딘 것
+  * sisora : 날카로운 것
+  * sisoar : 무딘 것
   * site : 베인 것, 할퀴어진 것
   * is : 붙여진 것, 꿰매진 것, 묶인 것, 닫힌 것
-    * isnira : 끈적거리는 것, 점성이 있는 것
-    * isniar : 끈적거리지 않는 것, 점성이 없는 것
+    * issora : 끈적거리는 것, 점성이 있는 것
+    * issoar : 끈적거리지 않는 것, 점성이 없는 것
   * icsi : 갈린 것, 긁힌 것
-    * icsinira : 거친 것, 미끄럽지 않은 것
-    * icsiniar : 매끈한 것, 미끄러운 것
+    * icsisora : 거친 것, 미끄럽지 않은 것
+    * icsisoar : 매끈한 것, 미끄러운 것
   * sira : 부드러운 것, 약한 것
     * cisira : 흐르는 것, 액체
       * tacisira : 피, 혈액

@@ -103,7 +103,6 @@
   * cite : 꺾인 것, 부러진 것, 접힌 것, 패배한 것
     * citeciic : 각도
 * **ta** : 거주하는 것, 살아있는 것, 존재하는 것
-  * 접미사형 : 지속되는 것
   * 거주하는 곳이 생물이라면, '기생하는 것' 으로 해석됨.
   * tara : 존재할 수 있는 상태, 논리적인/안정적인 것
   * tate : 살려진/소생된 것
@@ -150,7 +149,7 @@
     * osra : 위, 집권된 것, 지탱되는/들려있는 것
       * 접미사형 : 권한/자격이 있다
       * osraciic : 높이
-      * osrata : 쌓인/누적된 것
+      * osrahen : 쌓인/누적된 것
       * osraciat : 지배층이 아니지만 우대받는 것
   * ciosra : 공중/하늘, 절대적인 것, 되돌릴 수 없는 것, (투척/날려진 것)
   * soos : 중심, 보편적인/평균적인 것
@@ -164,15 +163,15 @@
   * nera : 휘둘리는/흔들리는 것, 사용되는/노동하는 것
     * neraciat : 노는 것, 쾌락적인 것
   * cine : 쥐어짜이는/착취당하는 것
-  * neta : 모인/모집된 것
+  * nehen : 모인/모집된 것
   * en : 밖, 구성 요소가 아닌 것, 추출/퇴출/분리된 것, 버려진 것
     * 접미사형 : 가능성이 없다
-    * enta : 퍼뜨려진/분산된 것
+    * enhen : 퍼뜨려진/분산된 것
     * enra : 휘둘리지 않는/흔들리지 않는 것, 휴식하는 것, 잠든 것
   * neen : 어디에도 속하지 않는 것, 독립적인/고립된 것
     * neenciat : 지배-피지배 관계가 아니며 연결/상호의존의 상태인 것
 * **ha**: 감지된 것, 느껴진 것
-  * haneta : 수집된 정보, 조사된 것
+  * hanehen : 수집된 정보, 조사된 것
   * hane : 기록/녹음된 것, 알려진 것
     * haneciat : 소문, 구전
   * hate : 뒤쫓히는 것, 목표
@@ -186,9 +185,10 @@
       * ahtera : 쇠퇴한/망쳐진 것, 나쁜/비난받는/불신의 대상인 것
         * ahteraciat : 나쁜 것은 아니지만 결함이 있는 상태
 * **hen**
-  * ~ hen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
-  * A cu ~ hen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
-  * ~ henta. : ~의 방향으로 회전하는/순환하는 것
+  * 접미사형 : 지속
+  * ~ hen. : ~의 방향으로 회전하는/순환하는 것
+  * ~ ichen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
+  * A cu ~ ichen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
 * **tes** : 먹힌 것, 삼켜진 것
    * teste : 씹힌 것, 깨물린 것
    * tesra : 먹힐 수 있는 성질, 음식
@@ -221,7 +221,7 @@
 * nesiteni cu ciosra. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
-* tuut cusora nera cito cu tahani ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni hen cira tuut. taha, tuut cune ni sora cito cu so.
+* tuut cusora nera cito cu tahani ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni ichen cira tuut. taha, tuut cune ni sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 * A cu B soosra. : A는 B와 친구/동료가 되다
 * A cu B soosraciat. : A가 B와 이웃이 되다, 대등해지다 (A가 나중에 대등해졌다)

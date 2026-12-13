@@ -53,8 +53,8 @@
   * ut : 내가 아닌 동족
   * hatu : 감지하는 동족, 너
   * tuut : 우리, 모든 동족
-  * tahenut : 어머니
-    * tahenutra : 여자
+  * taut : 어머니
+    * tautra : 여자
   * osut : 아버지
     * osutra : 남자
 * **ci** : 큰 것, 성체

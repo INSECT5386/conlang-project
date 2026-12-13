@@ -58,11 +58,13 @@
   * 분류사형 : -결과를 만드는 도구, 신체의 소기관
     * -nira : -도구의 성질
     * -niar : -도구와 무관한 성질
-* **tar** : 인간, 인간과 비슷한 것
-  * 분류사형 : -결과를 만드는 인간, 인간과 비슷한 것
-  * citar : 노인
-  * ictar : 어린이
-
+* **tu** : 나, 1인칭 주어
+  * 분류사형 : -결과를 만드는 동족
+  * ratu : 너
+  * artu : (대상 특정) 동족
+  * ta tu : 존재하는 동족, 모든 동족
+  * citu : 늙은 동족
+  * ictu : 어린 동족
 * **nana** : 어머니
   * nanara : 여자
   * cinana : 할머니
@@ -91,8 +93,6 @@
     * tiac : 밝고 차가운 것, 달/위성
       * tiaccito : 밤
   * caac : 온도, 뜨거운 정도
-* **ei** : 나
-  * ciei : 우리
 * **te** : 구부려진 것, 시도된 것
   * et : 곧게 펴진 것, 직선, 승리한 것
     * etciat : 무승부/미완결 상태인 것
@@ -131,7 +131,6 @@
   * soni : 몸 앞면 전체
   * sora : 아래, 종속된/지배받는 것
     * 접미사형 : 의무가 있다
-    * cisora : 모든 것
     * soraciat : 피지배자/종속된 것이 아니지만 하대받는 것
     * sorasan : 흔한/많은 것, 다수
       * sorasanciat : 일반적이지 않은 모든 상태의 것, 이상한 것
@@ -144,6 +143,7 @@
       * osrasan : 희귀한/적은 것, 소수
   * ciosra : 공중/하늘, 절대적인 것, 되돌릴 수 없는 것, (투척/날려진 것)
   * soos : 중심, 보편적인/평균적인 것
+    * cisoos : 전체적인/모든 것
     * soosciat : 수가 적지 않지만 규범/평균에서 벗어난 것
     * soosra : 옆, 친구/동료
       * soosraciat : 친하지 않지만 사회적 계층은 같은 것, 대등한 것, 이웃
@@ -209,7 +209,7 @@
 * nesiteni cu ciosra. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
-* ciei cusora nera cito cu tahani ne. nera, ciei cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos ciei cu ni hen cira ciei. taha, ciei cune ni sora cito cu so.
+* ta tu cusora nera cito cu tahani ne. nera, ta tu cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos ta tu cu ni hen cira ta tu. taha, ta tu cune ni sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 * A cu B soosra. : A는 B와 친구/동료가 되다
 * A cu B soosraciat. : A가 B와 이웃이 되다, 대등해지다 (A가 나중에 대등해졌다)

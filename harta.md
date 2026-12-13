@@ -24,7 +24,7 @@
 * ~ [ra/so/ne/ron 계열 단어] : '~의 [위치]에 위치하는 것', '~의 [은유된 뜻]' 으로 해석됨.
 1. 위 구조가 'B' 위치에 있다면, '~의 [위치]로 이동된 것' 으로 해석됨.
 * ~. taha, --. : 그러면, ~라는 조건하에
-* ~. nera, -- : ~ 방법/방식으로
+* ~. ni, -- : ~ 방법/방식으로
 * ~ ron --. : ~와 동시에, ~와 함께
 * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
 * **수**
@@ -62,10 +62,12 @@
     * ansiar : 금속
     * cian : 두꺼운/굵은 것
     * ican : 얇은 것
-* **ni** : 금속
-  * 분류사형 : -결과를 만드는 도구, 신체의 소기관
+* **ni** : 휘둘리는/흔들리는 것, 사용되는/노동하는 것
+  * 분류사형 : -결과를 만드는 도구/신체의 소기관
     * -nira : -도구의 성질
     * -niar : -도구와 무관한 성질
+  * niciat : 노는 것, 쾌락적인 것
+  * inra : 휘둘리지 않는/흔들리지 않는 것, 휴식하는 것, 잠든 것
 * **to** : 흙, 땅
   * 분류사형 : -결과를 만드는 장소/영역/시설
   * tociic : 넓이
@@ -147,14 +149,11 @@
     * soosciat : 수가 적지 않지만 규범/평균에서 벗어난 것
 * **ne** : 안, 구성 요소, 참여/통합된 것, 잡힌/주어진 것
   * 접미사형 : 가능성이 있다
-  * nera : 휘둘리는/흔들리는 것, 사용되는/노동하는 것
-    * neraciat : 노는 것, 쾌락적인 것
   * cine : 쥐어짜이는/착취당하는 것
   * nehen : 모인/모집된 것
   * en : 밖, 구성 요소가 아닌 것, 추출/퇴출/분리된 것, 버려진 것
     * 접미사형 : 가능성이 없다
     * enhen : 퍼뜨려진/분산된 것
-    * enra : 휘둘리지 않는/흔들리지 않는 것, 휴식하는 것, 잠든 것
   * neen : 어디에도 속하지 않는 것, 독립적인/고립된 것
     * neenciat : 지배-피지배 관계가 아니며 연결/상호의존의 상태인 것
 * **ron** : 옆, 대등한 것
@@ -204,10 +203,10 @@
 
 **예문, 예시 조어**
 * ic ti hani : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
-* nesiteni cu ciosra. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
+* nesiteni cu ciosra. ni, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
-* tuut cusora nera cito cu tahani ne. nera, tuut cu enra. hate, oscito ni ron socito ni raar socito ni cu hatera cito cu ta ron tuut cu ni ichen cira tuut. taha, tuut cune ni sora cito cu so.
+* tuut cusora ni cito cu tahani ne. ni, tuut cu enra. hate, oscito ni ron socito ni raar socito ni cu hatera cito cu ta ron tuut cu ni ichen cira tuut. taha, tuut cune ni sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 * B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
 * B cu athente cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)

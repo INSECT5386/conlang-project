@@ -23,7 +23,7 @@
 1. 현재이라면, 'cito (~)...' 부분이 완전히 생략되며, '(?)' 는 비교 대상이 없다면 생략됨.
 * ~ [ra/so/ne 계열 단어] : '~의 [위치]에 위치하는 것', '~의 [은유된 뜻]' 으로 해석됨.
 1. 위 구조가 'B' 위치에 있다면, '~의 [위치]로 이동된 것' 으로 해석됨.
-* ~. hatate, --. : 그러면, ~라는 조건하에
+* ~. taha, --. : 그러면, ~라는 조건하에
 * ~. nera, -- : ~ 방법/방식으로
 * ~ soos --. : ~와 동시에, ~와 함께
 * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
@@ -90,13 +90,14 @@
     * etciic : 길이
   * cite : 꺾인 것, 부러진 것, 접힌 것, 패배한 것
     * citeciic : 각도
-* **ta** : 존재하는 것
-  * 분류사형 : -결과를 만드는 존재 
-  * tate : 만들어진 것
+* **ta** : 존재하는 것, 만들어진 것
+  * 분류사형 : -결과를 만드는 존재
   * tahen : 살아있는 것
     * tahente : 살려진/소생된 것
   * tara : 존재할 수 있는 상태, 논리적인/안정적인 것
   * citota : 현실, 사실
+  * taha : 생각된 것, 가공된 정보, 가공된 지식
+    * 분류사형 : 사상, 생각, 학문
   * at : 존재하지 않는 것
     * athen : 죽은 것
       * athente : 공격받은 것, 충돌한 것
@@ -166,8 +167,6 @@
     * hateciat : 뒤쫓는 것이나 목표 없이 행동하는 것
     * hatera : 개선된/발전된 것, 좋은/신뢰받는 것
       * hateraciat : 좋은 것도 나쁜 것도 아닌 것
-  * hatate : 생각된 것, 가공된 정보, 가공된 지식
-    * 분류사형 : 사상, 생각, 학문
   * ah : 감지되지 않은 것, 느껴진 것이 아닌 것
     * ahte : 기피되는 것, 피해지는 것
       * 접미사형 : 하기 싫은 것
@@ -211,7 +210,7 @@
 * nesiteni cu ciosra. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
-* tuut cusora nera cito cu hatateni ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni ichen cira tuut. hatate, tuut cune ni sora cito cu so.
+* tuut cusora nera cito cu tahani ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni ichen cira tuut. taha, tuut cune ni sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 * B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
 * B cu athente cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)

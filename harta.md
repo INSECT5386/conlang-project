@@ -101,7 +101,7 @@
     * ciar : 크게 무관한 것, 원인이 아닌 것
   * raar : 위치하는 것, (이동된 것)
     * raarne : 이동될 가능성이 있다, 에너지
-    * raarra : 힘
+    * raarra : 이동된 이유, 힘
     * nesite raarra : 압력
     * raarciic : 속도
     * A soos B raar. : A와 B사이에 위치하는 것

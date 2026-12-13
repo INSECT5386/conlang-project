@@ -23,7 +23,7 @@
 1. 현재이라면, 'cito (~)...' 부분이 완전히 생략되며, '(?)' 는 비교 대상이 없다면 생략됨.
 * ~ [ra/so/ne 계열 단어] : '~의 [위치]에 위치하는 것', '~의 [은유된 뜻]' 으로 해석됨.
 1. 위 구조가 'B' 위치에 있다면, '~의 [위치]로 이동된 것' 으로 해석됨.
-* ~. hata, --. : 그러면, ~라는 조건하에
+* ~. hatate, --. : 그러면, ~라는 조건하에
 * ~. nera, -- : ~ 방법/방식으로
 * ~ soos --. : ~와 동시에, ~와 함께
 * ~. hate, --. : ~ 하고 싶기 때문에, ~ 을 위하여
@@ -59,18 +59,6 @@
   * 분류사형 : -결과를 만드는 도구, 신체의 소기관
     * -nira : -도구의 성질
     * -niar : -도구와 무관한 성질
-* **tu** : 나, 1인칭 주어
-  * 분류사형 : -결과를 만드는 나
-  * ut : 내가 아닌 동족
-    * 분류사형 : -결과를 만드는 동족
-  * hatu : 감지하는 동족, 너
-  * tuut : 우리, 모든 동족
-  * ar tu : 멀리 있는 저/그 동족
-  * ra tu : 가까운 이 동족
-  * taut : 어머니
-    * tautra : 여자
-  * osut : 아버지
-    * osutra : 남자
 * **to** : 흙, 땅
   * 분류사형 : -결과를 만드는 장소/영역/시설
   * tociic : 넓이
@@ -103,6 +91,13 @@
   * cite : 꺾인 것, 부러진 것, 접힌 것, 패배한 것
     * citeciic : 각도
 * **ta** : 존재하는 것
+  * 분류사형 : -결과를 만드는 능동적인/자동화된 것
+    * tahenta : 어머니
+      * tahentara : 여자
+    * osta : 아버지
+      * ostara : 남자
+    * ra ta : 가까운 곳에 있는 이 존재
+    * ar ta : 먼 곳에 있는 저/그 존재 
   * tate : 만들어진 것
   * tahen : 살아있는 것
     * tahente : 살려진/소생된 것
@@ -118,8 +113,6 @@
   * taat : 존재하거나 존재했던 것
     * taat cu B : 죽은 것이 생물인척 하다
     * A cu taat : 생물이 죽은 척하다
-  * hata : 생각된 것, 가공된 정보, 가공된 지식
-    * 분류사형 : 사상, 생각, 학문
 * **ra** : 이것/가까운 것, 관련된/비슷한/닮은 것
   * 접미사형 : ~의 이유, ~가 될 수 있는 상태
   * cira : 크게 관련된 것, 원인인 것
@@ -182,6 +175,8 @@
     * hateciat : 뒤쫓는 것이나 목표 없이 행동하는 것
     * hatera : 개선된/발전된 것, 좋은/신뢰받는 것
       * hateraciat : 좋은 것도 나쁜 것도 아닌 것
+  * hatate : 생각된 것, 가공된 정보, 가공된 지식
+    * 분류사형 : 사상, 생각, 학문
   * ah : 감지되지 않은 것, 느껴진 것이 아닌 것
     * ahte : 기피되는 것, 피해지는 것
       * 접미사형 : 하기 싫은 것
@@ -225,7 +220,7 @@
 * nesiteni cu ciosra. nera, atni : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * ento : 버리는 장소, 조어론 만족
 * ensoos : 버리는 보편적인 것, 조어론 위반, 분류사 이외 결합 불가
-* tuut cusora nera cito cu hatani ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni ichen cira tuut. hata, tuut cune ni sora cito cu so.
+* tuut cusora nera cito cu hatateni ne. nera, tuut cu enra. hate, oscito ni soosra socito ni raar socito ni cu hatera cito cu ta soos tuut cu ni ichen cira tuut. hatate, tuut cune ni sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 * A cu B soosra. : A는 B와 친구/동료가 되다
 * A cu B soosraciat. : A가 B와 이웃이 되다, 대등해지다 (A가 나중에 대등해졌다)

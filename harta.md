@@ -123,6 +123,7 @@
     * ciar : 크게 무관한 것, 원인이 아닌 것
   * raar : 위치하는 것, (배치된 것, 이동된 것)
     * raarne : 이동될 가능성이 있다, 에너지
+    * raarciic : 속도
     * A soosra B raar. : A와 B사이에 위치하는 것
   * ciraar : 박힌/고정된 것, 약속된 것
     * ~ ciraar cira ~. : ~에 의해 결심된/결정된 것

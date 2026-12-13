@@ -206,7 +206,7 @@
   * siar : 질긴 것, 강한 것
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
-      * nesiteciic : 압력
+      * nesite atteciic : 압력
 ---
 
 **예문, 예시 조어**

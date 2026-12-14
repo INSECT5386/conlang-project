@@ -118,8 +118,7 @@
     * raarra : 이동된 이유, 힘
     * nesite raarra : 압력
     * A soos B raar. : A와 B사이에 위치하는 것
-    * raarhen : 거주하는 것
-      * 거주하는 곳이 생물이라면, '기생하는 것' 으로 해석됨
+    * raarhen : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
   * ciraar : 박힌/고정된 것, 약속된 것
     * ~ ciraar cira ~. : ~에 의해 결심된/결정된 것
     * ciraarciat : 헐거운 것, 확정/약속이 명확하지 않은 것, 모호한 것

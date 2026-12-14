@@ -225,5 +225,3 @@
 * ar ut cira osraciat cito cira soosciat.
 1. 해석 : 저(그) 동족이 (보호받을 수 있는 상태의 중간 부정)인 상황은 (보편적인 것의 중간 부정)이다.
 2. 뜻 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.
-  * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 도구에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 그 이전과 그 이후과 사이에서 그 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 생각하는 도구에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 생각하는 도구에게 종속된 것이 될 가능성은 앞에 있다.

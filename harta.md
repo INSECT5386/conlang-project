@@ -214,6 +214,9 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
+* athente, ahteciat, en at soos soraciic cira cito.
+1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
+2. 뜻 : '평화' 의 정의
 * ic ti haso : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
 * nesiteso cu ciosra. so, atso : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.

@@ -58,8 +58,9 @@
   * cisan : 큰 수, 다섯 개
 * **tu** : 나, 1인칭 주어
   * ut : 내가 아닌 동족
-  * hatu : 감지하는 동족, 너
-  * tuut : 우리, 모든 동족
+  * tuut : 모든 동족
+  * soosut : 너
+  * soostuut : 우리
 * **ci** : 큰 것, 커진 것, 성체
   * 접두사형 : 크게
   * ic : 작은 것, 작아진 것, 어린 것
@@ -219,7 +220,7 @@
 * athente, ahteciat, en at soos soraciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 뜻 : '평화' 의 정의
-* tuut. ra, iccito so san ci soos cicito so san ic. so, hateciat sora so cu at cito so.
+* soostuut. ra, iccito so san ci soos cicito so san ic. so, hateciat sora so cu at cito so.
 1. 해석 : 우리에 의해 짧은 시간 노동자 수 큰 것과 긴 시간 노동자 수 작은 것의 방법으로, 목표 없는 자원 소모가 없는 것이 될 것이다.
 2. 뜻 : 우리에 의해 단기 노동인원 확대와 장기 노동인원 축소의 방법으로, 낭비되는 자원을 없앨 것이다(노동자 갈아엎어서 지출 줄이겠다).
 * ar ut cira osraciat cito cira soosciat.

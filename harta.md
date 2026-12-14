@@ -219,9 +219,9 @@
 * athente, ahteciat, en at soos soraciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 뜻 : '평화' 의 정의
-* tuut. ra, iccito so soos so san hatera. so, hate cu cite cito cu so. 
-1. 해석 : 우리에 의해 짧은 시간 노동자와 노동자 수 개선의 방법으로, 목표가 꺾인 것이 될 것이다.
-2. 뜻 : 우리에 의해 단기 노동자와 인원 개선의 방법으로, 목표가 꺾인 것이 될 것이다(목표가 꺾이다 = 행위자가 달성하다)
+* tuut. ra, iccito so soos so san hatera. so,
+1. 해석 : 우리에 의해 짧은 시간 노동자와 노동자 수 개선의 방법으로,
+2. 뜻 : 우리에 의해 단기 노동자와 인원 개선의 방법으로,
 3. 진짜 뜻 : 비정규직 정책과 노동자 해고를 통해 
 
 * tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.

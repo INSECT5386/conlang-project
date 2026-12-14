@@ -211,7 +211,6 @@
     * icsisoar : 매끄러운/미끄러운 것
   * sira : 부드러운 것, 약한 것
     * cisira : 흐르는 것, 액체
-      * tacisira : 피, 혈액
   * siar : 질긴 것, 강한 것
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것

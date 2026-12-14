@@ -86,17 +86,17 @@
     * ansiar : 금속
     * cian : 두꺼운/굵은 것
     * ican : 얇은 것
-* **to** : 흙, 땅
+* **to** : 땅, 장소
   * 분류사형 : -결과를 만드는 장소
-  * cito : 시간, 상황
-    * 분류사형 : -결과의 시간
-    * iccito : 짧은 시간
-    * cicito : 긴 시간
-    * tiaccito : 밤
-    * ticacito : 낮
-  * citota : 현실, 사실
-  * citoat : 비현실, 거짓
-  * citociat : 꿈, 환각
+  * ot : 물, 시간
+    * icot : 짧은 시간
+    * ciot : 긴 시간
+    * otta : 현실, 사실
+    * otat : 비현실, 거짓
+    * otciat : 꿈, 환각
+    * 분류사형 : 시간
+      * tiac ot : 밤
+      * tica ot : 낮
 * **ti** : 밝은 것, 흰 것
   * ticiat : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운 것, 검은 것
@@ -206,7 +206,6 @@
   * is : 붙여진 것, 꿰매진 것, 묶인 것
   * icsi : 갈린/긁힌 것
   * sira : 부드러운 것, 약한 것
-    * cisira : 흐르는 것, 액체
   * siar : 질긴 것, 강한 것
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것

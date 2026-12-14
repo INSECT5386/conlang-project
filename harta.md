@@ -51,7 +51,7 @@
 * **san** : 수
   * atsan : 죽은 수, 0
   * neensan : 독립적인 수, 한 개
-  * nenisan : 손의 개수, 두 개
+  * nesosan : 손의 개수, 두 개
   * siarsan : 강한(잘 버티는) 수, 세 개
   * cisan : 큰 수, 다섯 개
 * **tu** : 나, 1인칭 주어

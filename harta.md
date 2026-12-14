@@ -77,6 +77,7 @@
       * osraciic : 높이, 권한의 크기
       * soraciic : 깊이, 의무의 크기
       * icsiciic : 갈린 정도, 매끄러운/미끄러운 정도
+      * isciic : 끈적이는 정도, 점성의 정도
 * **na** : 투명한 것, 기체, 냄새
   * tana : 산소
   * nerana : 소리, 파동
@@ -205,15 +206,13 @@
   * sisora : 날카로운 것
   * sisoar : 무딘 것
   * site : 베인 것, 할퀴어진 것
-  * is : 붙여진 것, 꿰매진 것, 묶인 것
-    * issora : 끈적거리는 것, 점성이 있는 것
-    * issoar : 끈적거리지 않는 것, 점성이 없는 것
+  * is : 붙여지는 것, 꿰매지는 것, 묶이는 것
   * icsi : 갈린/닦인 것, 긁힌 것
   * sira : 부드러운 것, 약한 것
     * cisira : 흐르는 것, 액체
       * tacisira : 피, 혈액
   * siar : 질긴 것, 강한 것
-  * nesi : 뚫린/파인 것
+  * nesi : 뚫맄/파인 것
     * nesite : 찔린 것
 ---
 * athente, ahteciat, en at soos soraciic cira cito.

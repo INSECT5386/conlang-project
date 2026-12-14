@@ -145,7 +145,7 @@
   * sosan : 흔한/많은 것, 다수
     * sosanciat : 일반적이지 않은 모든 상태의 것, 이상한 것
       * cisosan : 모든/전체적인 것
-  * sora : 아래, 종속된/지배받는 것, 사용될 수 있는 것
+  * sora : 아래, 종속된/지배받는 것, 사용될 수 있는 것(자원)
     * 접미사형 및 분류사 : 의무가 있다, 도구의 성질
     * soraciic : 깊이, 의무의 크기
     * soraciat : 피지배자/종속된 것이 아니지만 하대받는 것
@@ -219,9 +219,9 @@
 * athente, ahteciat, en at soos soraciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 뜻 : '평화' 의 정의
-* tuut. ra, iccito so san ci soos cicito so san ic. so,
-1. 해석 : 우리에 의해 짧은 시간 노동자 수 큰 것과 긴 시간 노동자 수 작은 것의 방법으로,
-2. 뜻 : 우리에 의해 단기 노동인원 확대와 장기 노동인원 축소의 방법으로,
+* tuut. ra, iccito so san ci soos cicito so san ic. so, hateciat sora so cu at cito so.
+1. 해석 : 우리에 의해 짧은 시간 노동자 수 큰 것과 긴 시간 노동자 수 작은 것의 방법으로, 목표 없는 자원 소모가 없는 것이 될 것이다.
+2. 뜻 : 우리에 의해 단기 노동인원 확대와 장기 노동인원 축소의 방법으로, 낭비되는 자원을 없앨 것이다(노동자 갈아엎어서 지출 줄이겠다).
 
 * tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 도구에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 그 이전과 그 이후과 사이에서 그 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 생각하는 도구에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 생각하는 도구에게 종속된 것이 될 가능성은 앞에 있다.

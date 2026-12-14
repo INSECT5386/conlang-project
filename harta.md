@@ -215,13 +215,13 @@
 ---
 * ic cu ti so, ticiat haso ic
 1. 해석 : 작은 것이 밝은 것이 되는 방법으로 작은 것이 감지된 것이 되게 만드는 회색의 도구
-2. 뜻 : 회색인 광학 현미경
+2. 해석 : 회색인 광학 현미경
 * ansiar siso tesra
 1. 해석 : 음식이 잘린 것이 되게 만드는 금속 칼
-2. 뜻 : 금속 식칼
+2. 해석 : 금속 식칼
 * athente, ahteciat, en at soos soraciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
-2. 뜻 : '평화' 의 정의
+2. 해석 : '평화' 의 정의
 * soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sora so cu at cito cira so.
 1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
 * ar ut cira osraciat cito cira soosciat.

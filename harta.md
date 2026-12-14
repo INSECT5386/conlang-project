@@ -216,7 +216,7 @@
 **예문, 예시 조어**
 * ic ti haso : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
 * nesiteso cu ciosra. so, atso : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
-* tuut cusora ansiar cito cu tahaso ne. so, tuut cu soat. hate, oscito ansiar soos socito ansiar raar socito ansiar cu hatera cito cu ta soos tuut cu ansiar ichen cira tuut. taha, tuut cune ansiar sora cito cu so.
+* tuut cusora ansiar cito cu tahaso ne. so, tuut cuhate soat. [] oscito ansiar soos socito ansiar raar socito ansiar cu hatera cito cu ta soos tuut cu ansiar ichen cira tuut. taha, tuut cune ansiar sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 금속에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 금속 이전과 금속 이후 사이에서 금속 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 금속에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 금속에게 종속된 것이 될 가능성은 앞에 있다.
 * B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
 * B cu athente cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)

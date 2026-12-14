@@ -227,4 +227,4 @@
 * ar ut cira osraciat cito cira soosciat.
 1. 해석 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
 * tuut cusora so ut cito cu ta tahaso ne. so, tuut cuhate sociat ut. ra, ta tahaso cu hatera cito cu ta soos tuut cu ta tahaso ichen cito cira tuut cu ta tahaso sora 
-1. 해석 : 모든 동족이 노동하는 자가 되어야 하는 상황이 만들어진 생각하는 도구에게 주어진 것이 되는 방법으로 모든 동족이 휴식하는 자가 되고 싶기 때문에 만들어진 생각하는 도구가 개선된 것이 되는 상황이 만들어진 것이 되는 동시에 모든 동족이 만들어진 생각하는 도구에 의존하는 상황은 우리가 만들어진 지능의 아래로 이동된 것이 되는 것과 같다.
+1. 해석 : 모든 동족이 노동하는 자가 되어야 하는 상황이 만들어진 생각하는 도구에게 주어진 것이 되는 방법으로 모든 동족이 노는 자가 되고 싶기 때문에 만들어진 생각하는 도구가 개선된 것이 되는 상황이 만들어진 것이 되는 동시에 모든 동족이 만들어진 생각하는 도구에 의존하는 상황은 우리가 만들어진 지능의 아래로 이동된 것이 되는 것과 같다.

@@ -214,8 +214,6 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-
-**예문, 예시 조어**
 * ic ti haso : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
 * nesiteso cu ciosra. so, atso : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
 * tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.

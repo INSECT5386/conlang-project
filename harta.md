@@ -40,7 +40,6 @@
 4. AB... : A * B * ...
 ## 사전
 * **cu** : -가 되다
-  * 접미사형 : -가 되는 것, -화
   * cune : -될 가능성이 있다
   * cuen : -될 가능성이 없다
   * cusora : -되어야 한다
@@ -215,8 +214,8 @@
 * athente, ahteciat, en at soos soraciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 뜻 : '평화' 의 정의
-* soostuut. ra, iccito so san cicu soos cicito so san iccu. so, hateciat sora so cu at cito so.
-1. 해석 : 우리에 의해 짧은 시간의 노동자의 수 큰 것이 되는 것과 긴 시간의 노동자의 수 작은 것이 되는 것의 방법으로, 목표 없는 자원의 소모가 없는 것이 될 것이다.
+* soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sora so cu at cito so.
+1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 될 것이다.
 * ar ut cira osraciat cito cira soosciat.
 1. 해석 : 저(그) 동족이 (보호받을 수 있는 상태의 중간 부정)인 상황은 (보편적인 것의 중간 부정)이다.
 2. 뜻 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.

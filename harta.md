@@ -225,5 +225,4 @@
 * soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sora so cu at cito cira so.
 1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
 * ar ut cira osraciat cito cira soosciat.
-1. 해석 : 저(그) 동족이 (보호받을 수 있는 상태의 중간 부정)인 상황은 (보편적인 것의 중간 부정)이다.
-2. 뜻 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
+1. 해석 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.

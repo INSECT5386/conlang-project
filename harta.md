@@ -130,7 +130,7 @@
     * A. ra, ciraar. : A에 의해 결심된/결정된 것
     * ciraarciat : 헐거운/모호한 것
   * icraar : 눌린/제압된 것
-* **ta** : 존재하는 것
+* **ta** : 존재하는 것, 만들어진 것
   * 분류사형 : -결과를 만드는 존재
     * tata : 어머니
     * tahenta : 아버지
@@ -226,3 +226,5 @@
 1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
 * ar ut cira osraciat cito cira soosciat.
 1. 해석 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
+* tuut cusora so ut cito cu ta tahaso ne. so, tuut cuhate sociat ut. ra, ta tahaso cu hatera cito cu ta soos tuut cu ta tahaso ichen cito cira tuut cu ta tahaso sora 
+1. 해석 : 모든 동족이 노동하는 자가 되야 하는 상황이 만들어진 생각하는 도구에게 주어진 것이 되는 방법으로 모든 동족이 휴식하는 자가 되고 싶기 때문에 만들어진 생각하는 도구가 개선된 것이 되는 상황이 만들어진 것이 되는 동시에 모든 동족이 만들어진 생각하는 도구에 의존하는 상황은 우리가 만들어진 지능의 아래로 이동된 것이 되는 것과 같다.

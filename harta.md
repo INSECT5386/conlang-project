@@ -90,6 +90,8 @@
     분류사형 : -결과의 시간
     * iccito : 짧은 시간
     * cicito : 긴 시간
+    * tiaccito : 밤
+    * ticacito : 낮
   * citota : 현실, 사실
   * citoat : 비현실, 거짓
   * citociat : 꿈, 환각
@@ -101,10 +103,8 @@
 * **ca** : 뜨거운 것, 따뜻한 것
   * caciat : 미지근한 것, 상온의 것
   * tica : 밝고 뜨거운 것, 항성
-    * ticacito : 낮
   * ac : 차가운 것, 시원한 것
     * tiac : 밝고 차가운 것, 위성
-      * tiaccito : 밤
   * caac : 온도
 * **te** : 구부려진 것, 시도된 것
   * et : 곧게 펴진 것, 직선, 승리한 것

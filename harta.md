@@ -76,6 +76,7 @@
       * raarciic : 속도
       * osraciic : 높이, 권한의 크기
       * soraciic : 깊이, 의무의 크기
+      * icsiciic : 갈린 정도, 매끄러운/미끄러운 정도
 * **na** : 투명한 것, 기체, 냄새
   * tana : 산소
   * nerana : 소리, 파동
@@ -208,8 +209,6 @@
     * issora : 끈적거리는 것, 점성이 있는 것
     * issoar : 끈적거리지 않는 것, 점성이 없는 것
   * icsi : 갈린 것, 긁힌 것
-    * icsisora : 거친 것, 미끄럽지 않은 것
-    * icsisoar : 매끈한 것, 미끄러운 것
   * sira : 부드러운 것, 약한 것
     * cisira : 흐르는 것, 액체
       * tacisira : 피, 혈액

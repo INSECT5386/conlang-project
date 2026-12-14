@@ -29,7 +29,7 @@
 * ~. taha, --. : 그러면, ~라는 조건하에
 * ~. so, -- : ~ 방법/방식으로
 * ~ soos -- : ~와 동시에, ~와 함께
-* ~. ra, -- : ~ 때문에
+* ~ ra, -- : ~ 때문에, 에 의해
 * **수**
 1. 곱 연산은 더 큰 수가 A에 가까이 위치함
 2. A ne B ne... : A + B + ...
@@ -100,10 +100,8 @@
     * citeciic : 각도
 * **ra** : 이것/가까운 것, 관련된/비슷한/닮은 것
   * 접미사형 : ~의 이유, ~가 될 수 있는 상태
-  * cira : 크게 관련된 것, 원인인 것
   * ar : 저것/그것/먼 것, 무관한/비슷하지 않은 것
     * 접미사형 : ~의 이유가 아닌 것, ~가 될 수 없는 상태
-    * ciar : 크게 무관한 것, 원인이 아닌 것
   * raar : 위치하는 것, (이동된 것)
     * raarne : 이동될 가능성이 있다, 에너지
     * raarra : 이동된 이유, 힘
@@ -189,7 +187,7 @@
   * 접미사형 : 지속
   * ~ hen. : ~의 방향으로 회전하는/순환하는 것
   * ~ ichen. : ~의 방향으로 다시 배치된/기울어진 것, ~에게 겨누어진 것
-  * A cu ~ ichen cira A. : ~에게 기댄 것이다, ~에 의존하는 것이다
+  * A cu ~ ichen : ~에게 기댄 것이다, ~에 의존하는 것이다
 * **tes** : 먹힌 것, 삼켜진 것
   * teste : 씹힌 것, 깨물린 것
   * tesra : 먹힐 수 있는 성질, 음식
@@ -216,7 +214,7 @@
 **예문, 예시 조어**
 * ic ti haso : 작은 것이 밝게 관측된 것으로 만드는 도구, 광학 현미경
 * nesiteso cu ciosra. so, atso : 찌르는 도구가 하늘로 이동되어 죽은 것으로 만드는 도구, 투창 보조 기구
-* tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen cira tuut. taha, tuut cune tahaso sora cito cu so.
+* tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 도구에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 그 이전과 그 이후과 사이에서 그 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 생각하는 도구에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 생각하는 도구에게 종속된 것이 될 가능성은 앞에 있다.
 * B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
 * B cu athente cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)

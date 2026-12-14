@@ -67,6 +67,7 @@
     * 접두사형 : 작게
   * ciic : 크기, 큰 정도
     * 분류사형 : 크기, 정도
+      * anciic : 밀도
       * citociic : 기간
       * tociic : 넓이
       * etciic : 길이
@@ -79,7 +80,6 @@
   * tana : 산소
   * nerana : 소리, 파동
   * an : 돌, 단단한 것/고체
-    * anciic : 밀도
     * ansira : 무른 것, 잘 뭉개지는 것
     * ansiar : 금속
     * cian : 두꺼운/굵은 것

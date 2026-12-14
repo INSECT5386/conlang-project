@@ -208,7 +208,7 @@
   * sira : 부드러운 것, 약한 것
   * siar : 질긴 것, 강한 것
   * nesi : 뚫린/파인 것
-    * nesite : 찔린 것
+  * nesite : 찔린 것
 ---
 * athente, ahteciat, en at soos soraciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황

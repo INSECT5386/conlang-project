@@ -24,7 +24,7 @@
 * A cira B. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * A ciar B. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * -- cito cu B : 문장 -- 를 A로 취급하여 B에게 넘김.
-* -- cito cu (?) [so/os] : --상황은 (?보다) [미래에/과거에] 있다.
+* -- cito cira (?) [so/os] : --상황은 (?보다) [미래에/과거에] 있다.
 1. 현재이라면, 'cito (~)...' 부분이 완전히 생략되며, '(?)' 는 비교 대상이 없다면 생략됨.
 * ~ [ra/so/ne 계열 단어] : '~의 [위치]에 위치하는 것', '~의 [은유된 뜻]' 으로 해석됨.
 1. 위 구조가 'B' 위치에 있다면, '~의 [위치]로 이동된 것' 으로 해석됨.
@@ -181,13 +181,13 @@
   * hate : 뒤쫓히는 것, 목표
     * 접미사형 : 원하다, 소망
     * hateciat : 뒤쫓는 것이나 목표 없이 행동하는 것
-    * hatera : 개선된/발전된 것, 좋은/신뢰받는 것
+    * hatera : 개선된/발전된 것, 긍정적인/신뢰받는 것
       * hateraciat : 좋은 것도 나쁜 것도 아닌 것
   * ah : 감지되지 않은 것, 느껴진 것이 아닌 것
     * ahte : 기피되는 것, 피해지는 것
       * 접미사형 : 원하지 않다, 기피
       * ahteciat : 약간 기피됨. 따돌려지는 것, 불리하게 차별받는 것, 부정적 편향을 받는 것
-      * ahtera : 쇠퇴한/망쳐진 것, 나쁜/비난받는/불신의 대상인 것
+      * ahtera : 쇠퇴한/망쳐진 것, 부정적인/비난받는/불신의 대상인 것
         * ahteraciat : 나쁜 것은 아니지만 결함이 있는 상태
 * **hen**
   * 접미사형 : 지속
@@ -222,10 +222,8 @@
 * tuut. ra, iccito so san ci soos cicito so san ic. so, hateciat sora so cu at cito so.
 1. 해석 : 우리에 의해 짧은 시간 노동자 수 큰 것과 긴 시간 노동자 수 작은 것의 방법으로, 목표 없는 자원 소모가 없는 것이 될 것이다.
 2. 뜻 : 우리에 의해 단기 노동인원 확대와 장기 노동인원 축소의 방법으로, 낭비되는 자원을 없앨 것이다(노동자 갈아엎어서 지출 줄이겠다).
-
+* ar ut cira osraciat cito cira soosciat.
+1. 해석 : 저(그) 동족이 (보호받을 수 있는 상태의 중간 부정)인 상황은 (보편적인 것의 중간 부정)이다.
+2. 뜻 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
 * tuut cusora so cito cu tahaso ne. so, tuut cuhate soat. ra, ar oscito soos ar socito raar ar socito cu hatera cito cu ta soos tuut cu tahaso ichen. taha, tuut cune tahaso sora cito cu so.
   * 해석 : 우리는 노동하는 것이 되어야 하는 상황은 생각하는 도구에게 주어진 것이 되는 방법으로 우리는 휴식하는 것이 되고 싶기 때문에 그 이전과 그 이후과 사이에서 그 이후가 개선된 것인 상황은 존재하는 것이 되는 동시에 우리는 생각하는 도구에게 의존하는 것이 되다(우리가 일해야 하는 상황을 AI에게 주는 방법으로 우리가 쉬는 것이 되기 위해 과거 AI와 미래 AI 중 미래 AI가 더 개선된 것인 상황은 존재하게 되며 우리는 AI에게 의존하게 된다). 그러면, 우리는 생각하는 도구에게 종속된 것이 될 가능성은 앞에 있다.
-* B cu ahteciat cito cu sooscito os. : B는 불리하게 차별받다 지금보다 과거에는 (은근한 차별)
-* B cu athente cito cu sooscito os. : (B가 대놓고 죽이려는 위협을 받았다)
-* B cu soraciat cito cuhate at. ra, A soos B cu soos. : B가 은근히 하대받는 상황이 존재하지 않는 것이 되길 원하기 때문에 A와 B는 함께 대등한 것이 되다.
-* A osraciat cu soosciat ta ahteraciat. : A를 우대하는 것은 (수가 적지 않으나 규범에서 벗어난) 시스템의 결함(흠집)이 되다.

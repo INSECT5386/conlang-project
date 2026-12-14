@@ -212,7 +212,7 @@
     * cisira : 흐르는 것, 액체
       * tacisira : 피, 혈액
   * siar : 질긴 것, 강한 것
-  * nesi : 뚫맄/파인 것
+  * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
 * athente, ahteciat, en at soos soraciic cira cito.

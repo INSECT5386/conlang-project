@@ -33,7 +33,7 @@
 1. 위 구조가 'B' 위치에 있다면, '~의 [위치]로 이동된 것' 으로 해석됨.
 * ~ [ra/so/ne 계열 단어] -- : ~의 [위치]에서
 * ~ ne -- : ~의 안에서, 구성 요소로서, 
-1. ~ cito ne -- : ~ 상황 안에서, ~라는 조건하에
+1. ~ cito ne -- : ~ 상황 안에서, ~라는 조건하에, ~의 방법으로
 * ~ soos -- : ~와 동시에, ~와 함께
 * ~. ra, -- : ~ 때문에, 에 의해
 * **수**
@@ -214,21 +214,21 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* haso cu tu so. so, ar ut cu ha.
-1. 감지하는 도구가 나에게 사용되는 방법으로, 멀리 있는 저 동족이 감지된 것이 되다.
+* haso cu tu so cito ne ar ut cu ha.
+1. 감지하는 도구가 나에게 사용되는 상황 안에서 멀리 있는 저 동족이 감지된 것이 되다.
 2. 내가 망원경으로 저 동족을 보다.
 * haso. ra, tesen cu ha.
 1. 감지하는 도구에 의해 독이 감지된 것이 되다.
 2. 독 검출기가 독을 감지하다.
-* ti cito. so, haso. ra, ic cu ha.
-1. 밝은 상황의 방법으로 감지하는 도구에 의해 작은 것이 감지된 것이 되다.
+* ti cito ne haso. ra, ic cu ha.
+1. 밝은 상황 안에서 감지하는 도구에 의해 작은 것이 감지된 것이 되다.
 2. 광학 현미경으로 작은 것을 감지하다.
 * atra, ahtetaat, en at soos soneciic cira cito.
 1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. '평화' 의 정의
-* soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hatetaat sone so cu at cito cira so.
-1. 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
+* soostuut. ra, iccito so san cu ci soos cicito so san cu ic cito ne hatetaat sone so cu at cito cira so.
+1. 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 상황 안에서 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
 * ar ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tuut cusone so ut cito cu tara tahaso ne. so, tuut cuhate sotaat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu tara tahaso ichen cito cira tuut cu tara tahaso sone. 
+* tuut cusone so ut cito cu tara tahaso ne cito ne tuut cuhate sotaat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu tara tahaso ichen cito cira tuut cu tara tahaso sone. 
 1. 모든 동족이 노동하는 자가 되어야 하는 상황이 만들어진 생각하는 도구에게 주어진 것이 되는 방법으로 모든 동족이 노는 자가 되고 싶기 때문에 만들어진 생각하는 도구가 개선된 것이 되는 상황이 만들어진 것이 되는 동시에 모든 동족이 만들어진 생각하는 도구에 의존하는 상황은 모든 동족이 만들어진 생각하는 도구의 아래로 이동된 것이 되는 것과 같다.

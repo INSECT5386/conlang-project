@@ -93,8 +93,8 @@
   * 분류사형 : -결과를 만드는 장소
   * ot : 액체
   * cito : 시간
-    * iccito : 짧은 시간
-    * cicito : 긴 시간
+    * iccito : 단기간
+    * cicito : 장기간
     * citota : 현실, 사실
     * citoat : 비현실, 거짓
     * citociat : 꿈, 환각

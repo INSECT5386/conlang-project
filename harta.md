@@ -216,5 +216,5 @@
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
 * ar ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tara tahaso ne cira so ta cirasone tuut cito cito ne sotaat ta cirahate tuut cito. ra, hatera cira tara tahaso cito soos tara tahaso ichen cira tuut cito cira tara tahaso sone cira tuut cito. 
+* tara tahaso ne cira so ta cirasone tuut cito ne sotaat ta cirahate tuut cito. ra, hatera cira tara tahaso cito soos tara tahaso ichen cira tuut cito cira tara tahaso sone cira tuut cito. 
 1. 만들어진 생각하는 도구에게 주어진 것이 노동하는 존재가 모든 동족이어야 하는 상황인 방법으로 노는 존재이고 싶은 모든 동족의 상황에 의해 개선된 것이 만들어진 생각하는 도구인 상황과 만들어진 생각하는 도구에 의존하는 것이 모든 동족인 상황은 만들어진 생각하는 도구에게 종속된 것이 모든 동족인 상황이다.

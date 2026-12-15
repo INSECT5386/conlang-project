@@ -213,17 +213,17 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* haso cu tu so cito ne ar ut cu ha.
-1. 감지하는 도구가 나에게 사용되는 상황 안에서 멀리 있는 저 동족이 감지된 것이 되다.
+* haso cu tu so cito ne ha cira ar ut.
+1. 감지하는 도구가 나에게 사용되는 상황 안에서 감지된 것은 멀리 있는 동족이다.
 2. 내가 망원경으로 저 동족을 보다.
-* haso. ra, tesen cu ha.
-1. 감지하는 도구에 의해 독이 감지된 것이 되다.
+* haso. ra, ha cira tesen.
+1. 감지하는 도구에 의해 감지된 것은 독이다.
 2. 독 검출기가 독을 감지하다.
-* ti cito ne haso. ra, ic cu ha.
-1. 밝은 상황 안에서 감지하는 도구에 의해 작은 것이 감지된 것이 되다.
+* ti cito ne haso. ra, ha cira ic.
+1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* atra, ahtetaat, en at soos soneciic cira cito.
-1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
+* atra, ahtetaat, en cira at soos soneciic cira cito.
+1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)가 같은 상황
 2. '평화' 의 정의
 * soostuut. ra, sosan iccito so soos ossan cicito so cito ne hatetaat sone cirane soat cito cira so.
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.

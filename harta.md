@@ -223,7 +223,7 @@
 * atrate, ahteciat, en at soos soneciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 해석 : '평화' 의 정의
-* soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sora so cu at cito cira so.
+* soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sone so cu at cito cira so.
 1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
 * ar ut cira osneciat cito cira soosciat.
 1. 해석 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.

@@ -216,7 +216,7 @@
 * ic cu ti so, ticiat haso ic
 1. 해석 : 작은 것이 밝은 것이 되는 방법으로 작은 것이 감지된 것이 되게 만드는 회색의 도구
 2. 해석 : 회색인 광학 현미경
-* ansiar siso tesne
+* ansien siso tesne
 1. 해석 : 음식이 잘린 것이 되게 만드는 금속 칼
 2. 해석 : 금속 식칼
 * atra, ahteciat, en at soos soneciic cira cito.

@@ -44,10 +44,10 @@
 * **cu** : -가 되다
   * cune : -될 가능성이 있다
   * cuen : -될 가능성이 없다
-  * cusora : -되어야 한다
-  * cusoar : -될 의무가 없다
-  * cuosra : -될 권한/자격이 있다
-  * cuosar : -될 권한/자격이 없다
+  * cusone : -되어야 한다
+  * cusoen : -될 의무가 없다
+  * cuosne : -될 권한/자격이 있다
+  * cuosen : -될 권한/자격이 없다
   * cute : -되려 하다
   * cuta : -가 되는 중이다
   * cuhate : -가 되고 싶다
@@ -227,5 +227,5 @@
 1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
 * ar ut cira osneciat cito cira soosciat.
 1. 해석 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tuut cusora so ut cito cu tara tahaso ne. so, tuut cuhate sociat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu ta tahaso ichen cito cira tuut cu tara tahaso sone. 
+* tuut cusone so ut cito cu tara tahaso ne. so, tuut cuhate sociat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu ta tahaso ichen cito cira tuut cu tara tahaso sone. 
 1. 해석 : 모든 동족이 노동하는 자가 되어야 하는 상황이 만들어진 생각하는 도구에게 주어진 것이 되는 방법으로 모든 동족이 노는 자가 되고 싶기 때문에 만들어진 생각하는 도구가 개선된 것이 되는 상황이 만들어진 것이 되는 동시에 모든 동족이 만들어진 생각하는 도구에 의존하는 상황은 우리가 만들어진 지능의 아래로 이동된 것이 되는 것과 같다.

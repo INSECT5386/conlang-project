@@ -226,7 +226,7 @@
 1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. '평화' 의 정의
 * soostuut. ra, sosan iccito so soos ossan cicito so cito ne hatetaat sone cu soat cito cira so.
-1. 우리에 의해 많은 단기간의 노동자 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 상황은 미래이다.
+1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것이 되는 상황은 미래이다.
 * ar ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
 * tuut cusone so ut cito cu tara tahaso ne cito ne tuut cuhate sotaat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu tara tahaso ichen cito cira tuut cu tara tahaso sone. 

@@ -213,8 +213,8 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* haso cu tu so cito ne ha cira ar ut.
-1. 감지하는 도구가 나에게 사용되는 상황 안에서 감지된 것은 멀리 있는 동족이다.
+* tu so cira haso cito ne ha cira ar ut.
+1. 나에게 사용되는 것이 감지하는 도구인 상황 안에서 감지된 것은 멀리 있는 동족이다.
 2. 내가 망원경으로 저 동족을 보다.
 * haso. ra, ha cira tesen.
 1. 감지하는 도구에 의해 감지된 것은 독이다.

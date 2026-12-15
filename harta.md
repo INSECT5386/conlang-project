@@ -217,5 +217,6 @@
 * ar ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
 * tara tahaso ne cira so ta cirasone tuut cito ne sotaat ta cirahate tuut cito. ra, hatera cira tara tahaso cito soos tara tahaso ichen cira tuut cito cira tara tahaso sone cira tuut cito.
+
 ​1. [ [ (tara-tahaso ne) = (so-ta) cirasone tuut cito ] ne (sotaat-ta) cirahate tuut cito ]. ra, [ hatera = (tara-tahaso) cito ] soos [ (tara-tahaso ichen) = tuut cito ] = [ (tara-tahaso sone) = tuut cito ].
 2. 만들어진 생각하는 도구에게 주어진 것이 노동하는 존재가 모든 동족이어야 하는 상황인 방법으로 노는 존재이고 싶은 모든 동족의 상황에 의해 개선된 것이 만들어진 생각하는 도구인 상황과 만들어진 생각하는 도구에 의존하는 것이 모든 동족인 상황은 만들어진 생각하는 도구에게 종속된 것이 모든 동족인 상황이다.

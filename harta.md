@@ -154,9 +154,8 @@
   * tane : 논리적인/안정적인 것
   * taha : 생각된 것, 가공된 정보, 가공된 지식
     * 분류사형 : 사상, 생각, 학문
-  * at : 존재하지 않는 것
-    * atra : 죽은 것
-    * atrate : 공격받은 것
+  * at : 존재하지 않는 것, 죽은 것
+    * atra : 공격받은 것
     * aten : 비논리적인/불안정한/손상된/다친 것
     * ciat : 크게 죽은 것, 중간적인 부정
 * **so** : 앞, 소모/사용되는 것, 노동하는 것, (앞을 향해 밀려나는 것)
@@ -220,7 +219,7 @@
 * ansiar siso tesne
 1. 해석 : 음식이 잘린 것이 되게 만드는 금속 칼
 2. 해석 : 금속 식칼
-* atrate, ahteciat, en at soos soneciic cira cito.
+* atra, ahteciat, en at soos soneciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 해석 : '평화' 의 정의
 * soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sone so cu at cito cira so.

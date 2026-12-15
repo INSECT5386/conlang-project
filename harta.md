@@ -75,7 +75,7 @@
       * tociic : 넓이
       * etciic : 길이
       * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
-      * icraarciic : 무게
+      * icraarciic : 무게, 눌린/제압된 정도
       * raarciic : 속도
       * osraciic : 높이, 권한의 크기
       * soraciic : 깊이, 의무의 크기

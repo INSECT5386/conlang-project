@@ -97,15 +97,15 @@
     * cicito : 장기간
     * citota : 현실, 사실
     * citoat : 비현실, 거짓
-    * citociat : 꿈, 환각
+    * citotaat : 꿈, 환각
     * tiaccito : 위성의 시간, 밤
     * ticacito : 항성의 시간, 낮
 * **ti** : 밝은 것, 흰 것
-  * ticiat : 흐린 것, 빛이 그리 밝지 않은 것, 회색
+  * titaat : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운 것, 검은 것
   * tiit : 밝기
 * **ca** : 뜨거운 것, 따뜻한 것
-  * caciat : 미지근한 것, 상온의 것
+  * cataat : 미지근한 것, 상온의 것
   * tica : 밝고 뜨거운 것, 항성
   * ac : 차가운 것, 시원한 것
   * tiac : 밝고 차가운 것, 위성
@@ -113,7 +113,7 @@
 * **te** : 구부려진 것, 시도된 것
   * cite : 꺾인 것, 부러진 것, 접힌 것, 패배한 것
   * et : 곧게 펴진 것, 직선, 승리한 것
-    * etciat : 무승부/미완결 상태인 것
+    * ettaat : 무승부/미완결 상태인 것
 * **hen**
   * 접미사형 : 지속
   * ~ hen. : ~의 방향으로 회전하는/순환하는 것
@@ -127,7 +127,7 @@
     * 접미사형 : 가능성이 없다, -용도로 부적합
     * enhen : 퍼뜨려진/분산된 것
   * neen : 독립적인/고립된 것
-    * neenciat : 연결된/상호의존적인 것
+    * neentaat : 연결된/상호의존적인 것
 * **ra** : 이것/가까운 것, 관련된/비슷한/닮은 것
   * 접미사형 : ~의 이유
   * cira : 같은 것
@@ -142,7 +142,7 @@
     * raarhen : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
   * ciraar : 박힌/고정된 것, 약속된 것
     * A. ra, ciraar. : A에 의해 결심된/결정된 것
-    * ciraarciat : 헐거운/모호한 것
+    * ciraartaat : 헐거운/모호한 것
   * icraar : 눌린/제압된 것
 * **ta** : 존재하는 것
   * 분류사형 : -결과를 만드는 존재
@@ -157,17 +157,17 @@
   * at : 존재하지 않는 것, 죽은 것
     * atra : 공격받은 것
     * aten : 비논리적인/불안정한/손상된/다친 것
-    * ciat : 크게 죽은 것, 중간적인 부정
+  * taat : 중간 부정
 * **so** : 앞, 소모/사용되는 것, 노동하는 것, (앞을 향해 밀려나는 것)
   * 분류사형 : -결과를 만드는 도구/신체의 소기관
-  * sociat : 노는 것, 쾌락적인 것
+  * sotaat : 노는 것, 쾌락적인 것
   * soat : 휴식하는/잠든 것
   * sosan : 흔한/많은 것, 다수
-    * sosanciat : 일반적이지 않은 모든 것
+    * sosantaat : 일반적이지 않은 모든 것
     * cisosan : 모든/전체적인 것
   * sone : 아래, 종속된/지배받는 것, 사용될 수 있는 것(자원)
     * 접미사형 및 분류사형 : 의무가 있다, 도구의 성질
-    * soneciat : 하급자가 아니지만 하대받는 것
+    * sonetaat : 하급자가 아니지만 하대받는 것
   * soen : 사용될 수 없는/노동할 수 없는 것
     * 접미사형 및 분류사형 : 의무가 없다, 도구와 무관한 성질
   * os : 뒤, 보호받는/숨겨진/닫힌 것, (뒤를 향해 당겨지는 것)
@@ -176,27 +176,27 @@
     * osne : 위, 집권된 것, 지탱되는/들려있는 것
       * 접미사형 : 권한/자격이 있다
       * osnehen : 쌓인/누적된 것
-      * osneciat : 상급자가 아니지만 우대받는 것
+      * osnetaat : 상급자가 아니지만 우대받는 것
     * osen : 보호/은폐가 불가능한 것
       * 접미사형 : 권한/자격이 없다
     * ciosne : 공중/하늘, 절대적인 것, 되돌릴 수 없는 것, (투척/날려진 것)
   * soos : 옆, 대등한 것, 보편적인/평균적인 것
-    * soosciat : 수가 적지 않지만 규범/평균에서 벗어난 것
+    * soostaat : 수가 적지 않지만 규범/평균에서 벗어난 것
 * **ha**: 감지된 것, 느껴진 것
   * nehenha : 수집된 정보, 조사된 것
   * neha : 기록/녹음된 것, 알려진 것
-    * nehaciat : 소문, 구전
+    * nehataat : 소문, 구전
   * hate : 뒤쫓히는 것, 목표
     * 접미사형 : 원하다
-    * hateciat : 뒤쫓는 것이나 목표 없이 행동하는 것
+    * hatetaat : 뒤쫓는 것이나 목표 없이 행동하는 것
     * hatera : 개선된/발전된 것, 긍정적인/신뢰받는 것
-    * hateraciat : 좋은 것도 나쁜 것도 아닌 것
+    * haterataat : 좋은 것도 나쁜 것도 아닌 것
   * ah : 감지되지 않은 것, 느껴진 것이 아닌 것
     * ahte : 기피되는 것, 피해지는 것
       * 접미사형 : 원하지 않다
-      * ahteciat : 따돌려지는/불리하게 차별받는/부정적 편향을 받는 것
+      * ahtetaat : 따돌려지는/불리하게 차별받는/부정적 편향을 받는 것
       * ahtera : 쇠퇴한/망쳐진 것, 부정적인/비난받는/불신의 대상인 것
-      * ahteraciat : 나쁜 것은 아니지만 결함이 있는 상태
+      * ahterataat : 나쁜 것은 아니지만 결함이 있는 상태
 * **tes** : 먹힌 것, 삼켜진 것
   * teste : 씹힌 것, 깨물린 것
   * tesne : 먹힐 수 있는 것, 음식
@@ -213,18 +213,18 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* ic cu ti so, ticiat haso ic
+* ic cu ti so, titaat haso ic
 1. 해석 : 작은 것이 밝은 것이 되는 방법으로 작은 것이 감지된 것이 되게 만드는 회색의 도구
 2. 해석 : 회색인 광학 현미경
 * ansien siso tesne
 1. 해석 : 음식이 잘린 것이 되게 만드는 금속 칼
 2. 해석 : 금속 식칼
-* atra, ahteciat, en at soos soneciic cira cito.
+* atra, ahtetaat, en at soos soneciic cira cito.
 1. 해석 : (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 부재하는 동시에 깊이(의무의 크기)가 같은 상황
 2. 해석 : '평화' 의 정의
-* soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hateciat sone so cu at cito cira so.
+* soostuut. ra, iccito so san cu ci soos cicito so san cu ic. so, hatetaat sone so cu at cito cira so.
 1. 해석 : 우리에 의해 짧은 시간의 노동자의 수가 큰 것이 되는 동시에 긴 시간의 노동자의 수가 작은 것이 되는 방법으로, 목표 없는 자원의 소모가 없는 것이 되는 상황은 미래이다.
-* ar ut cira osneciat cito cira soosciat.
+* ar ut cira osnetaat cito cira soostaat.
 1. 해석 : 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tuut cusone so ut cito cu tara tahaso ne. so, tuut cuhate sociat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu tara tahaso ichen cito cira tuut cu tara tahaso sone. 
+* tuut cusone so ut cito cu tara tahaso ne. so, tuut cuhate sotaat ut. ra, tara tahaso cu hatera cito cu ta soos tuut cu tara tahaso ichen cito cira tuut cu tara tahaso sone. 
 1. 해석 : 모든 동족이 노동하는 자가 되어야 하는 상황이 만들어진 생각하는 도구에게 주어진 것이 되는 방법으로 모든 동족이 노는 자가 되고 싶기 때문에 만들어진 생각하는 도구가 개선된 것이 되는 상황이 만들어진 것이 되는 동시에 모든 동족이 만들어진 생각하는 도구에 의존하는 상황은 모든 동족이 만들어진 지능의 아래로 이동된 것이 되는 것과 같다.

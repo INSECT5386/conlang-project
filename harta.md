@@ -64,6 +64,7 @@
       * anciic : 밀도
       * citociic : 기간
       * tociic : 넓이
+      * si tociic : 굵은/두꺼운 정도
       * etciic : 길이
       * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
       * icraarciic : 무게, 눌린/제압된 정도
@@ -80,8 +81,6 @@
   * an : 불투명한 것, 돌, 단단한 것/고체
     * ansine : 무른 것, 잘 뭉개지는 것
     * ansien : 금속
-    * cian : 두꺼운/굵은 것
-    * ican : 얇은 것
 * **to** : 땅, 장소
   * 분류사형 : -결과를 만드는 장소
   * ot : 액체

@@ -216,8 +216,8 @@
 * ti cito ne riso. ra, ri cira ic.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* atte, irtetaat, en cira at soos soneciic cira cito.
-1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)가 같은 상황
+* atte, irtetaat, en cira at soos soneciic cira cira cito.
+1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)는 같은 것인 상황
 2. '평화' 의 정의
 * soostuut. ra, sosanhi iccitohi sohita soos ossanhi cicitohi sohita cito ne irtetaathi sone cirane soat cito cira so.
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.

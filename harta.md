@@ -37,7 +37,6 @@
 1. irterahi neritaat : 부정적인 소문
 2. oshi tesne : 숨겨진/보호받는 음식
 * 단, 명사구를 만드는 cito 를 수식하는 경우엔 hi 가 생략된다.
-1. atte, irtetaat, en cira at soos soneciic cira cira cito. : 공격/충돌, 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)는 같은 것인 상황, '평화' 의 정의. (올바름)
 1. tihi cito : 밝은 상황(-- 부분이 문장이 아니기 때문에 hi 가 붙음.)
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.

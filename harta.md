@@ -34,6 +34,7 @@
 * 단, 명사구를 만드는 cito 를 수식하는 경우엔 hi 가 생략된다.
 1. atte, irtetaat, en cira at soos soneciic cira cira cito. : 공격/충돌, 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)는 같은 것인 상황, '평화' 의 정의. (올바름)
 2. atte, irtetaat, en cira at soos soneciic cira cirahi cito. : 공격/충돌, 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)는 같은 것인 상황, '평화' 의 정의. (문법 틀렸음)
+3. tihi cito : 밝은 상황(-- 부분이 문장이 아니기 때문에 hi 가 붙음.)
 * A cira B. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * A ciar B. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, ta, rite, irte 가 붙어 의미를 확장할 수 있음.
@@ -71,7 +72,7 @@
       * anciic : 밀도
       * citociic : 기간
       * tociic : 넓이
-      * si tociic : 굵은/두꺼운 정도
+      * sihi tociic : 굵은/두꺼운 정도
       * etciic : 길이
       * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
       * icraarciic : 무게, 눌린/제압된 정도
@@ -212,7 +213,7 @@
 * tu so cira riso cito ne ri cira arhi ut.
 1. 나에게 사용되는 것이 감지하는 도구인 상황 안에서 감지된 것은 멀리 있는 동족이다.
 2. 내가 망원경으로 저 동족을 보다.
-* ti cito ne riso. ra, ri cira ic.
+* tihi cito ne riso. ra, ri cira ic.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
 * soostuut. ra, sosanhi iccitohi sohita soos ossanhi cicitohi sohita cito ne ritetaathi sone cirane soat cito cira so.

@@ -42,7 +42,7 @@
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, rite, irte 가 붙어 의미를 확장할 수 있음.
-* -- citoo [so/os]cira. : --상황은 (?보다) [미래에/과거에] 있다.
+* -- citoo [so/os]cira. : --상황은 [미래에/과거에] 있다.
 1. 현재이라면, 'citoo ...' 부분이 완전히 생략됨.
 * A [ra/so/ne 계열 단어] : 'A의 [위치]에 위치하는 것' 으로 해석됨.
 1. 위 구조에서는 A 에 hi가 붙지 않음.

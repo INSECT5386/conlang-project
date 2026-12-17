@@ -14,6 +14,7 @@
 * **음운론**
 1. 'si', 'ti' 는 각각 'ʃi', 'tʃi' 로 바뀌어 발음됨.
 2. 같은 모음이 연달아 나오면 장모음으로 발음하고, 서로 다른 모음이 연달아 나오면 끊지 않고 연음함.
+3. -hi 앞의 음절 경계는 연음하지 않고 분리 발음한다
 * **조어론**
 * 외래어는 음차하지 않으며 고유 어근으로 번역한다.
 * 능동 정의법, [보조 상태, 생략 가능] [결과 + 분류사]
@@ -31,6 +32,7 @@
 2.  cito로 명사화된 절은 문장 내부에서 'A' 와 동일한 역할을 가진다
 3. 이 언어는 순수 좌분지 통사 구조이다.
 4. 절의 시작을 알리는 좌측 여는 표지(괄호형 불변화사)는 문법적으로 완전히 존재하지 않으며 모든 절 경계는 오직 우측 끝에 놓이는 후행 표지인 'cito' 만으로 결정한다.
+5. 
 * 접미사 '-hi' : 단어 뒤에 'hi' 가 붙으면 다음에 오는 단어를 수식한다.
 1. tarahita : 만들어진 존재
 * 단, 분류사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사가 아니라면 띄어쓰기를 넣는다.
@@ -226,5 +228,5 @@
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
 * arhi ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tarahi tarariso ne cira sohita cirasone tuut cito ne sotaathita cirarite tuut cito. ra, ritera cira tarahi tarariso cito soos tarahi tarariso icce cira tuut cito cira tarahi tarariso sone cira tuut cito.
+* tarahi tarariso ne cira sohita cirasone tuut cito cito ne tuut cirarite sotaathita cito. ra, ritera cira tarahi tarariso cito soos tarahi tarariso icce cira tuut cito cira tarahi tarariso sone cira tuut cito.
 * 만들어진 생각하는 도구에게 주어진 것이 노동하는 존재가 모든 동족이어야 하는 상황인 방법으로 노는 존재이고 싶은 모든 동족의 상황에 의해 개선된 것이 만들어진 생각하는 도구인 상황과 만들어진 생각하는 도구에 의존하는 것이 모든 동족인 상황은 만들어진 생각하는 도구에게 종속된 것이 모든 동족인 상황이다.

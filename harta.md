@@ -210,7 +210,7 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* tu so cira riso cito ne ri cira ar ut.
+* tu so cira riso cito ne ri cira arhi ut.
 1. 나에게 사용되는 것이 감지하는 도구인 상황 안에서 감지된 것은 멀리 있는 동족이다.
 2. 내가 망원경으로 저 동족을 보다.
 * ti cito ne riso. ra, ri cira ic.

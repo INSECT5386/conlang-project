@@ -37,8 +37,7 @@
 * 단, 분류사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사가 아니라면 띄어쓰기를 넣는다.
 1. irterahi neritaat : 부정적인 소문
 2. oshi tesne : 숨겨진/보호받는 음식
-* 단, 명사구를 만드는 cito 를 수식하는 경우엔 hi 가 생략된다.
-1. tihi cito : 밝은 상황(-- 부분이 문장이 아니기 때문에 hi 가 붙음.)
+* 단, cito 를 수식하는 경우엔 hi 가 생략된다.
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, rite, irte 가 붙어 의미를 확장할 수 있음.
@@ -224,7 +223,7 @@
 * ato atte, irtetaat, encira soos cirao soneciiccira cito.
 1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
 2. 평화
-* tihi cito ne riso hon rio iccira.
+* ti cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
 * soostuut hon iccitohi sohitao sosancira soos cicitohi sohitao ossancira ne ritetaathi soneo soatcirane citoo socira.

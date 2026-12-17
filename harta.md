@@ -28,7 +28,6 @@
 4. 절의 시작을 알리는 좌측 여는 표지(괄호형 불변화사)는 문법적으로 완전히 존재하지 않으며 모든 절 경계는 오직 우측 끝에 놓이는 후행 표지인 'cito' 만으로 결정한다.
 * 접미사 '-hi' : 단어 뒤에 'hi' 가 붙으면 다음에 오는 단어를 수식한다.
 1. tarahita : 만들어진 존재
-2. sohitesne : 소모되는 음식, 주식
 * 단, 분류사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사가 아니라면 띄어쓰기를 넣는다.
 1. irterahi neritaat : 부정적인 소문
 2. oshi tesne : 숨겨진/보호받는 음식
@@ -216,7 +215,7 @@
 * ti cito ne riso. ra, ri cira ic.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* soostuut. ra, sosanhi iccitohi sohita soos ossanhi cicitohi sohita cito ne irtetaathi sone cirane soat cito cira so.
+* soostuut. ra, sosanhi iccitohi sohita soos ossanhi cicitohi sohita cito ne ritetaathi sone cirane soat cito cira so.
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
 * arhi ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.

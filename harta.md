@@ -23,11 +23,11 @@
 * 만약, '정의법' 을 사용해 조어할 수 없는 개념이라면, 해당 개념을 정의하는 식으로 서술한다.
 * **구조**
 * 접미사 '-hi' : 단어 뒤에 'hi' 가 붙으면 다음에 오는 단어를 수식한다.
-* 단, 분류사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사가 아니라면 띄어쓰기를 넣는다.
 1. tarahita : 만들어진 존재
 2. sohitesne : 소모되는 음식, 주식
-3. irterahi neritaat : 부정적인 소문
-* A B : 'A의 속성을 가진 B' 의 뜻을 가짐.
+* 단, 분류사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사가 아니라면 띄어쓰기를 넣는다.
+1. irterahi neritaat : 부정적인 소문
+2. oshi tesne : 숨겨진/보호받는 음식
 * A cira B. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * A ciar B. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, ta, rite, irte 가 붙어 의미를 확장할 수 있음.
@@ -131,7 +131,7 @@
   * raar : 위치하는 것, (이동된 것)
     * raarne : 이동될 가능성이 있다, 에너지
     * raarra : 이동된 이유, 힘
-    * nesite raarra : 압력
+    * nesitehi raarra : 압력
     * A soos B raar. : A와 B사이에 위치하는 것
     * raarce : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
   * ciraar : 박힌/고정된 것, 약속된 것

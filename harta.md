@@ -223,7 +223,7 @@
 * tihi cito ne riso. ra, ri cira ic.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* soostuut. ra, sosanhi iccitohi sohita soos ossanhi cicitohi sohita cito ne ritetaathi sone cirane soat cito cira so.
+* soostuut. ra, iccitohi sohita cira sosan soos cicitohi sohita cira ossan cito ne ritetaathi sone cirane soat cito cira so.
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
 * arhi ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.

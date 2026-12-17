@@ -59,6 +59,7 @@
 ## 특수 어휘 사전
 * -hi : -의 속성을 가진
 * ~ hon -- : ~ 에 의해, 때문에 --
+* -o : 주격, 주제격
 ## 사전
 * **san** : 수
   * atsan : 죽은 수, 0
@@ -228,5 +229,5 @@
 1. 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있는 상황은 미래이다.
 * osnetaato arhi utcira citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
-* Tarahi tarariso neo tuuto sohitacirasone citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocira cito soos tuuto tarahi tarariso iccehitacira citoo tuuto tarahi tarariso sonecira citocira.
+* tarahi tarariso neo tuuto sohitacirasone citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocira cito soos tuuto tarahi tarariso iccehitacira citoo tuuto tarahi tarariso sonecira citocira.
 * 만들어진 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 우리는 노는 존재이고 싶기 때문에 개선된 것은 생각하는 도구인 상황과 우리는 만들어진 생각하는 도구에게 의존하는 존재인 상황은 우리는 만들어진 생각하는 도구에게 종속된 것인 상황이다.

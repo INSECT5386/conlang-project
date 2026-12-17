@@ -25,7 +25,7 @@
 * A B : 'A의 속성을 가진 B' 의 뜻을 가짐.
 * A cira B. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * A ciar B. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
-* 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, ta, hate, ahte 가 붙어 의미를 확장할 수 있음.
+* 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, ta, rite, irte 가 붙어 의미를 확장할 수 있음.
 1. -- cito는 '--' 전체를 단일 명사구로 바꾸는 우측 경계 명사화 표지다.
 2.  cito로 명사화된 절은 문장 내부에서 'A' 와 동일한 역할을 가진다
 3. 이 언어는 순수 좌분지 통사 구조이다.

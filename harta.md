@@ -144,7 +144,7 @@
   * taha : 생각된 것, 가공된 정보, 가공된 지식
     * 분류사형 : 사상, 생각, 학문
   * at : 존재하지 않는 것, 죽은 것
-    * atra : 공격받은 것
+    * atte : 공격받은 것
     * atne : 비논리적인/불안정한/손상된/다친 것
   * taat : 중간 부정
 * **so** : 앞, 소모/사용되는 것, 노동하는 것, (앞을 향해 밀려나는 것)
@@ -211,7 +211,7 @@
 * ti cito ne haso. ra, ha cira ic.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* atra, ahtetaat, en cira at soos soneciic cira cito.
+* atte, ahtetaat, en cira at soos soneciic cira cito.
 1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)가 같은 상황
 2. '평화' 의 정의
 * soostuut. ra, sosan iccito so soos ossan cicito so cito ne hatetaat sone cirane soat cito cira so.

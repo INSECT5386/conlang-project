@@ -39,8 +39,7 @@
 2. oshi tesne : 숨겨진/보호받는 음식
 * 단, 명사구를 만드는 cito 를 수식하는 경우엔 hi 가 생략된다.
 1. atte, irtetaat, en cira at soos soneciic cira cira cito. : 공격/충돌, 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)는 같은 것인 상황, '평화' 의 정의. (올바름)
-2. atte, irtetaat, en cira at soos soneciic cira cirahi cito. : 공격/충돌, 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)는 같은 것인 상황, '평화' 의 정의. (문법 틀렸음)
-3. tihi cito : 밝은 상황(-- 부분이 문장이 아니기 때문에 hi 가 붙음.)
+1. tihi cito : 밝은 상황(-- 부분이 문장이 아니기 때문에 hi 가 붙음.)
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, ta, rite, irte 가 붙어 의미를 확장할 수 있음.
@@ -51,7 +50,7 @@
 2. 위 구조가 'B' 위치에 있다면, 'A의 [위치]로 이동된 것' 으로 해석됨.
 * A [ra/so/ne 계열 단어] -- : A의 [위치]에서
 * -- ne ~ : -- 상황 안에서, 그렇다는 조건하에, 방법으로
-1. 단, -- 는 무조건 문장임.
+1. 단, -- 는 무조건 '문장' 또는 '~하는 상황'의 형태이어야 함.
 * A soos -- : A와 동시에, ~와 함께
 * **수**
 1. 곱 연산은 더 큰 수가 A에 가까이 위치함
@@ -220,15 +219,15 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* tu so cira riso cito ne ri cira arhi ut.
-1. 나에게 사용되는 것이 감지하는 도구인 상황 안에서 감지된 것은 멀리 있는 동족이다.
-2. 내가 망원경으로 저 동족을 보다.
-* tihi cito ne riso. ra, ri cira ic.
+* ato atte, irtetaat, encira soos cirao soneciiccira cito.
+1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
+2. 평화
+* tihi cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
 * soostuut. ra, iccitohi sohita cira sosan soos cicitohi sohita cira ossan cito ne ritetaathi sone cirane soat cito cira so.
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
-* arhi ut cira osnetaat cito cira soostaat.
-1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
+* osnetaato arhi utcira citoo soostaatcira.
+1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * Tarahi tarariso neo tuuto sohitacirasone citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocira cito soos tuuto tarahi tarariso iccehitacira citoo tuuto tarahi tarariso sonecira citocira.
 * 만들어진 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 우리는 노는 존재이고 싶기 때문에 개선된 것은 생각하는 도구인 상황과 우리는 만들어진 생각하는 도구에게 의존하는 존재인 상황은 우리는 만들어진 생각하는 도구에게 종속된 것인 상황이다.

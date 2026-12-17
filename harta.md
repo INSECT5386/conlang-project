@@ -43,8 +43,8 @@
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, ta, rite, irte 가 붙어 의미를 확장할 수 있음.
-* -- cito cira (?) [so/os] : --상황은 (?보다) [미래에/과거에] 있다.
-1. 현재이라면, 'cira (~)...' 부분이 완전히 생략되며, '(?)' 는 비교 대상이 없다면 생략됨.
+* -- citoo (?) [so/os]cira. : --상황은 (?보다) [미래에/과거에] 있다.
+1. 현재이라면, 'citoo (?)...' 부분이 완전히 생략되며, '(?)' 는 비교 대상이 없다면 생략됨.
 * A [ra/so/ne 계열 단어] : 'A의 [위치]에 위치하는 것' 으로 해석됨.
 1. 위 구조에서는 A 에 hi가 붙지 않음.
 2. 위 구조가 'B' 위치에 있다면, 'A의 [위치]로 이동된 것' 으로 해석됨.
@@ -225,8 +225,8 @@
 * tihi cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* soostuut. ra, iccitohi sohita cira sosan soos cicitohi sohita cira ossan cito ne ritetaathi sone cirane soat cito cira so.
-1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
+* soostuut hon iccitohi sohitao sosancira soos cicitohi sohitao ossancira ne ritetaathi soneo soatcirane citoo socira.
+1. 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있는 상황은 미래이다.
 * osnetaato arhi utcira citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * Tarahi tarariso neo tuuto sohitacirasone citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocira cito soos tuuto tarahi tarariso iccehitacira citoo tuuto tarahi tarariso sonecira citocira.

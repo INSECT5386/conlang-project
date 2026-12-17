@@ -70,6 +70,8 @@
   * ut : 내가 아닌 동족
   * tuut : 모든 동족
   * soosut : 너
+  * soneut : 나보다 낮은 너
+  * osneut : 나보다 높은 너
   * soostuut : 우리
 * **ci** : 큰 것, 성체
   * 접두사형 : 크게
@@ -228,4 +230,4 @@
 * osnetaato arhi utcira citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * tarahi tarariso neo tuuto sohitacirasone citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocira cito soos tuuto tarahi tarariso iccehitacira citoo tuuto tarahi tarariso sonecira citocira.
-* 만들어진 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 우리는 노는 존재이고 싶기 때문에 개선된 것은 생각하는 도구인 상황과 우리는 만들어진 생각하는 도구에게 의존하는 존재인 상황은 우리는 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+* 만들어진 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재이고 싶기 때문에 개선된 것은 생각하는 도구인 상황과 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재인 상황은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.

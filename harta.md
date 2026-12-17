@@ -202,21 +202,21 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* tu so cira haso cito ne ha cira ar ut.
+* tu so cira riso cito ne ri cira ar ut.
 1. 나에게 사용되는 것이 감지하는 도구인 상황 안에서 감지된 것은 멀리 있는 동족이다.
 2. 내가 망원경으로 저 동족을 보다.
-* haso. ra, ha cira tesen.
+* riso. ra, ri cira tesen.
 1. 감지하는 도구에 의해 감지된 것은 독이다.
 2. 독 검출기가 독을 감지하다.
-* ti cito ne haso. ra, ha cira ic.
+* ti cito ne riso. ra, ri cira ic.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* atte, ahtetaat, en cira at soos soneciic cira cito.
+* atte, irtetaat, en cira at soos soneciic cira cito.
 1. (물리적) 공격/충돌, (불리한 차별, 따돌림, 부정 편향 등의) 불평등, 버려지는 것이 없는 것인 동시에 깊이(의무의 크기)가 같은 상황
 2. '평화' 의 정의
-* soostuut. ra, sosan iccito so soos ossan cicito so cito ne hatetaat sone cirane soat cito cira so.
+* soostuut. ra, sosan iccito so soos ossan cicito so cito ne irtetaat sone cirane soat cito cira so.
 1. 우리에 의해 많은 단기간의 노동자와 동시에 적은 장기간의 노동자의 상황 안에서 목표 없는 자원이 잠든 것일 가능성이 있는 상황은 미래이다.
 * ar ut cira osnetaat cito cira soostaat.
 1. 저(그) 동족이 우대받는 것인 상황은 수가 적지 않으나 규범에서 벗어난 것이다.
-* tara tahaso ne cira so ta cirasone tuut cito ne sotaat ta cirahate tuut cito. ra, hatera cira tara tahaso cito soos tara tahaso ichen cira tuut cito cira tara tahaso sone cira tuut cito.
+* tara tarariso ne cira so ta cirasone tuut cito ne sotaat ta cirarite tuut cito. ra, ritera cira tara tarariso cito soos tara tarariso ichen cira tuut cito cira tara tarariso sone cira tuut cito.
 * 만들어진 생각하는 도구에게 주어진 것이 노동하는 존재가 모든 동족이어야 하는 상황인 방법으로 노는 존재이고 싶은 모든 동족의 상황에 의해 개선된 것이 만들어진 생각하는 도구인 상황과 만들어진 생각하는 도구에 의존하는 것이 모든 동족인 상황은 만들어진 생각하는 도구에게 종속된 것이 모든 동족인 상황이다.

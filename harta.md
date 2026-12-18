@@ -91,6 +91,7 @@
       * icsiciic : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
       * caciic : 온도
       * ticiic : 밝기
+      * raciic : 가까운 정도, 유사도
 * **na** : 투명한 것, 기체, 냄새
   * tana : 산소
   * netena : 소리, 파동

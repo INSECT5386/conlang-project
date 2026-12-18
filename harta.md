@@ -227,3 +227,6 @@
 * tarahi tarariso neo tuuto sohitacirasonehi citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo tuuto tarahi tarariso sonecirahi citocira.
 1. 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재이고 싶기 때문에 개선된 것은 만들어진 생각하는 도구인 상황과 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재인 상황은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 2. 구조상 문장의 깊이가 2, 겹수 3 임.
+* osnehita sonehi tu hon arhi taceo atcirasone.
+1. 집권자의 아래에 위치하는 나에 의해 멀리 있는 저 살아있는 것은 죽은 것이어야 한다.
+2. 집권자에게 종속된 나는 저 생물을 죽여야 한다.

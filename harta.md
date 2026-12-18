@@ -62,11 +62,12 @@
 3. 1 번과 2 번의 규칙은 ~ 에 올 수 있는 것은 제한이 없다고 명시하는 것이다.
 * -o : 주격, 주제격
 ## 사전
-* **san** : 수
+* **san** : 많은/흔한 것, 다수
+  * cisan : 모든 것, 전체
+  * nas : 적은/희귀한 것, 소수
   * neensan : 독립적인 수, 한 개
   * nesosan : 손의 개수, 두 개
   * siensan : 강한(잘 버티는) 수, 세 개
-  * cisan : 큰 수, 다섯 개
 * **tu** : 나, 1인칭 주어
   * ut : 내가 아닌 동족
   * tuut : 모든 동족
@@ -170,9 +171,6 @@
   * 분류사형 : -결과를 만드는 도구/신체의 소기관
   * sotaat : 노는 것, 쾌락적인 것
   * soat : 휴식하는/잠든 것, 사용되지 않는 것
-  * sosan : 흔한/많은 것, 다수
-    * sosantaat : 일반적이지 않은 모든 것
-    * cisosan : 모든/전체적인 것
   * sone : 아래, 종속된/지배받는 것, 사용될 수 있는 것(자원)
     * 접미사형 및 분류사형 : 의무가 있다, 도구의 성질
     * sonetaat : 하급자가 아니지만 하대받는 것
@@ -180,7 +178,6 @@
     * 접미사형 및 분류사형 : 의무가 없다, 도구와 무관한 성질
   * os : 뒤, 보호받는/숨겨진/닫힌 것, (뒤를 향해 당겨지는 것)
     * osat : 보호받지 않는/공개된/열린 것
-    * ossan : 희귀한/적은 것, 소수
     * osne : 위, 집권된 것, 지탱되는/들려있는 것
       * 접미사형 : 권한/자격이 있다
       * osnece : 쌓인/누적된 것
@@ -227,7 +224,7 @@
 * ti cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* soostuut hon iccitohi sohitao sosancira soos cicitohi sohitao ossancira ne ritetaathi soneo soatcirane citoo socira.
+* soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane citoo socira.
 1. 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있는 상황은 미래이다.
 * osnetaato arhi utcira citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.

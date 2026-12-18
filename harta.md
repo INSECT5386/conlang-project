@@ -22,7 +22,6 @@
 * 외래어는 음차하지 않으며 고유 어근으로 번역한다.
 * 접미사 '-hi' : 단어 뒤에 'hi' 가 붙으면 다음에 오는 단어를 수식한다.
 * 단, 분류사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사가 아니라면 띄어쓰기를 넣는다.
-* 단, cito 를 수식하는 경우엔 hi 가 생략된다.
 * [보조 상태, 생략 가능] [결과 + 분류사]
 * 그리고, 분류사가 붙은 단어의 왼쪽에 오는 단어(상태)는 분류사가 붙은 단어를 수식한다.
 * 그리고, '[결과 + 분류사]' 는 '결과 의 상태를 만드는(어근의 뜻이 되게 하는)' '분류사' 의 뜻이며, 문장에서 행동의 대상에 따라 의미가 세분화된다.
@@ -218,16 +217,16 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
-* ato atte, irtetaat, encira soos cirao soneciiccira cito.
+* ato atte, irtetaat, encira soos cirao soneciiccirahi cito.
 1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
 2. 평화
-* ti cito ne riso hon rio iccira.
+* tihi cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
 * soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane citoo socira.
 1. 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있는 상황은 미래이다.
-* osnetaato arhi utcira citoo soostaatcira.
+* osnetaato arhi utcirahi citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
-* tarahi tarariso neo tuuto sohitacirasone citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocira cito soos tuuto tarahi tarariso iccehitacira citoo tuuto tarahi tarariso sonecira citocira.
+* tarahi tarariso neo tuuto sohitacirasonehi citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo tuuto tarahi tarariso sonecirahi citocira.
 1. 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재이고 싶기 때문에 개선된 것은 만들어진 생각하는 도구인 상황과 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재인 상황은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 2. 구조상 문장의 깊이가 2, 겹수 3 임.

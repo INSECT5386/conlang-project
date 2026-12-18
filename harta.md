@@ -86,7 +86,6 @@
       * citociic : 기간
       * tociic : 넓이
       * sihi tociic : 굵은/두꺼운 정도
-      * etciic : 길이
       * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
       * icraarciic : 무게, 눌린/제압된 정도
       * raarciic : 속도

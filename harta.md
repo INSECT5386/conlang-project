@@ -30,6 +30,10 @@
 1. 위 구조로 명사화된 절은 문장 내부에서 'A', 'B' 와 동일한 역할을 가짐.
 2. 이 언어는 순수 좌분지 통사 구조이며 좌측 경계 표지가 없음.
 3. 두 번째 구조는 시간이 현재이라면 생략됨.
+* **위치, 이동, 배경**
+* A [위치] : A의 위치에 있는 것
+* A [위치]ra : A의 위치로 이동된 것
+* A [위치] -- : A에서
 * -- ne ~ : 문장 '--' 안에서, 그렇다는 조건하에, 방법으로
 * ra, so, ne, ce, hon 과 같은 단어들은 직전의 문장까지만 받을 수 있지만, 그 문장이 다른 문장을 cito 로 묶어 'A' 또는 'B' 로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
 * A soos -- : A와 동시에, ~와 함께
@@ -227,6 +231,6 @@
 * tarahi tarariso neo tuuto sohitacirasonehi citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo tuuto tarahi tarariso sonecirahi citocira.
 1. 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재이고 싶기 때문에 개선된 것은 만들어진 생각하는 도구인 상황과 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재인 상황은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 2. 구조상 문장의 깊이가 2, 겹수 3 임.
-* osnehita sonehi tu hon arhi taceo atcirasone.
-1. 집권자의 아래에 위치하는 나에 의해 멀리 있는 저 살아있는 것은 죽은 것이어야 한다.
-2. 집권자에게 종속된 나는 저 생물을 죽여야 한다.
+* osnehita sone tu hon arhi taceo atcirasone.
+1. 집권자의 아래에서 나에 의해 멀리 있는 저 살아있는 것은 죽은 것이어야 한다.
+2. 집권자에게 종속된 것으로서 나는 저 생물을 죽여야 한다.

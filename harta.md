@@ -224,7 +224,7 @@
 * tihi cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane citoo socira.
+* soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatciranehi citoo socira.
 1. 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있는 상황은 미래이다.
 * osnetaato arhi utcirahi citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.

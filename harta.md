@@ -41,6 +41,7 @@
 * 단, cito 를 수식하는 경우엔 hi 가 생략된다.
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
+1. 'A-o B-cira' 와 'A-o B-ciar' 구조는 절대적이다. 즉, o 와 cira/ciar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이다.
 * 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, rite, irte 가 붙어 의미를 확장할 수 있음.
 * -- citoo [so/os]cira. : --상황은 [미래에/과거에] 있다.
 1. 현재이라면, 'citoo ...' 부분이 완전히 생략됨.

@@ -79,7 +79,7 @@
       * sihi tociic : 굵은/두꺼운 정도
       * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
       * icraarciic : 무게, 눌린/제압된 정도
-      * raarciic : 속도
+      * raarteciic : 속도
       * osneciic : 높이, 권한의 크기
       * soneciic : 깊이, 의무의 크기
       * isciic : 점성, 끈적이는 정도

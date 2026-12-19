@@ -25,23 +25,6 @@
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 1. 'A-o B-cira' 와 'A-o B-ciar' 구조는 절대적이다. 즉, o 와 cira/ciar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이다.
 2. 'cira', 'ciar' 의 뒤에 '접미사'가 붙어 의미를 확장할 수 있음.
-| 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
-|---|---|---|---|---|
-| 의무 (sone/soen) | soat-cirasone
-자야 한다 (명령) | soat-ciarsone
-자지 말라 (금지) | soat-cirasoen
-잘 의무가 없다 (면제) | soat-ciarsoen
-안 잘 의무가 없다 (허용) |
-| 권한 (osne/osen) | soat-ciraosne
-잘 자격이 있다 (허가) | soat-ciarosne
-안 잘 자격이 있다 (자유) | soat-ciraosen
-잘 자격이 없다 (불허) | soat-ciarosen
-안 잘 자격이 없다 (강제) |
-| 가능성 (ne/en) | soat-cirane
-잘 가능성이 있다 | soat-ciarne
-안 잘 가능성이 있다 | soat-ciraen
-잘 가능성이 없다 (불가) | soat-ciaren
-안 잘 가능성이 없다 (필연) |
 * '--hi cito ~' : 문장인 '--' 전체를 단일 명사구로 바꿈.
 * '--hi citoo [so/os]cira.' : '--' 상황은 [미래/과거]이다.
 1. 위 구조로 명사화된 절은 문장 내부에서 'A', 'B' 와 동일한 역할을 가짐.
@@ -237,17 +220,28 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 ---
+| 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
+|---|---|---|---|---|
+| 의무 (sone/soen) | soat-cirasone
+자야 한다 (명령) | soat-ciarsone
+자지 말라 (금지) | soat-cirasoen
+잘 의무가 없다 (면제) | soat-ciarsoen
+안 잘 의무가 없다 (허용) |
+| 권한 (osne/osen) | soat-ciraosne
+잘 자격이 있다 (허가) | soat-ciarosne
+안 잘 자격이 있다 (자유) | soat-ciraosen
+잘 자격이 없다 (불허) | soat-ciarosen
+안 잘 자격이 없다 (강제) |
+| 가능성 (ne/en) | soat-cirane
+잘 가능성이 있다 | soat-ciarne
+안 잘 가능성이 있다 | soat-ciraen
+잘 가능성이 없다 (불가) | soat-ciaren
+안 잘 가능성이 없다 (필연) |
 1. tarata : 만드는 존재
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
 * tuo atcirasone : 나는 죽은 것이어야 한다.
-* soosuto atcirasone : 너는 죽은 것이어야 한다(너는 죽어라).
-* soosuto atciarsone : 너는 죽지 마라.
-* soosuto atciraosne : 너는 죽을 자격이 있다(너의 죽음을 허락한다).
-* soosuto atciarosne : 너는 죽을 자격이 없다(너의 죽음을 불허한다).
-* soosuto atcirane : 너는 죽을 가능성이 있다.
-* soosuto atciarne : 너는 죽을 가능성이 없다
 * ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi cito.
 1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
 2. 평화

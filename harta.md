@@ -225,7 +225,7 @@
 | 의무 (sone/soen) | soatcirasone 자야 한다 (명령) | soatciarsone 자지 말라 (금지) | soatcirasoen 잘 의무가 없다 (면제) | soatciarsoen 안 잘 의무가 없다 (허용) |
 | 권한 (osne/osen) | soatciraosne 잘 자격이 있다 (허가) | soatciarosne 안 잘 자격이 있다 (자유) | soatciraosen 잘 자격이 없다 (불허) | soatciarosen 안 잘 자격이 없다 (강제) |
 | 가능성 (ne/en) | soatcirane 잘 가능성이 있다 | soatciarne 안 잘 가능성이 있다 | soatciraen 잘 가능성이 없다 (불가) | soatciaren 안 잘 가능성이 없다 (필연) |
-| 원함(rite/irte) | soatrite 자고 싶다(원함) | | soatcirairte 자기 싫다(원하지 않음) | |
+| 원함(rite/irte) | soatcirarite 자고 싶다(원함) | | soatcirairte 자기 싫다(원하지 않음) | |
 1. tarata : 만드는 존재
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재

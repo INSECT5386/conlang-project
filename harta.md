@@ -59,7 +59,7 @@
 2. (tu neo --cira, 나에게 주어진 것은 --이다) + (tuo taceciraosne, 나는 살아있을 권리가 있다.) -> tu neo ha tuo taceciraosnehi citocira. (옳음)
 3. (tu hon --atcira, 나에 의해 --가 죽다) + (tuuto atcirasone, 모든 동족은 죽은 것이어야 한다) -> tu hon ha tuuto atcirasonehi citoo atcira. (그름)
 4. tu hon tuuto atcirasonehi citoo atcira. (옳음)
-5. '주제격 o' 가 붙은 단어가 두개 이상 연속하는 경우의 문장에만 ha 가 삽입되며, 'A hon B' 구조에서 hon 과 B 사이에 ha 가 삽입되지 않음.
+5. '주제격 o' 가 붙은 명사구가 두개 이상 연속하는 경우의 문장에만 ha 가 삽입되며, 'A hon B' 구조에서 hon 과 B 사이에 ha 가 삽입되지 않음.
 6. tuo ha arhi uto... : 옳음
 7. tu hon rahi uto ha arhi uto... : 옳음
 8. tu hon ha rahi... : 그름

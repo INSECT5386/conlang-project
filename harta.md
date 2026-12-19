@@ -229,7 +229,6 @@
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
-* tuo atcirasone : 나는 죽은 것이어야 한다.
 * ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi cito.
 1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
 2. 평화

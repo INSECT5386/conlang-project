@@ -25,9 +25,23 @@
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 1. 'A-o B-cira' 와 'A-o B-ciar' 구조는 절대적이다. 즉, o 와 cira/ciar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이다.
 2. 'cira', 'ciar' 의 뒤에 '접미사'가 붙어 의미를 확장할 수 있음.
-3. cirasone(의무 있음)이 사용되는 문장에서 주제격 또는 'hon' 에 포함된 것이 'tu' 가 아니라면 명령형으로 해석하며, ciarsone(의무 없음) 또한 '하지 마라' 라는 의미로 사용됨.
-4. ciraosne(권한 있음)은 '-할 자격이 있다' 라는 의미이며, ciarosne(권한 없음)은 '-할 자격이 없다' 라는 의미이며 각각 행동의 허가와 행동의 불허로 해석된다.
-5. cirane(가능성 있음, 용도로 적합) 는 '-할 가능성이 있다' 로 ciarne(가능성 없음, 부적합) 은 '-할 가능성이 없다' 로 해석한다.
+| 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
+|---|---|---|---|---|
+| 의무 (sone/soen) | soat-cirasone
+자야 한다 (명령) | soat-ciarsone
+자지 말라 (금지) | soat-cirasoen
+잘 의무가 없다 (면제) | soat-ciarsoen
+안 잘 의무가 없다 (허용) |
+| 권한 (osne/osen) | soat-ciraosne
+잘 자격이 있다 (허가) | soat-ciarosne
+안 잘 자격이 있다 (자유) | soat-ciraosen
+잘 자격이 없다 (불허) | soat-ciarosen
+안 잘 자격이 없다 (강제) |
+| 가능성 (ne/en) | soat-cirane
+잘 가능성이 있다 | soat-ciarne
+안 잘 가능성이 있다 | soat-ciraen
+잘 가능성이 없다 (불가) | soat-ciaren
+안 잘 가능성이 없다 (필연) |
 * '--hi cito ~' : 문장인 '--' 전체를 단일 명사구로 바꿈.
 * '--hi citoo [so/os]cira.' : '--' 상황은 [미래/과거]이다.
 1. 위 구조로 명사화된 절은 문장 내부에서 'A', 'B' 와 동일한 역할을 가짐.

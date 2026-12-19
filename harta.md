@@ -222,9 +222,9 @@
 ---
 | 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (sone/soen) | soat-cirasone 자야 한다 (명령) | soat-ciarsone 자지 말라 (금지) | soat-cirasoen 잘 의무가 없다 (면제) | soat-ciarsoen 안 잘 의무가 없다 (허용) |
-| 권한 (osne/osen) | soat-ciraosne 잘 자격이 있다 (허가) | soat-ciarosne 안 잘 자격이 있다 (자유) | soat-ciraosen 잘 자격이 없다 (불허) | soat-ciarosen 안 잘 자격이 없다 (강제) |
-| 가능성 (ne/en) | soat-cirane 잘 가능성이 있다 | soat-ciarne 안 잘 가능성이 있다 | soat-ciraen 잘 가능성이 없다 (불가) | soat-ciaren 안 잘 가능성이 없다 (필연) |
+| 의무 (sone/soen) | soatcirasone 자야 한다 (명령) | soatciarsone 자지 말라 (금지) | soatcirasoen 잘 의무가 없다 (면제) | soatciarsoen 안 잘 의무가 없다 (허용) |
+| 권한 (osne/osen) | soatciraosne 잘 자격이 있다 (허가) | soatciarosne 안 잘 자격이 있다 (자유) | soatciraosen 잘 자격이 없다 (불허) | soatciarosen 안 잘 자격이 없다 (강제) |
+| 가능성 (ne/en) | soatcirane 잘 가능성이 있다 | soatciarne 안 잘 가능성이 있다 | soatciraen 잘 가능성이 없다 (불가) | soatciaren 안 잘 가능성이 없다 (필연) |
 1. tarata : 만드는 존재
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재

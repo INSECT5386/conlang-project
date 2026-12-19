@@ -26,7 +26,7 @@
 1. 'A-o B-cira' 와 'A-o B-ciar' 구조는 절대적이다. 즉, o 와 cira/ciar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이다.
 2. 'cira', 'ciar' 의 뒤에 '접미사'가 붙어 의미를 확장할 수 있음.
 * '--hi cito ~' : 문장인 '--' 전체를 단일 명사구로 바꿈.
-* '--hi citoo [so/os]cira.' : '--' 상황은 [미래/과거]이다.
+* '-- [so/os]cito ~' : '--' 의 [미래/과거]에서 --.
 1. 위 구조로 명사화된 절은 문장 내부에서 'A', 'B' 와 동일한 역할을 가짐.
 2. 이 언어는 순수 좌분지 통사 구조임.
 3. 좌측 표지 없는게 좌분지 언어에선 더 자연스럽기 때문에 좌측 경계 표지가 없으며, 이후에도 절대 추가 되지 않음.
@@ -230,9 +230,8 @@
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
-* osnehita sone tu hon arhi ut atcirasone. tuut.
-1. 집권자의 아래에서 나에 의해 멀리 있는 저 동족은 죽은 것이어야 한다.
-2. 집권자에게 종속된 것으로서 나는 저 동족을 죽여야 한다.
+* arhi uto attacirane hon osnehita sone tu hon arhi ut atcirasone. arhi ut oscito atcira nericira
+1. 저 동족은 죽인 자일 가능성이 있기 때문에 집권자의 아래에서 나에 의해 저 동족은 죽은 것이어야 한다.
 
 * ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi cito.
 1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
@@ -240,8 +239,8 @@
 * tihi cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.
-* soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatciranehi citoo socira.
-1. 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있는 상황은 미래이다.
+* soostuut socito iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane.
+1. 우리의 미래에서 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다
 * osnetaato arhi utcirahi citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * tarahi tarariso neo tuuto sohitacirasonehi citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo tuuto tarahi tarariso sonecirahi citocira.

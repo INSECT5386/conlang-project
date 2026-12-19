@@ -53,6 +53,8 @@
 3. 1 번과 2 번의 규칙은 ~ 에 올 수 있는 것은 제한이 없다고 명시하는 것이다.
 * -o : 주격, 주제격
 * ha : 좌측 경계 표지
+1. 문장의 B 자리에 cito 로 묶인 다른 문장이 들어갈때 사이에 ha가 온다.
+2. (tu neo --cira, 나에게 주어진 것은 --이다) + (tuo taceciraosne, 나는 살아있을 권리가 있다.) -> tu neo ha tuo taceciraosnehi citocira.
 ## 사전
 * **san** : 많은/흔한 것, 다수
   * cisan : 모든 것, 전체

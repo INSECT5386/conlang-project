@@ -236,9 +236,10 @@
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
-* oscito arhi ut hon tuut nerio ha ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi citotacira hon osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netenacira.
-1. 과거에서 저 동족에 의해 모든 동족에게 알려진 것은 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 사실이기 때문에 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족은 죽은 것이어야 한다는 소리이다.
-2. 저 동족이 모든 동족에게 '평화' 가 보편적이어야 한다는 사실을 알렸기 때문에 나는 집권자로부터 저 동족을 죽이라는 명령을 받다.
+* 예문-1
+1. osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netenacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
+2. arhirao oscito arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
+3. nerio ha ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * socito soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane.
 1. 미래에서 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다
 * osnetaato arhi utcirahi citoo soostaatcira.

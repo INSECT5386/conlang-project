@@ -229,7 +229,7 @@
 4. cihi neenhita : 고립된 큰 존재
 * tuo atcirasone : 나는 죽은 것이어야 한다.
 * soosuto atcirasone : 너는 죽은 것이어야 한다(너는 죽어라).
-* soosuto atcirasoen : 너는 죽을 필요 없다.
+* soosuto atcirasoen : 너는 죽지 마라.
 * soosuto atciraosen : 너는 죽을 자격 없다.
 * soosuto atcirane : 너는 죽을 가능성이 있다.
 * soosuto atciraen : 너는 죽을 가능성이 없다

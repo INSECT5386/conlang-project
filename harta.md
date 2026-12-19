@@ -57,14 +57,8 @@
 3. 1 번과 2 번의 규칙은 ~ 에 올 수 있는 것은 제한이 없다고 명시하는 것이다.
 * -o : 주격, 주제격
 * ha : 좌측 경계 표지
-1. 문장의 B 자리에 cito 로 묶인 다른 문장이 들어갈때 사이에 ha가 온다.
-2. (tu neo --cira, 나에게 주어진 것은 --이다) + (tuo taceciraosne, 나는 살아있을 권리가 있다.) -> tu neo ha tuo taceciraosnehi citocira. (옳음)
-3. (tu hon --atcira, 나에 의해 --가 죽다) + (tuuto atcirasone, 모든 동족은 죽은 것이어야 한다) -> tu hon ha tuuto atcirasonehi citoo atcira. (그름)
-4. tu hon tuuto atcirasonehi citoo atcira. (옳음)
-5. '주제격 o' 가 붙은 명사구가 두개 이상 연속하는 경우의 문장에만 ha 가 삽입되며, 'A hon B' 구조에서 hon 과 B 사이에 ha 가 삽입되지 않음.
-6. tuo ha arhi uto... : 옳음
-7. tu hon rahi uto ha arhi uto... : 옳음
-8. tu hon ha rahi... : 그름
+1. B 자리에 문장이 들어오려 하면 A-o 와 B 사이에 무조건 위치함.
+2. 문장의 구조는 'A-o B-cira/ciar' 또는 '-- hon A-o B-cira/ciar' 형태임.
 ## 사전
 * **san** : 많은/흔한 것, 다수
   * cisan : 모든 것, 전체

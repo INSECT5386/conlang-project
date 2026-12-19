@@ -224,11 +224,7 @@
 |---|---|---|---|---|
 | 의무 (sone/soen) | soat-cirasone 자야 한다 (명령) | soat-ciarsone 자지 말라 (금지) | soat-cirasoen 잘 의무가 없다 (면제) | soat-ciarsoen 안 잘 의무가 없다 (허용) |
 | 권한 (osne/osen) | soat-ciraosne 잘 자격이 있다 (허가) | soat-ciarosne 안 잘 자격이 있다 (자유) | soat-ciraosen 잘 자격이 없다 (불허) | soat-ciarosen 안 잘 자격이 없다 (강제) |
-| 가능성 (ne/en) | soat-cirane
-잘 가능성이 있다 | soat-ciarne
-안 잘 가능성이 있다 | soat-ciraen
-잘 가능성이 없다 (불가) | soat-ciaren
-안 잘 가능성이 없다 (필연) |
+| 가능성 (ne/en) | soat-cirane 잘 가능성이 있다 | soat-ciarne 안 잘 가능성이 있다 | soat-ciraen 잘 가능성이 없다 (불가) | soat-ciaren 안 잘 가능성이 없다 (필연) |
 1. tarata : 만드는 존재
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재

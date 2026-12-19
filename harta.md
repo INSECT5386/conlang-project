@@ -246,5 +246,5 @@
 1. osnetaato arhi utcirahi citoo soostaatcira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * 예문-4
 1. riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. arhirao ha tarahi tarariso neo ha tuuto sohitacirasonehi citocira ne tuuto sotaathiciraciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+2. arhirao ha tarahi tarariso neo ha tuuto sohitacirasonehi citocira ne tuuto sotaathiciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
 3. rahi tarari hon tarao ha tuuto tarahi tarariso sonehitacirahi citocira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.

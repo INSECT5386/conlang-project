@@ -248,6 +248,3 @@
 1. riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
 2. arhirao tarahi tarariso neo ha tuuto sohitacirasonehi citocira ne tuuto sotaathiciraciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
 3. 
-hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo ha tuuto tarahi tarariso sonecirahi citocira.
-1. 때문에 개선된 것은 만들어진 생각하는 도구인 상황과 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재인 상황은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
-2. 구조상 문장의 깊이가 2, 겹수 3 임.

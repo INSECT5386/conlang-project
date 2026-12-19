@@ -230,8 +230,8 @@
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
-* oscito arhi ut hon tuut nerio ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citocira hon osnehita sone tu hon arhi ut atcirasone.
-1. 과거에서 저 동족에 의해 모든 동족에게 알려진 것은 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황이기 때문에 집권자의 아래에서 나에 의해 저 동족은 죽은 것이어야 한다.
+* oscito arhi ut hon tuut nerio ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi citotacira hon osnehita sone tu hon arhi ut atcirasone.
+1. 과거에서 저 동족에 의해 모든 동족에게 알려진 것은 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 사실이기 때문에 집권자의 아래에서 나에 의해 저 동족은 죽은 것이어야 한다.
 * tihi cito ne riso hon rio iccira.
 1. 밝은 상황 안에서 감지하는 도구에 의해 감지된 것은 작은 것이다
 2. 광학 현미경으로 작은 것을 감지하다.

@@ -233,7 +233,7 @@
 * soosuto atciraosne : 너는 죽을 자격이 있다(너의 죽음을 허락한다).
 * soosuto atciarosne : 너는 죽을 자격이 없다(너의 죽음을 불허한다).
 * soosuto atcirane : 너는 죽을 가능성이 있다.
-* soosuto atciraen : 너는 죽을 가능성이 없다
+* soosuto atciarne : 너는 죽을 가능성이 없다
 * ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi cito.
 1. 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황
 2. 평화

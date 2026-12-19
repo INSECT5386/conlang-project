@@ -24,10 +24,10 @@
 * [A]o [B]cira. : 'A는 B와 같다/이다' 의 뜻을 가짐.
 * [A]o [B]ciar. : 'A는 B와 다르다/아니다' 의 뜻을 가짐.
 1. 'A-o B-cira' 와 'A-o B-ciar' 구조는 절대적이다. 즉, o 와 cira/ciar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이다.
-2. 'cira', 'ciar' 의 뒤에 접미사 ne, en, sone, soen, osne, osen, te, rite, irte 가 붙어 의미를 확장할 수 있음.
-3. cirasone(의무 있음)이 사용되는 문장에서 주제격 또는 'hon' 에 포함된 것이 'tu' 가 아니라면 명령형으로 해석하며, cirasoen(의무 없음) 또한 '하지 마라' 라는 의미로 사용됨.
-4. ciraosne(권한 있음)은 '-할 자격이 있다' 라는 의미이며, ciraosen(권한 없음)은 '-할 자격이 없다' 라는 의미이고, 화자가 청자에게 '청자는 -할 권한이 있다/권한이 없다' 라고 한다면 각각 행동의 허가와 행동의 불허로 해석된다.
-5. cirane(가능성 있음, 용도로 적합) 는 '-할 가능성이 있다' 로 ciraen(가능성 없음, 부적합) 은 '-할 가능성이 없다' 로 해석한다.
+2. 'cira', 'ciar' 의 뒤에 '접미사'가 붙어 의미를 확장할 수 있음.
+3. cirasone(의무 있음)이 사용되는 문장에서 주제격 또는 'hon' 에 포함된 것이 'tu' 가 아니라면 명령형으로 해석하며, ciarsone(의무 없음) 또한 '하지 마라' 라는 의미로 사용됨.
+4. ciraosne(권한 있음)은 '-할 자격이 있다' 라는 의미이며, ciarosne(권한 없음)은 '-할 자격이 없다' 라는 의미이며 각각 행동의 허가와 행동의 불허로 해석된다.
+5. cirane(가능성 있음, 용도로 적합) 는 '-할 가능성이 있다' 로 ciarne(가능성 없음, 부적합) 은 '-할 가능성이 없다' 로 해석한다.
 * '--hi cito ~' : 문장인 '--' 전체를 단일 명사구로 바꿈.
 * '--hi citoo [so/os]cira.' : '--' 상황은 [미래/과거]이다.
 1. 위 구조로 명사화된 절은 문장 내부에서 'A', 'B' 와 동일한 역할을 가짐.
@@ -229,8 +229,9 @@
 4. cihi neenhita : 고립된 큰 존재
 * tuo atcirasone : 나는 죽은 것이어야 한다.
 * soosuto atcirasone : 너는 죽은 것이어야 한다(너는 죽어라).
-* soosuto atcirasoen : 너는 죽지 마라.
-* soosuto atciraosen : 너는 죽을 자격 없다.
+* soosuto atciarsone : 너는 죽지 마라.
+* soosuto atciraosne : 너는 죽을 자격이 있다(너의 죽음을 허락한다).
+* soosuto atciarosne : 너는 죽을 자격이 없다(너의 죽음을 불허한다).
 * soosuto atcirane : 너는 죽을 가능성이 있다.
 * soosuto atciraen : 너는 죽을 가능성이 없다
 * ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi cito.

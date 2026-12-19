@@ -52,7 +52,7 @@
 2. ~가 문장으로 끝나면 '때문에' 이다.
 3. 1 번과 2 번의 규칙은 ~ 에 올 수 있는 것은 제한이 없다고 명시하는 것이다.
 * -o : 주격, 주제격
-* cu : 좌측 경계 표지
+* ha : 좌측 경계 표지
 ## 사전
 * **san** : 많은/흔한 것, 다수
   * cisan : 모든 것, 전체
@@ -230,13 +230,13 @@
 2. cihi neenta : 고립시키는 큰 존재
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
-* oscito arhi ut hon tuut nerio cu ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi citotacira hon osnehita hon tu nerio tu hon arhi uto atcirasonehi netenacira.
+* oscito arhi ut hon tuut nerio ha ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi citotacira hon osnehita hon tu nerio tu hon arhi uto atcirasonehi netenacira.
 1. 과거에서 저 동족에 의해 모든 동족에게 알려진 것은 없는 것은 공격, 불평등, 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 사실이기 때문에 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족은 죽은 것이어야 한다는 소리이다.
 2. 저 동족이 모든 동족에게 '평화' 가 보편적이어야 한다는 사실을 알렸기 때문에 나는 집권자로부터 저 동족을 죽이라는 명령을 받다.
 * socito soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane.
 1. 미래에서 우리에 의해 단기간의 노동자는 다수인 동시에 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다
 * osnetaato arhi utcirahi citoo soostaatcira.
 1. 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
-* tarahi tarariso neo cu tuuto sohitacirasonehi citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo cu tuuto tarahi tarariso sonecirahi citocira.
+* tarahi tarariso neo ha tuuto sohitacirasonehi citocira ne tuuto sotaathitacirarite hon riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacirahi citoo ha tuuto tarahi tarariso sonecirahi citocira.
 1. 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는 상황인 방법으로 모든 동족은 노는 존재이고 싶기 때문에 개선된 것은 만들어진 생각하는 도구인 상황과 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재인 상황은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 2. 구조상 문장의 깊이가 2, 겹수 3 임.

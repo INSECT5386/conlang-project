@@ -60,6 +60,8 @@
 3. (tu hon --atcira, 나에 의해 --가 죽다) + (tuuto atcirasone, 모든 동족은 죽은 것이어야 한다) -> tu hon ha tuuto atcirasonehi citoo atcira. (그름)
 4. tu hon tuuto atcirasonehi citoo atcira. (옳음)
 5. '주제격 o' 가 붙은 단어가 두개 이상 연속하는 경우의 문장에만 ha 가 삽입되며, 'hon' 으로 묶인 문장은 ha 가 사용되지 않음.
+6. tuo ha arhi uto... : 옳음
+7. tu hon rahi uto ha arhi uto... : 옳음
 ## 사전
 * **san** : 많은/흔한 것, 다수
   * cisan : 모든 것, 전체

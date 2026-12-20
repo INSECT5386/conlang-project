@@ -81,7 +81,7 @@
 * **na** : 나는/비행하는 것
   * an : 기어다니는 것
 * **su** : 돌, 단단한 것/고체
-  * us : 액체
+  * us : 액체, 흐르는 것
     * 분류사형 : 액체
   * susine : 무른 것, 흙, 모래
   * susien : 금속
@@ -210,6 +210,7 @@
   * oshinu : 산
   * icoshinu : 언덕
   * nesihinu : 동굴
+  * ushinu : 강, 계곡
   * suciic : 밀도
   * cinuciic : 기간
   * nuciic : 넓이

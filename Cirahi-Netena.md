@@ -206,6 +206,10 @@
 * **기초 합성어/파생어**
   * seranu : 길
   * secehinu : 집
+  * nahinu : 하늘
+  * oshinu : 산
+  * icoshinu : 언덕
+  * nesihinu : 동굴
   * suciic : 밀도
   * cinuciic : 기간
   * nuciic : 넓이

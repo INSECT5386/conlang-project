@@ -185,7 +185,7 @@
     * sohiso : 몸 앞면
     * osneso : 뼈, 기둥, 버티는 도구
     * coso : 날개, 비행 물체
-    * neso : 손, 집게
+    * neso : 손, 발, 집게
     * neteso : 팔, 다리
     * haso : 감지하는 신체, 감지기
     * siteso : 손톱, 발톱

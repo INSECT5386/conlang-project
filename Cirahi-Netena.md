@@ -79,7 +79,7 @@
   * ciic : 크기, 큰 정도
     * 분류사형 : 크기, 정도
 * **na** : 투명한 것, 기체, 냄새
-  * netena : 소리, 파동
+  * 분류사형 : 기체, 하늘에 떠다니는 작은 것
   * an : 불투명한 것, 돌, 단단한 것/고체
     * ansine : 무른 것, 잘 뭉개지는 것
     * ansien : 금속
@@ -201,6 +201,9 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 * **기초 합성어/파생어**
+  * raarrato : 길
+  * raarcehito : 집
+
   * anciic : 밀도
   * citociic : 기간
   * tociic : 넓이
@@ -215,17 +218,16 @@
   * caciic : 온도
   * ticiic : 밝기
   * raciic : 가까운 정도, 유사도
-
   * raarrane : 이동될 가능성이 있다, 에너지
   * raarrara : 이동된 이유, 힘
   * nesitehi raarrara : 압력
-
   * tesso : 입, 목구멍
   * testeso : 턱, 이빨
   * entesso : 혀
   * tarariso : 뇌, 생각하는 도구
   * osnehiso : 머리
   * oshiso : 등, 몸 뒷면
+  * oshi tehiso : 꼬리
   * sohiso : 몸 앞면
   * osneso : 뼈, 기둥, 버티는 도구
   * cohiso : 날개, 비행 물체
@@ -234,19 +236,22 @@
   * neso : 손, 발, 집게
   * haso : 감지하는 신체, 감지기
   * siteso : 손톱, 발톱
-
+  * citeso : 관절
+  * tesenatso : 해독기, 간
+  * enhiso : 가죽, 피부
   * tata : 어머니
   * taceta : 아버지
   * cohita : 새, 조류
   * icochita : 곤충, 벌레
-
+  * othita : 물고기, 어류
   * tahiot : 피, 혈액
   * coot : 비
   * cootra : 구름
-
+  * netena : 소리, 파동
+  * cina : 연기, 가루
+  * raarrana : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
-
   * iccito : 단기간
   * cicito : 장기간
   * citota : 현실, 사실

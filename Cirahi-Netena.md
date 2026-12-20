@@ -203,7 +203,6 @@
 * **기초 합성어/파생어**
   * raarrato : 길
   * raarcehito : 집
-
   * anciic : 밀도
   * citociic : 기간
   * tociic : 넓이

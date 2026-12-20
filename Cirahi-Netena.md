@@ -201,13 +201,13 @@
 * **기초 합성어/파생어**
   * serato : 길
   * secehito : 집
-  * anciic : 밀도
+  * suciic : 밀도
   * citociic : 기간
   * tociic : 넓이
   * sihi tociic : 굵은/두꺼운 정도
   * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
   * icseciic : 무게, 눌린/제압된 정도
-  * seteciic : 속도
+  * seraciic : 속도
   * osneciic : 높이, 권한의 크기
   * soneciic : 깊이, 의무의 크기
   * isciic : 점성, 끈적이는 정도
@@ -230,7 +230,7 @@
   * naso : 던지는/날리는 도구
   * neteso : 다리, 팔
   * neso : 손, 발, 집게
-  * haso : 감지하는 신체, 감지기
+  * riso : 감지하는 신체, 감지기
   * siteso : 손톱, 발톱
   * citeso : 관절
   * tesenatso : 해독기, 간
@@ -268,7 +268,7 @@
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
 * 예문-1
-1. osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netenacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
+1. osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
 2. arhirao oscito arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
 3. nerio ha ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2

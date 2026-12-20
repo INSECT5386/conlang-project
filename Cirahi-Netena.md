@@ -78,22 +78,7 @@
     * 접두사형 : 작게
   * ciic : 크기, 큰 정도
     * 분류사형 : 크기, 정도
-      * anciic : 밀도
-      * citociic : 기간
-      * tociic : 넓이
-      * sihi tociic : 굵은/두꺼운 정도
-      * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
-      * icraarciic : 무게, 눌린/제압된 정도
-      * raarteciic : 속도
-      * osneciic : 높이, 권한의 크기
-      * soneciic : 깊이, 의무의 크기
-      * isciic : 점성, 끈적이는 정도
-      * icsiciic : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
-      * caciic : 온도
-      * ticiic : 밝기
-      * raciic : 가까운 정도, 유사도
 * **na** : 투명한 것, 기체, 냄새
-  * tana : 산소
   * netena : 소리, 파동
   * an : 불투명한 것, 돌, 단단한 것/고체
     * ansine : 무른 것, 잘 뭉개지는 것
@@ -102,31 +87,16 @@
   * 분류사형 : 장소
   * ot : 액체
     * 분류사형 : 액체
-    * tahiot : 피, 혈액
-    * coot : 비
-    * cootra : 구름
   * cito : 시간
-    * iccito : 단기간
-    * cicito : 장기간
-    * citota : 현실, 사실
-    * citoat : 비현실, 거짓
-    * citotaat : 꿈, 환각
-    * tiaccito : 위성의 시간, 밤
-    * ticacito : 항성의 시간, 낮
+    * 분류사형 : 시간
 * **ti** : 밝은 것, 흰 것
   * titaat : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운 것, 검은 것
 * **ca** : 뜨거운 것, 따뜻한 것, 불
   * cataat : 미지근한 것, 상온의 것
-  * tica : 밝고 뜨거운 것, 항성
   * ac : 차가운 것, 시원한 것, 얼음
-  * tiac : 밝고 차가운 것, 위성
 * **ta** : 존재하는 것
   * 분류사형 : 존재
-    * tata : 어머니
-    * taceta : 아버지
-    * cohita : 새, 조류
-    * icochita : 곤충, 벌레
   * tace : 살아있는 것
     * tacete : 살려진/소생된 것
   * tara : 만들어진 것
@@ -176,20 +146,6 @@
   * icraar : 눌린/제압된 것
 * **so** : 앞에 위치하는 것, 소모/사용되는 것, 노동하는 것
   * 분류사형 : 도구/신체의 소기관
-    * tesso : 입, 목구멍
-    * testeso : 턱, 이빨
-    * entesso : 혀
-    * tarariso : 뇌, 생각하는 도구
-    * osnehiso : 머리
-    * oshiso : 등, 몸 뒷면
-    * sohiso : 몸 앞면
-    * osneso : 뼈, 기둥, 버티는 도구
-    * cohiso : 날개, 비행 물체
-    * coso : 던지는/날리는 도구
-    * neteso : 다리, 팔
-    * neso : 손, 발, 집게
-    * haso : 감지하는 신체, 감지기
-    * siteso : 손톱, 발톱
   * sora : 앞으로 이동된/밀려난 것
   * sotaat : 노는 것, 쾌락적인 것
   * soat : 휴식하는/잠든 것, 사용되지 않는 것
@@ -247,6 +203,56 @@
   * sien : 질긴 것, 강한 것
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
+* **기초 합성어/파생어**
+  * anciic : 밀도
+  * citociic : 기간
+  * tociic : 넓이
+  * sihi tociic : 굵은/두꺼운 정도
+  * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
+  * icraarciic : 무게, 눌린/제압된 정도
+  * raarteciic : 속도
+  * osneciic : 높이, 권한의 크기
+  * soneciic : 깊이, 의무의 크기
+  * isciic : 점성, 끈적이는 정도
+  * icsiciic : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
+  * caciic : 온도
+  * ticiic : 밝기
+  * raciic : 가까운 정도, 유사도
+
+  * tesso : 입, 목구멍
+  * testeso : 턱, 이빨
+  * entesso : 혀
+  * tarariso : 뇌, 생각하는 도구
+  * osnehiso : 머리
+  * oshiso : 등, 몸 뒷면
+  * sohiso : 몸 앞면
+  * osneso : 뼈, 기둥, 버티는 도구
+  * cohiso : 날개, 비행 물체
+  * coso : 던지는/날리는 도구
+  * neteso : 다리, 팔
+  * neso : 손, 발, 집게
+  * haso : 감지하는 신체, 감지기
+  * siteso : 손톱, 발톱
+
+  * tata : 어머니
+  * taceta : 아버지
+  * cohita : 새, 조류
+  * icochita : 곤충, 벌레
+
+  * tahiot : 피, 혈액
+  * coot : 비
+  * cootra : 구름
+
+  * tiac : 밝고 차가운 것, 위성
+  * tica : 밝고 뜨거운 것, 항성
+
+  * iccito : 단기간
+  * cicito : 장기간
+  * citota : 현실, 사실
+  * citoat : 비현실, 거짓
+  * citotaat : 꿈, 환각
+  * tiaccito : 위성의 시간, 밤
+  * ticacito : 항성의 시간, 낮
 ---
 | 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
 |---|---|---|---|---|

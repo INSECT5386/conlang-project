@@ -81,7 +81,9 @@
 * **na** : 나는/비행하는 것
   * an : 기어다니는 것
 * **su** : 돌, 단단한 것/고체
-  * susine : 무른 것, 잘 뭉개지는 것
+  * us : 액체
+    * 분류사형 : 액체
+  * susine : 무른 것, 흙, 모래
   * susien : 금속
 * **se** : 위치하는 것
   * 분류사형 : 장소
@@ -92,9 +94,6 @@
   * cise : 시간, 상황
     * 분류사형 : 시간
   * icse : 눌린/제압된 것
-* **to** : 흙, 모래, 먼지
-  * ot : 액체
-    * 분류사형 : 액체
 * **ti** : 밝은 것, 흰 것
   * titaat : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운 것, 검은 것
@@ -209,7 +208,7 @@
   * secehise : 집
   * suciic : 밀도
   * ciseciic : 기간
-  * tociic : 넓이
+  * seciic : 넓이
   * sihi tociic : 굵은/두꺼운 정도
   * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
   * icseciic : 무게, 눌린/제압된 정도
@@ -252,10 +251,10 @@
   * nerita : 알리는/기록하는 자
   * nahita : 새, 조류
   * icanhita : 곤충, 벌레
-  * othita : 물고기, 어류
-  * tahiot : 피, 혈액
-  * naot : 비
-  * naotra : 구름
+  * ushita : 물고기, 어류
+  * tahius : 피, 혈액
+  * naus : 비
+  * nausra : 구름
   * icna : 기체, 냄새
   * netehina : 소리, 파동
   * cina : 연기, 가루

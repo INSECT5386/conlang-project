@@ -1,4 +1,4 @@
-## 전체 규칙
+## Cirahi Neterahina 전체 규칙
 | 조음 방식 \ 조음 위치 | 치경음 | 연구개음 | 성문음 |
 |---|---|---|---|
 | 파열음 | /t/ t | /k/ c | |
@@ -68,10 +68,10 @@
 * **tu** : 나, 1인칭 주어
   * ut : 내가 아닌 동족
   * tuut : 모든 동족
-  * soosut : 너
-  * soneut : 나보다 낮은 너
+  * cout : 너
+  * sonsut : 나보다 낮은 너
   * osneut : 나보다 높은 너
-  * soostuut : 우리
+  * cotuut : 우리
 * **ci** : 큰 것, 성체
   * 접두사형 : 크게
   * ic : 작은 것, 어린 것
@@ -161,10 +161,10 @@
     * osen : 보호/은폐가 불가능한 것
       * 접미사형 : 권한/자격이 없다
   * soos : 보편적인/평균적인 것
-    * soosra : 대등해진 것
+    * soosra : 일반화된 것
     * soostaat : 수가 적지 않지만 규범/평균에서 벗어난 것
 * **co** : 옆에 위치하는 것, 대등한 것
-    * cora : 옆으로 이동된 것
+    * cora : 옆으로 이동된 것, 대등해진 것
     * oc : 옆에 없는 것, 대등하지 않은 것
     * coat : 배신한/거짓말한 것
     * cone : 온순한/친절한 것
@@ -285,7 +285,7 @@
 2. arhirao oscito arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
 3. nerio ha ato attecira co ato irtetaatcira co ato encira co cirao soneciiccirahi citoo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. soostuut hon iccitohi sohitao sancira co cicitohi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
+1. cotuut hon iccitohi sohitao sancira co cicitohi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
 * 예문-3
 1. osnetaato arhi utcirahi citoo soostaatcira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * 예문-4

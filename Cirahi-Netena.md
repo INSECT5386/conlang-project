@@ -69,7 +69,7 @@
   * ut : 내가 아닌 동족
   * tuut : 모든 동족
   * cout : 너
-  * sonesut : 나보다 낮은 너
+  * soneut : 나보다 낮은 너
   * osneut : 나보다 높은 너
   * cotuut : 우리
 * **ci** : 큰 것, 성체

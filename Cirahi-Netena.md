@@ -189,7 +189,7 @@
     * ritesees : 뒤쫓는 것이나 목표 없이 행동하는 것
     * ritera : 개선된/발전된 것, 긍정적인/신뢰받는 것
     * riterasees : 좋은 것도 나쁜 것도 아닌 것
-  * ir : 감지되지 않은 것, 느껴진 것이 아닌 것, 모르는 것
+  * ir : 감지되지 않은 것, 느껴진 것이 아닌 것, 무엇
     * irte : 기피되는 것, 피해지는 것
       * 접미사형 : 원하지 않다
       * irtesees : 따돌려지는/불리하게 차별받는/부정적 편향을 받는 것
@@ -211,7 +211,6 @@
   * sien : 질긴 것, 강한 것
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
-* **ta** : 모르는 것, 무엇
 * **기초 합성어/파생어**
   * seranu : 길
   * secehinu : 집
@@ -304,9 +303,9 @@
 2. arhirao ha serahi serariso neo ha tuuto sohisecirasonehi cinucira ne tuuto soseeshiseciranehi seraricira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
 3. rahi serari hon serao ha tuuto serahi serariso sonehisecirahi cinucira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 * 예문-3
-1. oscinu cout hon tao tescira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
-2. couto ta secira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
-3. rahi uto tacira. : 이 동족은 무엇이다(이 자는 누구니?).
-4. cout hon rio tacira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
-5. seranao seracirahirao tacira. : 바람은 움직이는 것인 이유는 무엇이다(바람은 왜 움직이니?).
-6. nauso uscirahi cinuo tacira. : 비가 쏟아지는 것인 시간은 무엇이다(비는 언제 오니?).
+1. oscinu cout hon iro tescira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
+2. couto ir secira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
+3. rahi uto ircira. : 이 동족은 무엇이다(이 자는 누구니?).
+4. cout hon rio ircira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
+5. seranao seracirahirao ircira. : 바람은 움직이는 것인 이유는 무엇이다(바람은 왜 움직이니?).
+6. nauso uscirahi cinuo ircira. : 비가 쏟아지는 것인 시간은 무엇이다(비는 언제 오니?).

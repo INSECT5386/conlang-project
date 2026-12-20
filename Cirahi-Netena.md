@@ -170,10 +170,10 @@
   * rinece : 수집된 정보, 조사된 것
   * neri : 기록/녹음된 것, 알려진 것
     * nerisees : 소문, 구전
-  * tarari : 생각된 것, 가공된 정보, 가공된 지식
+  * serari : 생각된 것, 가공된 정보, 가공된 지식
     * 분류사형 : 사상, 생각, 학문
-    * ictarari : 추정된/예상된/평가된 것
-    * citarari : 분석된 것
+    * icserari : 추정된/예상된/평가된 것
+    * ciserari : 분석된 것
   * rite : 뒤쫓히는 것, 목표
     * 접미사형 : 원하다
     * ritesees : 뒤쫓는 것이나 목표 없이 행동하는 것
@@ -278,14 +278,14 @@
 3. tarahita : 만들어진 존재
 4. cihi neenhita : 고립된 큰 존재
 * 예문-1
-1. osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
+1. osnehita hon tu nerio ha tu hon arhi uto escirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
 2. arhirao oscise arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
-3. nerio ha ato attecira co ato irtetaatcira co ato encira co cirao soneciiccirahi ciseo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
+3. nerio ha eso estecira co eso irteseescira co eso encira co cirao soneciiccirahi ciseo sooscirasonehi seraricira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. cotuut hon iccisehi sohitao sancira co cicisehi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
+1. cotuut hon iccisehi sohiseo sancira co cicisehi sohiseo nascira ne riteseeshi soneo soescirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
 * 예문-3
-1. osnetaato arhi utcirahi ciseo soostaatcira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
+1. osneseeso arhi utcirahi ciseo soosseescira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * 예문-4
-1. riterao tarahi tararisocirahi cise co tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. arhirao ha tarahi tarariso neo ha tuuto sohitacirasonehi cisecira ne tuuto sotaathiciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
-3. rahi tarari hon tarao ha tuuto tarahi tarariso sonehitacirahi cisecira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+1. riterao serahi serarisocirahi cise co tuuto serahi serariso iccehisecira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+2. arhirao ha serahi serariso neo ha tuuto sohisecirasonehi cisecira ne tuuto soseeshiciranehi seraricira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+3. rahi serari hon serao ha tuuto serahi serariso sonehisecirahi cisecira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.

@@ -166,10 +166,10 @@
     * arra : 먼 곳으로 이동된 것
     * ciar : 다른 것
   * raar : 위치하는 것
-    * raarte : 이동된 것
-    * raartene : 이동될 가능성이 있다, 에너지
-    * raartera : 이동된 이유, 힘
-    * nesitehi raartera : 압력
+    * raarra : 이동된 것
+    * raarrane : 이동될 가능성이 있다, 에너지
+    * raarrara : 이동된 이유, 힘
+    * nesitehi raarrara : 압력
     * raarce : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
   * ciraar : 박힌/고정된 것, 약속된/결정된/결심된 것
     * ciraartaat : 헐거운/모호한 것
@@ -181,6 +181,8 @@
     * entesso : 혀
     * tarariso : 뇌, 생각하는 도구
     * osnehiso : 머리
+    * oshiso : 등, 몸 뒷면
+    * sohiso : 몸 앞면
     * osneso : 뼈, 기둥, 버티는 도구
     * coso : 날개, 비행 물체
     * neso : 손, 집게

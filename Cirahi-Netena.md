@@ -257,7 +257,7 @@
   * nausra : 구름
   * icna : 기체, 냄새
   * netehina : 소리, 파동
-  * cina : 연기, 가루
+  * cina : 연기, 가루, 먼지
   * serana : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성

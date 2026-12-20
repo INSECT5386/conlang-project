@@ -27,8 +27,8 @@
 1. 'A-o B-cira' 와 'A-o B-ciar' 구조는 절대적이다. 즉, o 와 cira/ciar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이다.
 2. 'cira', 'ciar' 의 뒤에 '접미사'가 붙어 의미를 확장할 수 있음.
 3. '[어근]-[cira/ciar]-[양태 접미사]-[hi]' : 해당 순서로 구성됨
-* '--hi cito ~' : 문장인 '--' 전체를 단일 명사구로 바꿈.
-* '(--, 생략 가능) [so/os]cito ~' : '--' 의 [미래/과거]에서 --.
+* '--hi cise ~' : 문장인 '--' 전체를 단일 명사구로 바꿈.
+* '(--, 생략 가능) [so/os]cise ~' : '--' 의 [미래/과거]에서 --.
 1. 위 구조로 명사화된 절은 문장 내부에서 'A', 'B' 와 동일한 역할을 가짐.
 2. 이 언어는 순수 좌분지 통사 구조임.
 3. 두 번째 구조는 시간이 현재이라면 생략됨.
@@ -87,14 +87,14 @@
   * 분류사형 : 장소
   * sera : 이동된 것
   * sece : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
-  * cise : 박힌/고정된 것, 약속된/결정된/결심된 것
-    * cisetaat : 헐거운/모호한 것
+  * sesien : 박힌/고정된 것, 약속된/결정된/결심된 것
+  * sesine : 헐거운/모호한 것
+  * cise : 시간, 상황
+    * 분류사형 : 시간
   * icse : 눌린/제압된 것
 * **to** : 흙, 모래, 먼지
   * ot : 액체
     * 분류사형 : 액체
-  * cito : 시간
-    * 분류사형 : 시간
 * **ti** : 밝은 것, 흰 것
   * titaat : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운 것, 검은 것
@@ -208,7 +208,7 @@
   * serase : 길
   * secehise : 집
   * suciic : 밀도
-  * citociic : 기간
+  * ciseciic : 기간
   * tociic : 넓이
   * sihi tociic : 굵은/두꺼운 정도
   * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
@@ -262,13 +262,13 @@
   * serana : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
-  * iccito : 단기간
-  * cicito : 장기간
-  * citota : 현실, 사실
-  * citoat : 비현실, 거짓
-  * citotaat : 꿈, 환각
-  * tiaccito : 위성의 시간, 밤
-  * ticacito : 항성의 시간, 낮
+  * iccise : 단기간
+  * cicise : 장기간
+  * tahicise : 현실, 사실
+  * athicise : 비현실, 거짓
+  * cisetaat : 꿈, 환각
+  * tiachicise : 위성의 시간, 밤
+  * ticahicise : 항성의 시간, 낮
 ---
 | 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
 |---|---|---|---|---|
@@ -283,12 +283,12 @@
 * 예문-1
 1. osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
 2. arhirao oscito arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
-3. nerio ha ato attecira co ato irtetaatcira co ato encira co cirao soneciiccirahi citoo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
+3. nerio ha ato attecira co ato irtetaatcira co ato encira co cirao soneciiccirahi ciseo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. cotuut hon iccitohi sohitao sancira co cicitohi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
+1. cotuut hon iccisehi sohitao sancira co cicisehi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
 * 예문-3
-1. osnetaato arhi utcirahi citoo soostaatcira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
+1. osnetaato arhi utcirahi ciseo soostaatcira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * 예문-4
-1. riterao tarahi tararisocirahi cito co tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. arhirao ha tarahi tarariso neo ha tuuto sohitacirasonehi citocira ne tuuto sotaathiciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
-3. rahi tarari hon tarao ha tuuto tarahi tarariso sonehitacirahi citocira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+1. riterao tarahi tararisocirahi cise co tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+2. arhirao ha tarahi tarariso neo ha tuuto sohitacirasonehi cisecira ne tuuto sotaathiciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+3. rahi tarari hon tarao ha tuuto tarahi tarariso sonehitacirahi cisecira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.

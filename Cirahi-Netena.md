@@ -269,23 +269,23 @@
 ---
 | 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (sone/soen) | soatcirasone 자야 한다 (명령) | soatciarsone 자지 말라 (금지) | soatcirasoen 잘 의무가 없다 (면제) | soatciarsoen 안 잘 의무가 없다 (허용) |
-| 권한 (osne/osen) | soatciraosne 잘 자격이 있다 (허가) | soatciarosne 안 잘 자격이 있다 (자유) | soatciraosen 잘 자격이 없다 (불허) | soatciarosen 안 잘 자격이 없다 (강제) |
-| 가능성 (ne/en) | soatcirane 잘 가능성이 있다 | soatciarne 안 잘 가능성이 있다 | soatciraen 잘 가능성이 없다 (불가) | soatciaren 안 잘 가능성이 없다 (필연) |
-| 원함(rite/irte) | soatcirarite 자고 싶다(원함) | | soatcirairte 자기 싫다(원하지 않음) | |
-1. tarata : 만드는 존재
-2. cihi neenta : 고립시키는 큰 존재
-3. tarahita : 만들어진 존재
-4. cihi neenhita : 고립된 큰 존재
+| 의무 (sone/soen) | soescirasone 자야 한다 (명령) | soesciarsone 자지 말라 (금지) | soescirasoen 잘 의무가 없다 (면제) | soesciarsoen 안 잘 의무가 없다 (허용) |
+| 권한 (osne/osen) | soesciraosne 잘 자격이 있다 (허가) | soesciarosne 안 잘 자격이 있다 (자유) | soesciraosen 잘 자격이 없다 (불허) | soesciarosen 안 잘 자격이 없다 (강제) |
+| 가능성 (ne/en) | soescirane 잘 가능성이 있다 | soesciarne 안 잘 가능성이 있다 | soesciraen 잘 가능성이 없다 (불가) | soesciaren 안 잘 가능성이 없다 (필연) |
+| 원함(rite/irte) | soescirarite 자고 싶다(원함) | | soescirairte 자기 싫다(원하지 않음) | |
+1. serase : 만드는/이동시키는 존재
+2. cihi neense : 고립시키는 큰 존재
+3. serahise : 만들어진 존재
+4. cihi neenhise : 고립된 큰 존재
 * 예문-1
-1. osnehita hon tu nerio ha tu hon arhi uto escirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
-2. arhirao oscise arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
-3. nerio ha eso estecira co eso irteseescira co eso encira co cirao soneciiccirahi ciseo sooscirasonehi seraricira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
+1. osnehise hon tu nerio ha tu hon arhi uto escirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
+2. arhirao oscinu arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
+3. nerio ha eso estecira co eso irteseescira co eso encira co cirao soneciiccirahi cinuo sooscirasonehi seraricira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. cotuut hon iccisehi sohiseo sancira co cicisehi sohiseo nascira ne riteseeshi soneo soescirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
+1. cotuut hon iccinuhi sohiseo sancira co cicinuhi sohiseo nascira ne riteseeshi soneo soescirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
 * 예문-3
-1. osneseeso arhi utcirahi ciseo soosseescira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
+1. osneseeso arhi utcirahi cinuo soosseescira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * 예문-4
-1. riterao serahi serarisocirahi cise co tuuto serahi serariso iccehisecira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. arhirao ha serahi serariso neo ha tuuto sohisecirasonehi cisecira ne tuuto soseeshiciranehi seraricira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
-3. rahi serari hon serao ha tuuto serahi serariso sonehisecirahi cisecira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+1. riterao serahi serarisocirahi cinu co tuuto serahi serariso iccehisecira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+2. arhirao ha serahi serariso neo ha tuuto sohisecirasonehi cinucira ne tuuto soseeshiciranehi seraricira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+3. rahi serari hon serao ha tuuto serahi serariso sonehisecirahi cinucira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.

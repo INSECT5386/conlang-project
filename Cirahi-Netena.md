@@ -133,12 +133,12 @@
     * 접미사형 : ~의 이유가 아닌 것
     * arra : 먼 곳으로 이동된 것
     * ciar : 다른 것
-  * raar : 위치하는 것
-    * raarra : 이동된 것
-    * raarce : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
-  * ciraar : 박힌/고정된 것, 약속된/결정된/결심된 것
-    * ciraartaat : 헐거운/모호한 것
-  * icraar : 눌린/제압된 것
+* **se** : 위치하는 것
+  * sera : 이동된 것
+  * sece : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
+  * cise : 박힌/고정된 것, 약속된/결정된/결심된 것
+    * cisetaat : 헐거운/모호한 것
+  * icse : 눌린/제압된 것
 * **so** : 앞에 위치하는 것, 소모/사용되는 것, 노동하는 것
   * 분류사형 : 도구/신체의 소기관
   * sora : 앞으로 이동된/밀려난 것
@@ -199,15 +199,15 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 * **기초 합성어/파생어**
-  * raarrato : 길
-  * raarcehito : 집
+  * serato : 길
+  * secehito : 집
   * anciic : 밀도
   * citociic : 기간
   * tociic : 넓이
   * sihi tociic : 굵은/두꺼운 정도
   * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
-  * icraarciic : 무게, 눌린/제압된 정도
-  * raarteciic : 속도
+  * icseciic : 무게, 눌린/제압된 정도
+  * seteciic : 속도
   * osneciic : 높이, 권한의 크기
   * soneciic : 깊이, 의무의 크기
   * isciic : 점성, 끈적이는 정도
@@ -215,9 +215,9 @@
   * caciic : 온도
   * ticiic : 밝기
   * raciic : 가까운 정도, 유사도
-  * raarrane : 이동될 가능성이 있다, 에너지
-  * raarrara : 이동된 이유, 힘
-  * nesitehi raarrara : 압력
+  * serane : 이동될 가능성이 있다, 에너지
+  * serara : 이동된 이유, 힘
+  * nesitehi serara : 압력
   * tesso : 입, 목구멍
   * testeso : 턱, 이빨
   * entesso : 혀
@@ -246,7 +246,7 @@
   * icna : 기체, 냄새
   * netehina : 소리, 파동
   * cina : 연기, 가루
-  * raarrana : 바람
+  * serana : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
   * iccito : 단기간

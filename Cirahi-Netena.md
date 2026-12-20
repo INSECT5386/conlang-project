@@ -224,7 +224,6 @@
   * tarariso : 뇌, 생각하는 도구
   * osnehiso : 머리
   * oshiso : 등, 몸 뒷면
-  * oshi tehiso : 꼬리
   * sohiso : 몸 앞면
   * osneso : 뼈, 기둥, 버티는 도구
   * nahiso : 날개, 비행 물체

@@ -57,6 +57,13 @@
 1. B 자리에 문장이 들어오려 하면 A-o 와 B 사이에 무조건 위치함.
 2. 문장의 구조는 'A-o B-cira/ciar' 또는 '-- hon A-o B-cira/ciar' 형태임.
 ## 사전
+* **ta** : 자극된/질문된 것, 무엇
+  * tahise : 누구
+  * tahinu : 어디
+  * tahicinu : 언제
+  * tahiciic : 얼마나, 몇
+  * tara : 왜
+  * at : 반응된/응답된 것
 * **san** : 많은/흔한 것, 다수
   * cisan : 모든 것, 전체
   * nas : 적은/희귀한 것, 소수

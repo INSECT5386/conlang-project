@@ -202,11 +202,11 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 * **기초 합성어/파생어**
-  * serase : 길
-  * secehise : 집
+  * seranu : 길
+  * secehinu : 집
   * suciic : 밀도
-  * ciseciic : 기간
-  * seciic : 넓이
+  * cinuciic : 기간
+  * nuciic : 넓이
   * sihi tociic : 굵은/두꺼운 정도
   * citeciic : 각도, (싸움/승부 등에서) 불리한 정도
   * icseciic : 무게, 눌린/제압된 정도
@@ -259,13 +259,13 @@
   * serana : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
-  * iccise : 단기간
-  * cicise : 장기간
-  * sehicise : 현실, 사실
-  * eshicise : 비현실, 거짓
-  * cisesees : 꿈, 환각
-  * tiachicise : 위성의 시간, 밤
-  * ticahicise : 항성의 시간, 낮
+  * iccinu : 단기간
+  * cicinu : 장기간
+  * sehicinu : 현실, 사실
+  * eshicinu : 비현실, 거짓
+  * cinusees : 꿈, 환각
+  * tiachicinu : 위성의 시간, 밤
+  * ticahicinu : 항성의 시간, 낮
 ---
 | 양태 축 | cira + 긍정 접미사 | ciar + 긍정 접미사 | cira + 부정 접미사 | ciar + 부정 접미사 |
 |---|---|---|---|---|

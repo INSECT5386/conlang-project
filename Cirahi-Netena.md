@@ -137,9 +137,6 @@
     * ciar : 다른 것
   * raar : 위치하는 것
     * raarra : 이동된 것
-    * raarrane : 이동될 가능성이 있다, 에너지
-    * raarrara : 이동된 이유, 힘
-    * nesitehi raarrara : 압력
     * raarce : 거주하는 것, ('거주지 = 생물' : 기생하는 것)
   * ciraar : 박힌/고정된 것, 약속된/결정된/결심된 것
     * ciraartaat : 헐거운/모호한 것
@@ -218,6 +215,10 @@
   * caciic : 온도
   * ticiic : 밝기
   * raciic : 가까운 정도, 유사도
+
+  * raarrane : 이동될 가능성이 있다, 에너지
+  * raarrara : 이동된 이유, 힘
+  * nesitehi raarrara : 압력
 
   * tesso : 입, 목구멍
   * testeso : 턱, 이빨

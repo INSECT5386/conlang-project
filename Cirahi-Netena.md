@@ -1,4 +1,4 @@
-## Cirahi Neterahina 전체 규칙
+## Cirahi Netehina 전체 규칙
 | 조음 방식 \ 조음 위치 | 치경음 | 연구개음 | 성문음 |
 |---|---|---|---|
 | 파열음 | /t/ t | /k/ c | |
@@ -69,7 +69,7 @@
   * ut : 내가 아닌 동족
   * tuut : 모든 동족
   * cout : 너
-  * sonsut : 나보다 낮은 너
+  * sonesut : 나보다 낮은 너
   * osneut : 나보다 높은 너
   * cotuut : 우리
 * **ci** : 큰 것, 성체

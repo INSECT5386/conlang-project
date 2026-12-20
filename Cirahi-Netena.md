@@ -34,16 +34,16 @@
 3. 두 번째 구조는 시간이 현재이라면 생략됨.
 * **위치, 이동, 배경**
 * A [위치] : A의 위치에 있는 것
-1. ~ soos -- se : ~와 -- 사이에 위치하는 것
+1. ~ co -- se : ~와 -- 사이에 위치하는 것
 * A [위치]ra : A의 위치로 이동된 것
 * A [위치] -- : A의 위치에서, A의 위치에 있는 것으로서
 1. -- ne ~ : 문장 '--' 안에서, 그렇다는 조건하에, 방법으로
-2. A soos B se A-o [형용사]cira. : A가 B보다 더 [형용사]
-3. A soos B se A-o ricira. : A와 B 중에서 A가 감지된(선택된) 것이다
-* ~ soos -- : ~와 동시에, ~와 함께
-1. soos 로 병렬 연결된 문장 '--' 와 '~' 는 이후 문장에서 하나의 요소로 처리한다.
-2. ~ (soos --) 이후 문장... = X
-3. (~ soos --) 이후 문장... = O
+2. A co B se A-o [형용사]cira. : A가 B보다 더 [형용사]
+3. A co B se A-o ricira. : A와 B 중에서 A가 감지된(선택된) 것이다
+* ~ co -- : ~와 동시에, ~와 함께
+1. co 로 병렬 연결된 문장 '--' 와 '~' 는 이후 문장에서 하나의 요소로 처리한다.
+2. ~ (co --) 이후 문장... = X
+3. (~ co --) 이후 문장... = O
 * ra, so, ne, ce 과 같은 단어들은 직전의 문장까지만 받을 수 있지만, 그 문장이 다른 문장을 cito 로 묶어 'A' 또는 'B' 로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 + -hi [분류사]' 로 사용한다.
@@ -160,9 +160,11 @@
       * osnetaat : 상급자가 아니지만 우대받는 것
     * osen : 보호/은폐가 불가능한 것
       * 접미사형 : 권한/자격이 없다
-  * soos : 옆에 위치하는 것, 대등한 것, 보편적인/평균적인 것
-    * soosra : 옆으로 이동된 것, 대등해진 것
+  * soos : 보편적인/평균적인 것
+    * soosra : 대등해진 것
     * soostaat : 수가 적지 않지만 규범/평균에서 벗어난 것
+* **co** : 옆에 위치하는 것, 대등한 것, 보편적인/평균적인 것
+    * cora : 옆으로 이동된 것
 * **ri**: 감지된 것, 느껴진 것
   * rinece : 수집된 정보, 조사된 것
   * neri : 기록/녹음된 것, 알려진 것
@@ -270,12 +272,12 @@
 * 예문-1
 1. osnehita hon tu nerio ha tu hon arhi uto atcirasonehi netehinacira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
 2. arhirao oscito arhi ut hon tuut nericira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
-3. nerio ha ato attecira soos ato irtetaatcira soos ato encira soos cirao soneciiccirahi citoo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
+3. nerio ha ato attecira co ato irtetaatcira co ato encira co cirao soneciiccirahi citoo sooscirasonehi tararicira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. soostuut hon iccitohi sohitao sancira soos cicitohi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
+1. soostuut hon iccitohi sohitao sancira co cicitohi sohitao nascira ne ritetaathi soneo soatcirane. : 우리에 의해 단기간의 노동자는 다수이고 장기간의 노동자는 소수인 방법으로 목표 없는 자원은 잠든 것일 가능성이 있다.
 * 예문-3
 1. osnetaato arhi utcirahi citoo soostaatcira. : 우대받는 것은 저 동족인 상황은 수가 적지 않지만 보편적인 것에서 벗어난 것이다.
 * 예문-4
-1. riterao tarahi tararisocirahi cito soos tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+1. riterao tarahi tararisocirahi cito co tuuto tarahi tarariso iccehitacira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
 2. arhirao ha tarahi tarariso neo ha tuuto sohitacirasonehi citocira ne tuuto sotaathiciranehi tararicira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
 3. rahi tarari hon tarao ha tuuto tarahi tarariso sonehitacirahi citocira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.

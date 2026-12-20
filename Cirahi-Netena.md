@@ -62,6 +62,7 @@
   * tahinu : 어디
   * tahicinu : 언제
   * tahiciic : 얼마나, 몇
+  * tahi ne : 어떻게, 어떤 방법으로
   * tara : 왜
   * at : 반응된/응답된 것
 * **san** : 많은/흔한 것, 다수

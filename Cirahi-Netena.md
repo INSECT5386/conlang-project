@@ -184,9 +184,10 @@
     * oshiso : 등, 몸 뒷면
     * sohiso : 몸 앞면
     * osneso : 뼈, 기둥, 버티는 도구
-    * coso : 날개, 비행 물체
+    * cohiso : 날개, 비행 물체
+    * coso : 던지는/날리는 도구
+    * neteso : 다리, 팔
     * neso : 손, 발, 집게
-    * neteso : 팔, 다리
     * haso : 감지하는 신체, 감지기
     * siteso : 손톱, 발톱
   * sora : 앞으로 이동된/밀려난 것

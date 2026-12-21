@@ -209,6 +209,13 @@
   * iposnenu : 언덕
   * nesinu : 동굴
   * otnu : 강, 계곡
+  * ipnu : 단기간
+  * pinu : 장기간
+  * nuse : 현실, 사실
+  * nues : 비현실, 거짓
+  * nusees : 꿈, 환각
+  * tiacnu : 위성의 시간, 밤
+  * ticanu : 항성의 시간, 낮
   * topiip : 밀도
   * nupiip : 넓이, 기간
   * si nupiip : 굵은/두꺼운 정도
@@ -257,13 +264,6 @@
   * otun : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
-  * ipnu : 단기간
-  * pinu : 장기간
-  * nuse : 현실, 사실
-  * nues : 비현실, 거짓
-  * nusees : 꿈, 환각
-  * tiacnu : 위성의 시간, 밤
-  * ticanu : 항성의 시간, 낮
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|

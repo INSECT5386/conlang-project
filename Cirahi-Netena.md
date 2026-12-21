@@ -209,7 +209,7 @@
   * usnu : 강, 계곡
   * supiip : 밀도
   * nupiip : 넓이, 기간
-  * sihi nupiip : 굵은/두꺼운 정도
+  * si nupiip : 굵은/두꺼운 정도
   * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
   * ipsesienpiip : 무게, 눌린/제압된 정도
   * serapiip : 속도

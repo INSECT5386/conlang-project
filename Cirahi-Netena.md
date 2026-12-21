@@ -288,7 +288,7 @@
 3. ra uto irpira. : 이 동족은 무엇이다(이 자는 누구니?).
 4. cout hon rio irpira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
 5. seranao serapira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
-6. nauso uspirahi nuo irpira. : 비가 쏟아지는 것인 시간은 무엇이다(비는 언제 오니?).
+6. unusnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-4
 1. ra nuo riterapira. nurao ha cout hon tuo etsepirahi nupira. : 이 상황은 좋은 것이다. 이유는 너에 의해 나는 이긴 자인 상황이다.
 2. osnu tu hon ar uto riterasepirahi nuo seraripira. ra nuo irterapira. nurao ha ar uto coessepirahi nupira. : 과거에서 나에 의해 저 동족은 좋은 자인 상황은 생각된 것이다. 이 상황은 나쁜 것이다. 그 이유는 저 동족은 배신자인 상황이다.

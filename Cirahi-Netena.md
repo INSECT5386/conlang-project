@@ -77,11 +77,11 @@
     * 접두사형 : 작게
   * piip : 크기, 큰 정도
     * 접미사형 : 크기, 정도
-* **su** : 돌, 단단한 것/고체
-  * us : 액체, 흐르는/쏟아지는 것
+* **to** : 돌, 단단한 것/고체
+  * ot : 액체, 흐르는/쏟아지는 것
     * 분류사형 : 액체
-  * susine : 무른 것, 흙, 모래
-  * susien : 금속
+  * tosine : 무른 것, 흙, 모래
+  * tosien : 금속
 * **nu** : 땅, 장소, 상황
   * 분류사형 : 장소, 상황
   * un : 하늘
@@ -206,8 +206,8 @@
   * acosnenu : 설산
   * iposnu : 언덕
   * nesinu : 동굴
-  * usnu : 강, 계곡
-  * supiip : 밀도
+  * otnu : 강, 계곡
+  * topiip : 밀도
   * nupiip : 넓이, 기간
   * si nupiip : 굵은/두꺼운 정도
   * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
@@ -241,22 +241,18 @@
   * enso : 가죽, 피부
   * sera se : 어머니
   * sepinura se : 아버지
-  * cose : 동료, 친구
-  * coesse : 배신자, 사기꾼, 거짓말쟁이, (안 좋게) 설득하는 자
-  * conese : 친절한 자, 옆에 두기 적합한 자, 교육하는/가르치는 자
-  * coense : 적대적인 자, 옆에 두기 부적합한 자
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
-  * usse : 물고기, 어류
-  * seus : 피, 혈액
-  * unus : 비
-  * acunus : 하늘에서 내리는 눈
-  * acunsu : 우박
-  * unusra : 구름
+  * otse : 물고기, 어류
+  * seot : 피, 혈액
+  * unot : 비
+  * acunot : 하늘에서 내리는 눈
+  * acunto : 우박
+  * unotra : 구름
   * ipun : 기체, 냄새
-  * unsu : 연기, 가루, 먼지
-  * neteun : 소리, 파동
-  * usun : 바람
+  * unto : 연기, 가루, 먼지
+  * neteot : 소리, 파동
+  * otun : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
   * ipnu : 단기간

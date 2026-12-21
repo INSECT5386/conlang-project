@@ -1,4 +1,4 @@
-## Pirahi Netehina 전체 규칙
+## Pirahi Neteun 전체 규칙
 | 조음 방식 \ 조음 위치 | 양순음 |치경음 | 연구개음 | 성문음 |
 |---|---|---|---|---|
 | 파열음 | /p/ p | /t/ t | /k/ c | |
@@ -49,7 +49,6 @@
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 + -hi [분류사]' 로 사용한다.
 2. m/ŋ -> n, p/b/v/f -> p, g/k -> c, l -> r, w -> u, j -> i, h -> 없어짐
 * -hi : -의 속성을 가진
-1. 분류사와 접미사는 'hi' 뒤에 띄어쓰기 없이 결합 가능하지만, 분류사나 접미사가 아니라면 띄어쓰기를 넣는다.
 * ~ hon -- : ~ 에 의해 --
 * -o : 주격, 주제격
 * arhirao : 그 이유는 --
@@ -275,10 +274,6 @@
 | 권한 (osne/osen) | soespiraosne 잘 자격이 있다 (허가) | soespiarosne 안 잘 자격이 있다 (자유) | soespiraosen 잘 자격이 없다 (불허) | soespiarosen 안 잘 자격이 없다 (강제) |
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
-1. serase : 만드는/이동시키는 존재
-2. pihi neense : 고립시키는 큰 존재
-3. serahise : 만들어진 존재
-4. pihi neenhise : 고립된 큰 존재
 * 예문-1
 1. osnehise hon tu nerio ha tu hon arhi uto espirasonehi netehinapira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
 2. arhirao ospinu arhi ut hon tuut neripira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.

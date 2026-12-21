@@ -76,10 +76,10 @@
   * ip : 작은 것, 어린 것
     * 접두사형 : 작게
   * piip : 크기, 큰 정도
-    * 분류사형 : 크기, 정도
+    * 접미사형 : 크기, 정도
 * **su** : 돌, 단단한 것/고체
   * us : 액체, 흐르는/쏟아지는 것
-    * 접미사형 : 액체
+    * 분류사형 : 액체
   * susine : 무른 것, 흙, 모래
   * susien : 금속
 * **nu** : 땅, 장소, 상황
@@ -226,11 +226,11 @@
   * tesra so : 입, 목구멍
   * testera so : 턱, 이빨
   * entesra so : 혀
+  * osnera so : 뼈, 기둥, 버티는 도구
   * serarira so : 뇌, 생각하는 도구
   * osneso : 머리
   * osso : 등, 몸 뒷면
   * soso : 몸 앞면
-  * osneso : 뼈, 기둥, 버티는 도구
   * unso : 날개, 비행 물체
   * unra so : 던지는/날리는 도구
   * neteso : 다리, 팔
@@ -287,7 +287,7 @@
 2. couto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
 3. ra uto irpira. : 이 동족은 무엇이다(이 자는 누구니?).
 4. cout hon rio irpira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
-5. seranao serapira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
+5. usuno serapira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
 6. unusnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-4
 1. ra nuo riterapira. nurao ha cout hon tuo etsepirahi nupira. : 이 상황은 좋은 것이다. 이유는 너에 의해 나는 이긴 자인 상황이다.

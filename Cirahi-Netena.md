@@ -199,7 +199,7 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 * **기초 합성어/파생어**
-  * serara nu : 길
+  * seraranu : 길
   * sepinunu : 집
   * osnenu : 산
   * caosnenu : 화산
@@ -229,25 +229,25 @@
   * rapiip : 가까운 정도, 유사도
   * serara : 이동된/만들어진 이유, 힘
   * nesite serara : 압력
-  * tesra so : 입, 목구멍
-  * testera so : 턱, 이빨
-  * entesra so : 혀
-  * osnera so : 뼈, 기둥, 버티는 도구
-  * serarira so : 뇌, 생각하는 도구
+  * tesraso : 입, 목구멍
+  * testeraso : 턱, 이빨
+  * entesraso : 혀
+  * osneraso : 뼈, 기둥, 버티는 도구
+  * serariraso : 뇌, 생각하는 도구
   * osneso : 머리
   * osso : 등, 몸 뒷면
   * soso : 몸 앞면
   * unso : 날개, 비행 물체
-  * unra so : 던지는/날리는 도구
+  * unraso : 던지는/날리는 도구
   * neteso : 다리, 팔
   * neso : 손, 발, 집게
-  * rira so : 감지하는 신체, 감지기
-  * sitera so : 손톱, 발톱
-  * pitera so : 관절
-  * tesenesra so : 해독기, 간
+  * riraso : 감지하는 신체, 감지기
+  * siteraso : 손톱, 발톱
+  * piteraso : 관절
+  * tesenesraso : 해독기, 간
   * enso : 가죽, 피부
-  * sera se : 어머니
-  * sepinura se : 아버지
+  * serase : 어머니
+  * sepinurase : 아버지
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
   * otse : 물고기, 어류
@@ -274,9 +274,9 @@
 2. nurao osnu ar ut hon tuut neripira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
 3. nerio ha eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi nuo soospirasonehi seraripira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. riterao serarira serasopirahi nu co tuuto serarira seraso ipcesepira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. nurao ha serarira seraso neo ha tuuto sosepirasonehi nupira ne tuuto soseessepiranehi seraripira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
-3. ra serari hon serao ha tuuto serarira seraso sonesepirahi nupira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+1. riterao sera serarirasopirahi nu co tuuto sera serariraso ipcesepira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+2. nurao ha sera serariraso neo ha tuuto sosepirasonehi nupira ne tuuto soseessepiranehi seraripira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+3. ra serari hon serao ha tuuto sera serariraso sonesepirahi nupira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 * 예문-3
 1. osnu cout hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
 2. couto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).

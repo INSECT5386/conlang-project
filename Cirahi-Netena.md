@@ -206,7 +206,7 @@
   * osnenu : 산
   * caosnenu : 화산
   * acosnenu : 설산
-  * iposnu : 언덕
+  * iposnenu : 언덕
   * nesinu : 동굴
   * otnu : 강, 계곡
   * topiip : 밀도

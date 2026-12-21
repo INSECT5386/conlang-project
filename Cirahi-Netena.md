@@ -200,16 +200,16 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 * **기초 합성어/파생어**
-  * seranu : 길
-  * secehinu : 집
-  * nahinu : 하늘
-  * oshinu : 산
-  * iposhinu : 언덕
-  * nesihinu : 동굴
-  * ushinu : 강, 계곡
+  * serara nu : 길
+  * sepinunu : 집
+  * osnu : 산
+  * caosnu : 화산
+  * acosnu : 설산
+  * iposnu : 언덕
+  * nesinu : 동굴
+  * usnu : 강, 계곡
   * supiip : 밀도
-  * pinupiip : 기간
-  * nupiip : 넓이
+  * nupiip : 넓이, 기간
   * sihi nupiip : 굵은/두꺼운 정도
   * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
   * ipsesienpiip : 무게, 눌린/제압된 정도
@@ -223,54 +223,51 @@
   * rapiip : 가까운 정도, 유사도
   * serane : 이동될/만들어질 가능성이 있다, 에너지
   * serara : 이동된/만들어진 이유, 힘
-  * nesitehi serara : 압력
-  * tesso : 입, 목구멍
-  * testeso : 턱, 이빨
-  * entesso : 혀
-  * serariso : 뇌, 생각하는 도구
-  * osnehiso : 머리
-  * oshiso : 등, 몸 뒷면
-  * sohiso : 몸 앞면
+  * nesite serara : 압력
+  * tesra so : 입, 목구멍
+  * testera so : 턱, 이빨
+  * entesra so : 혀
+  * serarira so : 뇌, 생각하는 도구
+  * osneso : 머리
+  * osso : 등, 몸 뒷면
+  * soso : 몸 앞면
   * osneso : 뼈, 기둥, 버티는 도구
-  * nahiso : 날개, 비행 물체
-  * naso : 던지는/날리는 도구
+  * unso : 날개, 비행 물체
+  * unra so : 던지는/날리는 도구
   * neteso : 다리, 팔
   * neso : 손, 발, 집게
-  * riso : 감지하는 신체, 감지기
-  * siteso : 손톱, 발톱
-  * piteso : 관절
-  * tesenesso : 해독기, 간
-  * enhiso : 가죽, 피부
-  * sese : 어머니
-  * secese : 아버지
-  * cohise : 동료, 친구
-  * coeshise : 배신자, 사기꾼, 거짓말쟁이
-  * coesse : 유혹하는 자, (안 좋게) 설득하는 자
-  * conehise : 친절한 자, 옆에 두기 적합한 자
-  * conese : 교육하는/가르치는 자
-  * coenhise : 적대적인 자, 옆에 두기 부적합한 자
-  * nerise : 알리는/기록하는 자
-  * nahise : 새, 조류
-  * ipanhise : 곤충, 벌레
-  * ushise : 물고기, 어류
-  * sehius : 피, 혈액
-  * naus : 비
-  * acnaus : 하늘에서 내리는 눈
-  * acnasu : 우박
-  * nausra : 구름
-  * ipna : 기체, 냄새
-  * netehina : 소리, 파동
-  * pina : 연기, 가루, 먼지
-  * serana : 바람
+  * rira so : 감지하는 신체, 감지기
+  * sitera so : 손톱, 발톱
+  * pitera so : 관절
+  * tesenesra so : 해독기, 간
+  * enso : 가죽, 피부
+  * sera se : 어머니
+  * sepinura se : 아버지
+  * cose : 동료, 친구
+  * coesse : 배신자, 사기꾼, 거짓말쟁이, (안 좋게) 설득하는 자
+  * conese : 친절한 자, 옆에 두기 적합한 자, 교육하는/가르치는 자
+  * coense : 적대적인 자, 옆에 두기 부적합한 자
+  * unse : 새, 조류
+  * ipnuse : 곤충, 벌레
+  * usse : 물고기, 어류
+  * seus : 피, 혈액
+  * unus : 비
+  * acunus : 하늘에서 내리는 눈
+  * acunsu : 우박
+  * unusra : 구름
+  * ipun : 기체, 냄새
+  * unsu : 연기, 가루, 먼지
+  * neteun : 소리, 파동
+  * usun : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
-  * ippinu : 단기간
-  * pipinu : 장기간
-  * sehipinu : 현실, 사실
-  * eshipinu : 비현실, 거짓
-  * pinusees : 꿈, 환각
-  * tiachipinu : 위성의 시간, 밤
-  * ticahipinu : 항성의 시간, 낮
+  * ipnu : 단기간
+  * pinu : 장기간
+  * nuse : 현실, 사실
+  * nues : 비현실, 거짓
+  * nusees : 꿈, 환각
+  * tiacnu : 위성의 시간, 밤
+  * ticanu : 항성의 시간, 낮
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|

@@ -51,7 +51,7 @@
 * -hi : -의 속성을 가진
 * ~ hon -- : ~ 에 의해 --
 * -o : 주격, 주제격
-* arhirao : 그 이유는 --
+* nurao : 그 이유는 --
 * ha : 좌측 경계 표지
 1. B 자리에 문장이 들어오려 하면 A-o 와 B 사이에 무조건 위치함.
 2. 문장의 구조는 'A-o B-pira/piar' 또는 '-- hon A-o B-pira/piar' 형태임.
@@ -275,20 +275,20 @@
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
 * 예문-1
-1. osnehise hon tu nerio ha tu hon arhi uto espirasonehi netehinapira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
-2. arhirao ospinu arhi ut hon tuut neripira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
-3. nerio ha eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi pinuo soospirasonehi seraripira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
+1. osnese hon tu nerio ha tu hon ar uto espirasonehi neteunpira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
+2. nurao osnu ar ut hon tuut neripira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
+3. nerio ha eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi nuo soospirasonehi seraripira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. riterao serahi serarisopirahi pinu co tuuto serahi serariso ipcehisepira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. arhirao ha serahi serariso neo ha tuuto sohisepirasonehi pinupira ne tuuto soseeshisepiranehi seraripira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
-3. rahi serari hon serao ha tuuto serahi serariso sonehisepirahi pinupira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+1. riterao serarira serasopirahi nu co tuuto serarira seraso ipcesepira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+2. nurao ha serarira seraso neo ha tuuto sosepirasonehi nupira ne tuuto soseessepiranehi seraripira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+3. ra serari hon serao ha tuuto serarira seraso sonesepirahi nupira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 * 예문-3
-1. ospinu cout hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
+1. osnu cout hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
 2. couto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
-3. rahi uto irpira. : 이 동족은 무엇이다(이 자는 누구니?).
+3. ra uto irpira. : 이 동족은 무엇이다(이 자는 누구니?).
 4. cout hon rio irpira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
-5. seranao serapira. arhirao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
-6. nauso uspirahi pinuo irpira. : 비가 쏟아지는 것인 시간은 무엇이다(비는 언제 오니?).
+5. seranao serapira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
+6. nauso uspirahi nuo irpira. : 비가 쏟아지는 것인 시간은 무엇이다(비는 언제 오니?).
 * 예문-4
-1. rahi pinuo riterapira. arhirao ha cout hon tuo ethisepirahi pinupira. : 이 상황은 좋은 것이다. 이유는 너에 의해 나는 이긴 자인 상황이다.
-2. ospinu tu hon arhi uto riterahisepirahi pinuo seraripira. rahi pinuo irterapira. arhirao ha arhi uto coeshisepirahi pinupira. : 과거에서 나에 의해 저 동족은 좋은 자인 상황은 생각된 것이다. 이 상황은 나쁜 것이다. 그 이유는 저 동족은 배신자인 상황이다.
+1. ra nuo riterapira. nurao ha cout hon tuo etsepirahi nupira. : 이 상황은 좋은 것이다. 이유는 너에 의해 나는 이긴 자인 상황이다.
+2. osnu tu hon ar uto riterasepirahi nuo seraripira. ra nuo irterapira. nurao ha ar uto coessepirahi nupira. : 과거에서 나에 의해 저 동족은 좋은 자인 상황은 생각된 것이다. 이 상황은 나쁜 것이다. 그 이유는 저 동족은 배신자인 상황이다.

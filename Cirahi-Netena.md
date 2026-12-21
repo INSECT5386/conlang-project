@@ -1,4 +1,4 @@
-## Pirahi Neteun 전체 규칙
+## Pirahi Neteot 전체 규칙
 | 조음 방식 \ 조음 위치 | 양순음 |치경음 | 연구개음 | 성문음 |
 |---|---|---|---|---|
 | 파열음 | /p/ p | /t/ t | /k/ c | |
@@ -270,7 +270,7 @@
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
 * 예문-1
-1. osnese hon tu nerio ha tu hon ar uto espirasonehi neteunpira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
+1. osnese hon tu nerio ha tu hon ar uto espirasonehi neteotpira. : 집권자에 의해 나에게 알려진 것은 나에 의해 저 동족이 죽은 것이어야 한다는 소리이다.
 2. nurao osnu ar ut hon tuut neripira. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
 3. nerio ha eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi nuo soospirasonehi seraripira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2

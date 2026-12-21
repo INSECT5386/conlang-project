@@ -201,9 +201,9 @@
 * **기초 합성어/파생어**
   * serara nu : 길
   * sepinunu : 집
-  * osnu : 산
-  * caosnu : 화산
-  * acosnu : 설산
+  * osnenu : 산
+  * caosnenu : 화산
+  * acosnenu : 설산
   * iposnu : 언덕
   * nesinu : 동굴
   * usnu : 강, 계곡

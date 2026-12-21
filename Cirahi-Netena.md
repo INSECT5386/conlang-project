@@ -220,7 +220,6 @@
   * capiip : 온도
   * tipiip : 밝기
   * rapiip : 가까운 정도, 유사도
-  * serane : 이동될/만들어질 가능성이 있다, 에너지
   * serara : 이동된/만들어진 이유, 힘
   * nesite serara : 압력
   * tesra so : 입, 목구멍

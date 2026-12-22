@@ -269,9 +269,9 @@
 2. nura. osnu ar ut hon tuur neri. : 그 이유는 과거에서 저 동족에 의해 모든 동족에게 알려진 것이다.
 3. eso estepira co eso irtepira co eso enpira co pirao sonepiippirahi nuo soospirasonehi serira. : 알려진 것은 없는 것은 공격이고 없는 것은 불평등이고 없는 것은 버려지는 것이고 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각이다.
 * 예문-2
-1. riterao sera serarirasopirahi nu co tuuto sera serariraso ipcesepira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
-2. nurao ha sera serariraso neo ha tuuto sosepirasonehi nupira ne tuuto soseessepiranehi seraripira. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
-3. ra serari hon serao ha tuuto sera serariraso sonesepirahi nupira. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
+1. riterao sera serarirasopira co tuuto sera serariraso ipcesepira. : 개선된 것은 만들어진 생각하는 도구인 동시에 모든 동족은 만들어진 생각하는 도구에게 의존하는 존재이다.
+2. nura. sera serariraso ne. tuuto sosepirasonehi nu. ne tuuto soseessepiranehi serari. : 그 이유는 만들어진 생각하는 도구에게 주어진 것은 모든 동족이 노동하는 존재이어야 하는(노동 의무를 떠넘기는) 상황인 방법으로 모든 동족은 노는 존재일 가능성이 있다는 생각이다.
+3. ra serari hon sera. tuuto sera serariso sonesepirahi nu. : 이 생각에 의해 만들어진 것은 모든 동족은 만들어진 생각하는 도구에게 종속된 것인 상황이다.
 * 예문-3
 1. osnu cout hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
 2. couto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).

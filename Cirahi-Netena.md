@@ -280,5 +280,5 @@
 5. otuno serapira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
 6. unotnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-4
-1. ra nuo ritepira. nura. cout hon tuo etsepirahi nu. : 이 상황은 좋은 것이다. 이유는 너에 의해 나는 이긴 자인 상황이다.
-2. osnu tu hon ar uto riterasepirahi nuo serapira. ra nuo irtepira. nura. ar uto coessepirahi nu. : 과거에서 나에 의해 저 동족은 좋은 자인 상황은 생각된 것이다. 이 상황은 나쁜 것이다. 그 이유는 저 동족은 배신자인 상황이다.
+1. ra nuo ritepira. nura. cout hon tuo etsepirahi nu. : 이 상황은 좋은 것이다. 그 이유. 너에 의해 내가 승자인 상황.
+2. ra nuo irtepira. nura. osnu tu hon ar uto riterasepirahi nuo serapira. ar uto coessepirahi nu. : 이 상황은 나쁘다. 그 이유. 과거에서 나에 의해 그 동족은 좋은 존재인 상황은 생각된 것이다. 그 동족은 배신자인 상황.

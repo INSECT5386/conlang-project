@@ -246,7 +246,7 @@
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
   * otse : 물고기, 어류
-  * seot : 피, 혈액
+  * sepinuot : 피, 혈액
   * unot : 비
   * acunot : 하늘에서 내리는 눈
   * acunto : 우박

@@ -135,6 +135,19 @@
     * 접두사형 : 작게, 적게
   * piip : 크기, 큰/많은 정도, 개수
     * 접미사형 : 크기, 정도
+    * topiip : 밀도
+    * nupiip : 넓이, 기간
+    * si nupiip : 굵은/두꺼운 정도
+    * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
+    * ipsesientepiip : 무게
+    * setepiip : 속도
+    * orpiip : 높이, 권한의 크기
+    * ropiip : 깊이, 의무의 크기
+    * ispiip : 점성, 끈적이는 정도
+    * ipsipiip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
+    * capiip : 온도
+    * tipiip : 밝기
+    * rapiip : 가까운 정도, 유사도
 * **to** : 돌, 단단한 것/고체
   * ot : 액체, 흐르는/쏟아지는 것
     * 분류사형 : 액체
@@ -191,19 +204,6 @@
   * nusees : 꿈, 환각
   * tiacnu : 위성의 시간, 밤
   * ticanu : 항성의 시간, 낮
-  * topiip : 밀도
-  * nupiip : 넓이, 기간
-  * si nupiip : 굵은/두꺼운 정도
-  * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
-  * ipsesientepiip : 무게
-  * setepiip : 속도
-  * orpiip : 높이, 권한의 크기
-  * ropiip : 깊이, 의무의 크기
-  * ispiip : 점성, 끈적이는 정도
-  * ipsipiip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
-  * capiip : 온도
-  * tipiip : 밝기
-  * rapiip : 가까운 정도, 유사도
   * setera : 힘
   * nesite setera : 압력
   * tesraso : 입, 목구멍

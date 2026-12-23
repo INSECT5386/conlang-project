@@ -214,7 +214,7 @@
   * nupiip : 넓이, 기간
   * si nupiip : 굵은/두꺼운 정도
   * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
-  * ipsesientepiip : 무게, 눌린/제압된 정도
+  * ipsesientepiip : 무게
   * setepiip : 속도
   * orpiip : 높이, 권한의 크기
   * ropiip : 깊이, 의무의 크기

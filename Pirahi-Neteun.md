@@ -162,10 +162,10 @@
   * sanneri : 수집된 정보, 조사된 것
   * neri : 기록/녹음된 것, 알려진 것
     * nerisees : 소문, 구전
-  * serari : 생각된/계산된 것
+  * sori : 생각된/계산된 것
     * 분류사형 : 사상, 생각, 학문
-    * ipserari : 추정된/예상된/평가된 것
-    * piserari : 분석된 것
+    * ipsori : 추정된/예상된/평가된 것
+    * pisori : 분석된 것
   * rite : 뒤쫓히는 것, 목표
     * 접미사형 : 원하다
     * ritesees : 뒤쫓는 것이나 목표 없이 행동하는 것
@@ -228,7 +228,7 @@
   * testeraso : 턱, 이빨
   * entesraso : 혀
   * osneraso : 뼈, 기둥, 버티는 도구
-  * serariraso : 뇌, 생각하는 도구
+  * soriraso : 뇌, 생각하는 도구
   * osneso : 머리
   * osso : 등, 몸 뒷면
   * soso : 몸 앞면

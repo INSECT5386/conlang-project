@@ -195,7 +195,7 @@
   * nesi : 뚫린/파인 것
     * nesite : 찔린 것
 * **기초 합성어/파생어**
-  * seraranu : 길
+  * setenu : 길
   * sepinunu : 집
   * ornu : 산
   * caornu : 화산
@@ -223,8 +223,8 @@
   * capiip : 온도
   * tipiip : 밝기
   * rapiip : 가까운 정도, 유사도
-  * serara : 이동된/만들어진 이유, 힘
-  * nesite serara : 압력
+  * setera : 이동된/만들어진 이유, 힘
+  * nesite setera : 압력
   * tesraso : 입, 목구멍
   * testeraso : 턱, 이빨
   * entesraso : 혀
@@ -235,7 +235,7 @@
   * soso : 몸 앞면
   * unso : 날개, 비행 물체
   * unraso : 던지는/날리는 도구
-  * neteso : 다리, 팔
+  * piceso : 다리, 팔
   * neraso : 손, 발, 집게
   * riraso : 감지하는 신체, 감지기
   * siteraso : 손톱, 발톱
@@ -278,7 +278,7 @@
 2. couto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
 3. ra uto irpira. : 이 동족은 무엇이다(이 자는 누구니?).
 4. cout hon rio irpira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
-5. otuno serapira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
+5. otuno setepira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
 6. unotnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-4
 1. ra nuo riterapira. nura. cout hon tuo etsepirahi nu. : 이 상황은 좋은 것이다. 그 이유. 너에 의해 내가 승자인 상황.

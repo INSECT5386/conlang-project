@@ -62,11 +62,11 @@
   * sepinu : 거주하는 것, 살아있는 것 ('거주지 = 생물' : 기생하는 것)
     * sepinute : 소생된/살려진 것
   * sene : 좋은/안정적인 것
-  * sesien : 박힌/고정된 것, 약속/결정/결심된 것
-  * pisesien : 뚫린/파인 것
-  * sesiente : 찔린 것
-  * ipsesiente : 눌린 것
-  * sesine : 헐거운/모호한 것
+  * pise : 박힌/고정된 것, 약속/결정/결심된 것
+  * pipise : 뚫린/파인 것
+  * pisete : 찔린 것
+  * ippisete : 눌린 것
+  * ipse : 헐거운/모호한 것
   * es : 위치하지/이동되지 않은 것, 존재하지 않는 것, 0
     * esra : 죽은/죽여진 것
     * toes : 깨진/으깨진 것
@@ -140,7 +140,7 @@
     * nupiip : 넓이, 기간
     * si nupiip : 굵은/두꺼운 정도
     * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
-    * ipsesientepiip : 무게
+    * ippisetepiip : 무게
     * setepiip : 속도
     * orpiip : 높이, 권한의 크기
     * ropiip : 깊이, 의무의 크기

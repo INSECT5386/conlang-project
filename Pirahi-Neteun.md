@@ -261,12 +261,12 @@
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (sone/soen) | soespirasone 자야 한다 (명령) | soespiarsone 자지 말라 (금지) | soespirasoen 잘 의무가 없다 (면제) | soespiarsoen 안 잘 의무가 없다 (허용) |
-| 권한 (osne/osen) | soespiraosne 잘 자격이 있다 (허가) | soespiarosne 안 잘 자격이 있다 (자유) | soespiraosen 잘 자격이 없다 (불허) | soespiarosen 안 잘 자격이 없다 (강제) |
+| 의무 (ro/roen) | soespiraro 자야 한다 (명령) | soespiarro 자지 말라 (금지) | soespiraroen 잘 의무가 없다 (면제) | soespiarroen 안 잘 의무가 없다 (허용) |
+| 권한 (orne/oren) | soespiraorne 잘 자격이 있다 (허가) | soespiarorne 안 잘 자격이 있다 (자유) | soespiraoren 잘 자격이 없다 (불허) | soespiaroren 안 잘 자격이 없다 (강제) |
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
 * 예문-1
-1. osnese hon tu neri. tu hon ar uto espirasonehi piceun. : 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
+1. orse hon tu neri. tu hon ar uto espirasrohi piceun. : 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
 2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 모든 동족에게 알려진 것
 3. eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi nuo soospirasonehi serari. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2

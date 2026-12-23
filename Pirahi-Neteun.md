@@ -270,7 +270,7 @@
 2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 모든 동족에게 알려진 것
 3. eso estepira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2
-1. riterao sera sorirasopira co tuuto sera soriraso ipcesepira. : 개선된 것은 인공 뇌인 동시에 모든 동족은 인공 뇌에게 의존하는 것이다.
+1. riterao sera sorirasopira co tuuto sera soriraso ipcepira. : 개선된 것은 인공 뇌인 동시에 모든 동족은 인공 뇌에게 의존하는 것이다.
 2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 모든 동족은 노동자이어야 하는 상황. 안에서 모든 동족은 노는 것이고 싶다는 생각.
 3. ra sori hon sera. tuuto sera soriraso ropirahi nu. : 이 생각에 의해 만들어진 것. 우리는 인공 뇌에게 종속된 것인 상황.
 * 예문-3

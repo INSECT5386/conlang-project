@@ -142,16 +142,16 @@
     * soossees : 수가 적지 않지만 규범/평균에서 벗어난 것
 * **ro** : 아래에 위치하는/아래로 이동된 것, 종속된/지배받는 것, 사용될 수 있는 것(자원)
   * 접미사형 : 의무가 있다
-  * rote : 위로 이동하는 것
+  * rote : 아래로 이동하는 것
   * rosees : 하급자가 아니지만 하대받는 것
   * roen : 사용될 수 없는/노동할 수 없는 것
     * 접미사형 및 분류사형 : 의무가 없다
   * or : 위에 위치하는/위로 이동된 것, 집권된 것, 지탱되는/들려있는 것
     * 접미사형 : 권한/자격이 있다
-    * orte : 아래로 이동하는 것
+    * orte : 위로 이동하는 것
     * sanor : 쌓인/누적된 것
     * orsees : 상급자가 아니지만 우대받는 것
-    * oren : 보호/은폐가 불가능한 것
+    * oren : 집권할 수 없는 것
       * 접미사형 : 권한/자격이 없다
 * **co** : 옆에 위치하는/옆으로 이동된 것, 대등한/대등해진 것
     * cote : 옆으로 이동하는 것
@@ -262,7 +262,7 @@
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
 | 의무 (ro/roen) | soespiraro 자야 한다 (명령) | soespiarro 자지 말라 (금지) | soespiraroen 잘 의무가 없다 (면제) | soespiarroen 안 잘 의무가 없다 (허용) |
-| 권한 (orne/oren) | soespiraorne 잘 자격이 있다 (허가) | soespiarorne 안 잘 자격이 있다 (자유) | soespiraoren 잘 자격이 없다 (불허) | soespiaroren 안 잘 자격이 없다 (강제) |
+| 권한 (or/oren) | soespiraor 잘 자격이 있다 (허가) | soespiaror 안 잘 자격이 있다 (자유) | soespiraoren 잘 자격이 없다 (불허) | soespiaroren 안 잘 자격이 없다 (강제) |
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
 * 예문-1

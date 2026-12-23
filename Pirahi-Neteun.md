@@ -127,9 +127,8 @@
       * irtesees : 따돌려지는/차별받는 것
 * **tu** : 나, 1인칭 주어
   * ut : 내가 아닌 동족
-  * tuut : 모든 동족
+  * tuut : 우리
   * raut : 너
-  * ratuut : 우리
 * **pi** : 큰/많은 것, 성체
   * 접두사형 : 크게, 많이
   * ip : 작은/적은 것, 어린 것
@@ -248,12 +247,12 @@
 | 가능성 (ne/en) | -pirane 가능성/능력이 있다 | -piarne 안 할 가능성/능력이 있다 | -piraen 가능성/능력이 없다 (불가) | -piaren 안 할 가능성/능력이 없다 (필연) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. ratuut orso hon tu neri. tu hon ar uto esrapirarohi piceun. : 우리 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
-2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 모든 동족에게 알려진 것
+1. tuut orso hon tu neri. tu hon ar uto esrapirarohi piceun. : 우리 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
+2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 우리에게 알려진 것
 3. eso esratepira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2
-1. oro sera sorirasopira co tuuto sera soriraso ipcepira. : 우월한 것은 인공 뇌인 동시에 모든 동족은 인공 뇌에게 의존하는 것이다.
-2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 모든 동족은 노동자이어야 하는 상황. 안에서 모든 동족은 노는 것이고 싶다는 생각.
+1. oro sera sorirasopira co tuuto sera soriraso ipcepira. : 우월한 것은 인공 뇌인 동시에 우리는 인공 뇌에게 의존하는 것이다.
+2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 우리는 노동자이어야 하는 상황. 안에서 우리는 노는 것이고 싶다는 생각.
 3. ra sori hon sera. tuuto sera soriraso ropirahi nu. : 이 생각에 의해 만들어진 것. 우리는 인공 뇌에게 종속된 것인 상황.
 * 예문-3
 1. osnu raut hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).

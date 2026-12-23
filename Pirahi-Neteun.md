@@ -228,20 +228,20 @@
   * tesraso : 입, 목구멍
   * testeraso : 턱, 이빨
   * entesraso : 혀
-  * orraso : 뼈, 기둥, 버티는 도구
-  * orso : 머리
-  * soriraso : 뇌, 생각하는 도구
-  * osso : 등, 몸 뒷면
-  * soso : 몸 앞면
+  * orraso : 뼈, 기둥, 버티는 도구, 핵심 인력
+  * orso : 머리, 지도자, 집권자
+  * soriraso : 뇌, 생각하는 도구, 학자, 전략가
+  * osso : 등, 몸 뒷면, 피보호자
+  * soso : 몸 앞면, 도구, 노동자
   * unso : 날개, 비행 물체
   * unraso : 던지는/날리는 도구
-  * piceso : 다리, 팔
-  * neraso : 손, 발, 집게
-  * riraso : 감지하는 신체, 감지기
-  * siteraso : 손톱, 발톱
-  * piteraso : 관절
-  * tesenesraso : 해독기, 간
-  * enso : 가죽, 피부
+  * piceso : 다리, 팔, 실무자
+  * neraso : 손, 발, 집게, 기술자, 집행 담장자
+  * riraso : 감지하는 신체, 감지기, 감시자, 정보 담당자
+  * siteraso : 손톱, 발톱, 전투 담당자
+  * piteraso : 관절, 중재자
+  * tesenesraso : 해독기, 간, 의사
+  * enso : 가죽, 피부, 방패, 경비원
   * serase : 어머니
   * sepinurase : 아버지
   * unse : 새, 조류

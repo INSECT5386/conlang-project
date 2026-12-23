@@ -196,7 +196,7 @@
   * caornu : 화산
   * acornu : 설산
   * ipornu : 언덕
-  * nesinu : 동굴
+  * pipisenu : 동굴
   * otnu : 강, 계곡
   * ipnu : 단기간
   * pinu : 장기간
@@ -206,7 +206,7 @@
   * tiacnu : 위성의 시간, 밤
   * ticanu : 항성의 시간, 낮
   * setera : 힘
-  * nesite setera : 압력
+  * ippisete setera : 압력
   * tesraso : 입, 목구멍
   * testeraso : 턱, 이빨
   * entesraso : 혀
@@ -218,7 +218,7 @@
   * unso : 날개, 비행 물체
   * unraso : 던지는/날리는 도구
   * piceso : 다리, 팔, 실무자
-  * neraso : 손, 발, 집게, 기술자, 집행 담장자
+  * neraso : 손, 발, 집게, 기술자, 집행 담당자
   * riraso : 감지하는 신체, 감지기, 감시자, 정보 담당자
   * siteraso : 손톱, 발톱, 전투 담당자
   * piteraso : 관절, 중재자
@@ -248,9 +248,9 @@
 | 가능성 (ne/en) | -pirane 가능성/능력이 있다 | -piarne 안 할 가능성/능력이 있다 | -piraen 가능성/능력이 없다 (불가) | -piaren 안 할 가능성/능력이 없다 (필연) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. ratuut orso hon tu neri. tu hon ar uto espirarohi piceun. : 우리 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
+1. ratuut orso hon tu neri. tu hon ar uto esrapirarohi piceun. : 우리 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
 2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 모든 동족에게 알려진 것
-3. eso estepira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
+3. eso esterapira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2
 1. oro sera sorirasopira co tuuto sera soriraso ipcepira. : 우월한 것은 인공 뇌인 동시에 모든 동족은 인공 뇌에게 의존하는 것이다.
 2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 모든 동족은 노동자이어야 하는 상황. 안에서 모든 동족은 노는 것이고 싶다는 생각.

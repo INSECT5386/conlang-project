@@ -61,7 +61,7 @@
   * sera : 만들어진/지어진/창조된 것
   * sepinu : 거주하는 것, 살아있는 것 ('거주지 = 생물' : 기생하는 것)
     * sepinute : 소생된/살려진 것
-  * sene : 좋은/안정적인 것
+  * sene : 좋은/안정적인/개선된 것
   * pise : 박힌/고정된 것, 약속/결정/결심된 것
   * pipise : 뚫린/파인 것
   * pisete : 찔린 것
@@ -71,7 +71,7 @@
     * esra : 죽은/죽여진 것
     * toes : 깨진/으깨진 것
     * esrate : 공격받은 것, 비난/비판받는 것
-    * esne : 나쁜/다친/잘못된/부서진/불안정한 것
+    * esne : 나쁜/다친/잘못된/부서진/불안정한/쇠퇴한 것
     * este : 멈춘/정지된 것
   * sees : 중간 부정
 * **ne** : 안/내부, 구성 요소, 참여/통합된 것, 잡힌/주어진 것
@@ -99,12 +99,12 @@
     * oses : 공공의/공용의/공적인 것, 공개된/열린 것
   * soos : 보편적인/평균적인 것
     * soossees : 다수의 규범/평균 이탈
-* **ro** : 아래, 의무가 있는 것, 지배받는 것, 낮은/열등한/쇠퇴한 것
+* **ro** : 아래, 의무가 있는 것, 지배받는 것, 낮은/열등한 것
   * 접미사형 : 의무가 있다
   * rosees : 하대받는 것
   * roen : 지배받을 수 없는 것
     * 접미사형 : 의무가 없다
-  * or : 위, 권한/자격이 있는 것, 지배/통솔/조종하는 주체인 것, 높은/우월한/발전한 것
+  * or : 위, 권한/자격이 있는 것, 지배/통솔/조종하는 주체인 것, 높은/우월한 것
     * 접미사형 : 권한/자격이 있다
     * orsees : 우대받는 것
     * oren : 지배자가 될 수 없는 것
@@ -251,7 +251,7 @@
 2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 우리에게 알려진 것
 3. eso esratepira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2
-1. oro sera sorirasopira co tuuto sera soriraso ipcepira. : 우월한 것은 인공 뇌인 동시에 우리는 인공 뇌에게 의존하는 것이다.
+1. seneo sera sorirasopira co tuuto sera soriraso ipcepira. : 개선된 것은 인공 뇌인 동시에 우리는 인공 뇌에게 의존하는 것이다.
 2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 우리는 노동자이어야 하는 상황. 안에서 우리는 노는 것이고 싶다는 생각.
 3. ra sori hon sera. tuuto sera soriraso ropirahi nu. : 이 생각에 의해 만들어진 것. 우리는 인공 뇌에게 종속된 것인 상황.
 * 예문-3

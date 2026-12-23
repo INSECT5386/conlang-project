@@ -196,10 +196,10 @@
 * **기초 합성어/파생어**
   * seraranu : 길
   * sepinunu : 집
-  * osnenu : 산
-  * caosnenu : 화산
-  * acosnenu : 설산
-  * iposnenu : 언덕
+  * ornu : 산
+  * caornu : 화산
+  * acornu : 설산
+  * ipornu : 언덕
   * nesinu : 동굴
   * otnu : 강, 계곡
   * ipnu : 단기간
@@ -215,8 +215,8 @@
   * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
   * ipsesienpiip : 무게, 눌린/제압된 정도
   * serapiip : 속도
-  * osnepiip : 높이, 권한의 크기
-  * sonepiip : 깊이, 의무의 크기
+  * orpiip : 높이, 권한의 크기
+  * ropiip : 깊이, 의무의 크기
   * ispiip : 점성, 끈적이는 정도
   * ipsipiip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
   * capiip : 온도
@@ -227,9 +227,9 @@
   * tesraso : 입, 목구멍
   * testeraso : 턱, 이빨
   * entesraso : 혀
-  * osneraso : 뼈, 기둥, 버티는 도구
+  * orraso : 뼈, 기둥, 버티는 도구
+  * orso : 머리
   * soriraso : 뇌, 생각하는 도구
-  * osneso : 머리
   * osso : 등, 몸 뒷면
   * soso : 몸 앞면
   * unso : 날개, 비행 물체

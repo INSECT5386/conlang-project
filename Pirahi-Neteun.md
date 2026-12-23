@@ -62,7 +62,7 @@
   * sepinu : 거주하는 것, 살아있는 것 ('거주지 = 생물' : 기생하는 것)
     * sepinute : 소생된/살려진 것
   * sene : 좋은/안정적인 것
-  * sesien : 박힌/고정된 것, 약속된/결정된/결심된 것
+  * sesien : 박힌/고정된 것, 약속/결정/결심된 것
   * pisesien : 뚫린/파인 것
   * sesiente : 찔린 것
   * ipsesiente : 눌린 것

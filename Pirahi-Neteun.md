@@ -223,7 +223,7 @@
   * capiip : 온도
   * tipiip : 밝기
   * rapiip : 가까운 정도, 유사도
-  * setera : 이동된/만들어진 이유, 힘
+  * setera : 힘
   * nesite setera : 압력
   * tesraso : 입, 목구멍
   * testeraso : 턱, 이빨

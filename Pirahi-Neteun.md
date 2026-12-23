@@ -1,4 +1,4 @@
-## Pira Neteun 전체 규칙
+## Pira Piceun 전체 규칙
 | 조음 방식 \ 조음 위치 | 양순음 |치경음 | 연구개음 | 성문음 |
 |---|---|---|---|---|
 | 파열음 | /p/ p | /t/ t | /k/ c | |
@@ -254,7 +254,7 @@
   * unotra : 구름
   * ipun : 기체, 냄새
   * untosine : 연기, 가루, 먼지
-  * neteun : 소리, 파동
+  * piceun : 소리, 파동
   * otun : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
@@ -266,7 +266,7 @@
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
 * 예문-1
-1. osnese hon tu neri. tu hon ar uto espirasonehi neteun. : 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
+1. osnese hon tu neri. tu hon ar uto espirasonehi piceun. : 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
 2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 모든 동족에게 알려진 것
 3. eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi nuo soospirasonehi serari. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2

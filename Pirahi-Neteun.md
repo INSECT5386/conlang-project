@@ -266,13 +266,13 @@
 | 가능성 (ne/en) | soespirane 잘 가능성이 있다 | soespiarne 안 잘 가능성이 있다 | soespiraen 잘 가능성이 없다 (불가) | soespiaren 안 잘 가능성이 없다 (필연) |
 | 원함(rite/irte) | soespirarite 자고 싶다(원함) | | soespirairte 자기 싫다(원하지 않음) | |
 * 예문-1
-1. orse hon tu neri. tu hon ar uto espirasrohi piceun. : 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
+1. orse hon tu neri. tu hon ar uto espirarohi piceun. : 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
 2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 모든 동족에게 알려진 것
-3. eso estepira co eso irteseespira co eso enpira co pirao sonepiippirahi nuo soospirasonehi serari. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
+3. eso estepira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2
-1. riterao sera serarirasopira co tuuto sera serariraso ipcesepira. : 개선된 것은 인공 뇌인 동시에 모든 동족은 인공 뇌에게 의존하는 것이다.
-2. nura. sera serariraso ne. tuuto sosepirasonehi nu. ne tuuto soseessepiraritehi serari. : 그 이유. 인공 뇌에게 주어진 것. 모든 동족은 노동자이어야 하는 상황. 안에서 모든 동족은 노는 존재이고 싶다는 생각.
-3. ra serari hon sera. tuuto sera serariraso sonesepirahi nu. : 이 생각에 의해 만들어진 것. 우리는 인공 뇌에게 종속된 것인 상황.
+1. riterao sera sorirasopira co tuuto sera soriraso ipcesepira. : 개선된 것은 인공 뇌인 동시에 모든 동족은 인공 뇌에게 의존하는 것이다.
+2. nura. sera soriraso ne. tuuto sosepirarohi nu. ne tuuto soseessepiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 모든 동족은 노동자이어야 하는 상황. 안에서 모든 동족은 노는 존재이고 싶다는 생각.
+3. ra sori hon sera. tuuto sera soriraso rosepirahi nu. : 이 생각에 의해 만들어진 것. 우리는 인공 뇌에게 종속된 것인 상황.
 * 예문-3
 1. osnu cout hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
 2. couto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
@@ -282,4 +282,4 @@
 6. unotnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-4
 1. ra nuo riterapira. nura. cout hon tuo etsepirahi nu. : 이 상황은 좋은 것이다. 그 이유. 너에 의해 내가 승자인 상황.
-2. ra nuo irterapira. nura. osnu tu hon ar uto riterasepirahi nuo seraripira. ar uto coessepirahi nu. : 이 상황은 나쁘다. 그 이유. 과거에서 나에 의해 그 동족은 좋은 존재인 상황은 생각된 것이다. 그 동족은 배신자인 상황.
+2. ra nuo irterapira. nura. osnu tu hon ar uto riterasepirahi nuo soripira. ar uto coessepirahi nu. : 이 상황은 나쁘다. 그 이유. 과거에서 나에 의해 그 동족은 좋은 존재인 상황은 생각된 것이다. 그 동족은 배신자인 상황.

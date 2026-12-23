@@ -105,8 +105,10 @@
     * sepinute : 소생된/살려진 것
   * sene : 논리적인/안정적인 것
   * sesien : 박힌/고정된 것, 약속된/결정된/결심된 것
+  * pisesien : 뚫린/파인 것
+  * sesiente : 찔린 것
+  * ipsesiente : 눌린 것
   * sesine : 헐거운/모호한 것
-  * ipsesien : 눌린/제압된 것
   * es : 위치하지 않는 것, 존재하지 않는 것, 죽은 것
     * este : 공격받은 것
     * esne : 비논리적인/불안정한/손상된/다친 것
@@ -192,8 +194,6 @@
   * ipsi : 갈린/긁힌 것
   * sine : 부드러운 것, 약한 것
   * sien : 질긴 것, 강한 것
-  * nesi : 뚫린/파인 것
-    * nesite : 찔린 것
 * **기초 합성어/파생어**
   * setenu : 길
   * sepinunu : 집
@@ -214,7 +214,7 @@
   * nupiip : 넓이, 기간
   * si nupiip : 굵은/두꺼운 정도
   * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
-  * ipsesienpiip : 무게, 눌린/제압된 정도
+  * ipsesientepiip : 무게, 눌린/제압된 정도
   * setepiip : 속도
   * orpiip : 높이, 권한의 크기
   * ropiip : 깊이, 의무의 크기

@@ -201,8 +201,8 @@
 2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족이 우리에게 알린 것
 3. esrao espira co irteseeso espira co roenpiipo pirapirahi nuo pinepiraroenhi orri. : 폭력이 없고 차별이 없고 의무의 크기가 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
-1. se orri or tate. tuuto orpiraroenhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 하는 상황. 안에서 우리는 놀고 싶다는 생각.
-2. ra orri hon se. se orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
+1. se ha orri or tate. tuuto orpiraroenhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 하는 상황. 안에서 우리는 놀고 싶다는 생각.
+2. ra orri hon se. se ha orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
 1. osnu raut hon iro tespira. : 과거에서 너는 무엇을 먹었다.
 2. rauto ir tapira. : 너는 어디에 있다.

@@ -193,12 +193,12 @@
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (roen/ro) | -piraroen 해야 한다 (명령) | -piarroen 하지 말라 (금지) | -piraro 의무가 없다 (면제) | -piarro 안 할 의무가 없다 (허용) |
+| 의무 (roen/ro) | -piraor 해야 한다 (명령) | -piaror 하지 말라 (금지) | -piraoren 의무가 없다 (면제) | -piaroren 안 할 의무가 없다 (허용) |
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. orra sepinu hon tu neri. tu hon ra uto espiraroenhi piceun. : 더 우월한 생물이 나에게 알린 것. 나는 이 동족을 죽여야 한다는 소리.
-2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족이 우리에게 알린 것
+1. orra sepinu hon tu neri. tu hon ra uto espirarohi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
+2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
 3. esrao espira co irteseeso espira co roenpiipo pirapirahi nuo pinepiraroenhi orri. : 폭력이 없고 차별이 없고 의무의 크기가 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
 1. se ha orri or tate. tuuto orpiraroenhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 하는 상황. 안에서 우리는 놀고 싶다는 생각.

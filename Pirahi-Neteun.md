@@ -223,6 +223,3 @@
 4. raut hon rio irpira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
 5. otuno setepira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
 6. unotnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
-* 예문-4
-1. ra nuo senepira. nura. raut hon tuo etsepirahi nu. : 이 상황은 좋은 것이다. 그 이유. 너에 의해 내가 승자인 상황.
-2. ra nuo esnepira. nura. osnu tu hon ar uto senepirahi nuo soripira. ar uto raespirahi nu. : 이 상황은 나쁘다. 그 이유. 과거에서 나에 의해 그 동족은 좋은 것인 상황은 생각된 것이다. 그 동족은 배신한 것인 상황.

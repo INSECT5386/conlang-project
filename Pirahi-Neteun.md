@@ -217,9 +217,9 @@
 2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 우리는 노동자이어야 하는 상황. 안에서 우리는 노는 것이고 싶다는 생각.
 3. ra sori hon sera. tuuto sera soriraso ropirahi nu. : 이 생각에 의해 만들어진 것. 우리는 인공 뇌에게 종속된 것인 상황.
 * 예문-3
-1. osnu raut hon iro tespira. : 과거에서 너에 의해 무언가는 먹힌 것이다(넌 무엇을 먹었니?).
-2. rauto ir sepira. : 너는 무엇에 위치하는 것이다(넌 어디에 있니?).
-3. ra uto irpira. : 이 동족은 무엇이다(이 자는 누구니?).
-4. raut hon rio irpira. : 너에 의해 감지된 것은 무엇이다(너는 무엇을 보니?).
-5. otuno setepira. nurao irpira. : 바람은 움직이는 것이다. 그 이유는 무엇이다(바람은 왜 움직이니?).
-6. unotnuo irpira. : 비 상황은 무엇이다(비는 언제 오니?).
+1. osnu raut hon iro tespira. : 과거에서 너는 무엇을 먹었다.
+2. rauto ir tapira. : 너는 어디에 있다.
+3. ar uto irpira. : 그 자는 누구이다.
+4. raut hon rio irpira. : 너는 무엇을 본다.
+5. otuno tatepira. nurao irpira. : 바람은 왜 이동한다.
+6. unotnuo irpira. : 비는 언제 오다.

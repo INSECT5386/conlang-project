@@ -103,7 +103,7 @@
   * rite : 뒤쫓히는 / 목표, 소원
   * ir : 감지되지 않은 / 무엇
     * irte : 기피된, 피해진
-      * irtesees : 소외된, 배척된
+      * irtesees : 소외된, 배척된 / 차별
 * **pa** : 서있는 것 / 세워진
   * ap : 누워있는 것 / 눕혀진
   * paap : 앉아있는 것 / 앉혀진 것
@@ -199,14 +199,14 @@
 * 예문-1
 1. orra sepinu hon tu neri. tu hon ra uto espirarohi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
 2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
-3. esrao espira co irteseeso espira co roenpiipo pirapirahi nuo pinepiraroenhi orri. : 폭력이 없고 차별이 없고 의무의 크기가 같은 것인 상황은 다수이어야 한다는 생각
+3. esrao espira co irteseeso espira co ropiipo pirapirahi nuo pinepiraroenhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
-1. se ha orri or tate. tuuto orpiraroenhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 하는 상황. 안에서 우리는 놀고 싶다는 생각.
+1. se ha orri or tate. tuuto orpiraroenhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
-1. osnu raut hon iro tespira. : 과거에서 너는 무엇을 먹었다.
-2. rauto ir tapira. : 너는 어디에 있다.
-3. ar uto irpira. : 그 자는 누구이다.
-4. raut hon rio irpira. : 너는 무엇을 본다.
-5. otuno tatepira. nurao irpira. : 바람은 왜 이동한다.
-6. unotnuo irpira. : 비는 언제 오다.
+1. osnu raut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
+2. rauto ir tapira. : 너는 무엇에 위치하는 것이다.
+3. ar uto irpira. : 그 자는 무엇이다.
+4. raut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
+5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
+6. unotnuo irpira. : 비 상황은 무엇이다.

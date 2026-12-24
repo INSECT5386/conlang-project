@@ -94,20 +94,20 @@
   * os : 사적인, 접근할 수 없는 / 비공개하다, 폐쇄하다, 숨기다 / 뒤, 과거
 * **ro** : 잠자다, 휴식하다 / 잠재우다, 휴식시키다
   * 접미사형 : 의무가 없다
-  * rora : 열등한, 더 나쁜 / 쇠퇴시키다, 망치다 / 아래
+  * rora : 더 열등한 / 쇠퇴시키다, 망치다 / 아래
   * roen : 휴식할 수 없다
     * 접미사형 : 의무가 있다
   * or : 노동하다, 일하다 / 조종하다, 지배하다, 사용하다 / 역할, 직업, 도구
     * 접미사형 : 권한/자격이 있다
-    * orra : 우월한, 더 좋은 / 개선하다, 발전시키다 / 위
+    * orra : 더 우월한 / 개선하다, 발전시키다 / 위
     * oren : 지배자가 될 수 없는 것
       * 접미사형 : 권한/자격이 없다
     * orrapine : 쌓인, 누적된 / 쌓다, 누적시키다
 * **ri** : 감지하다, 느끼다, 알아채다 / 감정, 감각
-  * neri : 기록하다, 가르치다, 알리다
+  * neri : 기록된, 알려진 / 기록하다, 가르치다, 알리다 / 기록물, 전달한 내용
     * nerisees : 소문, 구전
   * orri : 생각하다, 계산하다, 분석하다, 연구하다 / 사상, 생각, 학문
-    * iporri : 추정된/평가된 것
+    * iporri : 추정하다, 평가하다
   * rite : 뒤쫓다, 원하다 / 목표, 소원
   * ir : 알아채지 못하다 / 무엇
     * irte : 기피하다, 피하다, 원하지 않다
@@ -209,9 +209,9 @@
 | 가능성 (ne/en) | -pirane 가능성/능력이 있다 | -piarne 안 할 가능성/능력이 있다 | -piraen 가능성/능력이 없다 (불가) | -piaren 안 할 가능성/능력이 없다 (필연) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. tuut orso hon tu neri. tu hon ar uto esrapirarohi piceun. : 우리 집권자에 의해 나에게 알려진 것. 나에 의해 그 동족은 죽은 것이어야 한다는 소리.
-2. nura. osnu ar ut hon tuut neri. : 그 이유. 과거에서 그 동족에 의해 우리에게 알려진 것
-3. eso esratepira co eso irteseespira co eso enpira co pirao ropiippirahi nuo soospirarohi sori. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
+1. orra sepinu hon tu neri. tu hon ra uto espiraroenhi piceun. : 더 우월한 생물이 나에게 알린 것. 나는 이 동족을 죽여야 한다는 소리.
+2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족이 우리에게 알린 것
+3. esrao espira co irteseeso espira co eno espira co orpiipo pirapirahi nuo pinepirahi orri. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
 * 예문-2
 1. seneo sera sorirasopira co tuuto sera soriraso ipcepira. : 개선된 것은 인공 뇌인 동시에 우리는 인공 뇌에게 의존하는 것이다.
 2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 우리는 노동자이어야 하는 상황. 안에서 우리는 노는 것이고 싶다는 생각.

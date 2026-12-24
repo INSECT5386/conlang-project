@@ -61,7 +61,7 @@
   * sepinu : 살아있다 / 소생하다, 살리다 / 생물
   * sene : 안정적인, 건강한 / 재생하다, 회복하다 / 수술하다, 치료하다, 교정하다
   * es : 존재하지 않는 것 / 죽이다, 삭제하다 / 시체, 0
-    * esra : 공격적인, 호전적인, 적대적인 / 공격하다, 때리다, 치다, 차다 / 폭력, 테러
+    * esra : 공격적인, 호전적인, 적대적인 / 공격하다, 때리다, 치다, 차다 / 폭력, 테러, 공격
     * esne : 잘못된, 불안정한 / 부수다
   * sees : 중간 부정
 * **ta** : 위치하다 / 배치하다
@@ -211,7 +211,7 @@
 * 예문-1
 1. orra sepinu hon tu neri. tu hon ra uto espiraroenhi piceun. : 더 우월한 생물이 나에게 알린 것. 나는 이 동족을 죽여야 한다는 소리.
 2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족이 우리에게 알린 것
-3. esrao espira co irteseeso espira co eno espira co orpiipo pirapirahi nuo pinepirahi orri. : 없는 것은 공격받는 것인 동시에 없는 것은 불평등인 동시에 없는 것은 버려지는 것인 동시에 같은 것은 깊이(의무의 크기)인 상황은 보편적이어야 한다는 생각.
+3. esrao espira co irteseeso espira co roenpiipo pirapirahi nuo pinepiraroenhi orri. : 폭력이 없고 차별이 없고 의무의 크기가 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
 1. seneo sera sorirasopira co tuuto sera soriraso ipcepira. : 개선된 것은 인공 뇌인 동시에 우리는 인공 뇌에게 의존하는 것이다.
 2. nura. sera soriraso ne. tuuto sosopirarohi nu. ne tuuto soseespiraritehi sori. : 그 이유. 인공 뇌에게 주어진 것. 우리는 노동자이어야 하는 상황. 안에서 우리는 노는 것이고 싶다는 생각.

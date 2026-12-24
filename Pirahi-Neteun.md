@@ -179,12 +179,6 @@
   * sine : 부드러운 것, 약한 것
   * sien : 질긴 것, 강한 것
 * **기초 합성어/파생어**
-  * tatenu : 길
-  * tapinunu : 집
-  * orranu : 산
-  * iporranu : 언덕
-  * pitatenu : 동굴
-  * otnu : 강, 계곡
   * ipnu : 단기간
   * pinu : 장기간
   * nuse : 현실, 사실
@@ -194,13 +188,9 @@
   * ticanu : 항성의 시간, 낮
   * tatera : 힘
   * ippitatera : 압력
-  * tesraso : 입, 목구멍
-  * testeraso : 턱, 이빨
-  * entesraso : 혀
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
   * otse : 물고기, 어류
-  * sepinuot : 피, 혈액
   * unot : 비
   * acunot : 하늘에서 내리는 눈
   * acunto : 우박

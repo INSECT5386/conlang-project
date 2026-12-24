@@ -204,7 +204,7 @@
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (ro/roen) | -piraro 해야 한다 (명령) | -piarro 하지 말라 (금지) | -piraroen 의무가 없다 (면제) | -piarroen 안 할 의무가 없다 (허용) |
+| 의무 (roen/ro) | -piraroen 해야 한다 (명령) | -piarroen 하지 말라 (금지) | -piraro 의무가 없다 (면제) | -piarro 안 할 의무가 없다 (허용) |
 | 권한 (or/oren) | -piraor 자격이 있다 (허가) | -piaror 안 할 자격이 있다 (자유) | -piraoren 자격이 없다 (불허) | -piaroren 안 할 자격이 없다 (강제) |
 | 가능성 (ne/en) | -pirane 가능성/능력이 있다 | -piarne 안 할 가능성/능력이 있다 | -piraen 가능성/능력이 없다 (불가) | -piaren 안 할 가능성/능력이 없다 (필연) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |

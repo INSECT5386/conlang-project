@@ -70,7 +70,7 @@
   * tapinu : 거주하다, 기생하다 / 감염시키다
   * tate : 이동하다 / 이동시키다, 옮기다
   * pita : 박다, 고정하다, 약속하다, 결정(결심)하다 / 규칙, 못
-  * pitate : 찌르다
+  * pitate : 찌르다, 뚫다, 파다
   * ippitate : 누르다
   * ipta : 모호한, 헐거운 / 교란하다 / 혼돈, 혼란
   * at : 위치하지 않다 / 배치하지 않다
@@ -128,10 +128,10 @@
     * nupiip : 넓이, 기간
     * si nupiip : 굵은/두꺼운 정도
     * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
-    * ippisetepiip : 무게
-    * setepiip : 속도
-    * orpiip : 높이, 권한의 크기
-    * ropiip : 깊이, 의무의 크기
+    * ippitatepiip : 무게
+    * tatepiip : 속도
+    * orrapiip : 높이, 발전한 정도
+    * rorapiip : 깊이, 쇠퇴한 정도
     * ispiip : 점성, 끈적이는 정도
     * ipsipiip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
     * capiip : 온도
@@ -178,13 +178,11 @@
   * sine : 부드러운 것, 약한 것
   * sien : 질긴 것, 강한 것
 * **기초 합성어/파생어**
-  * setenu : 길
-  * sepinunu : 집
-  * ornu : 산
-  * caornu : 화산
-  * acornu : 설산
-  * ipornu : 언덕
-  * pipisenu : 동굴
+  * tatenu : 길
+  * tapinunu : 집
+  * orranu : 산
+  * iporranu : 언덕
+  * pitatenu : 동굴
   * otnu : 강, 계곡
   * ipnu : 단기간
   * pinu : 장기간
@@ -193,8 +191,8 @@
   * nusees : 꿈, 환각
   * tiacnu : 위성의 시간, 밤
   * ticanu : 항성의 시간, 낮
-  * setera : 힘
-  * ippisete setera : 압력
+  * tatera : 힘
+  * ippitatera : 압력
   * tesraso : 입, 목구멍
   * testeraso : 턱, 이빨
   * entesraso : 혀

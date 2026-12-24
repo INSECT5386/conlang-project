@@ -31,12 +31,12 @@
 6. 이 언어는 순수 좌분지 통사 구조임.
 * **위치, 이동, 배경**
 * A [위치] : A의 위치에 있는 것
-1. ~ co -- se : ~와 -- 사이에 위치하는 것
+1. ~ co -- ta : ~와 -- 사이에 위치하는 것
 * A [위치]te : A의 위치로 이동하는 것
 * A [위치] -- : A의 위치에서, A의 위치에 있는 것으로서
 1. -- ne ~ : 문장 '--' 안에서, 그렇다는 조건하에, 방법으로
-2. A co B se A-o [형용사]pira. : A가 B보다 더 [형용사]
-3. A co B se A-o ripira. : A와 B 중에서 A가 감지된(선택된) 것이다
+2. A co B ta A-o [형용사]pira. : A가 B보다 더 [형용사]
+3. A co B ta A-o ripira. : A와 B 중에서 A가 감지된(선택된) 것이다
 1. co 로 병렬 연결된 문장 '--' 와 '~' 는 이후 문장에서 하나의 요소로 처리한다.
 2. ~ (co --) 이후 문장... = X
 3. (~ co --) 이후 문장... = O
@@ -95,6 +95,7 @@
     * oren : 지배받을 수 없는, 자유로운
       * 접미사형 : 의무가 없다
     * orrapine : 쌓인, 누적된
+  * roor : 노는, 즐기는
 * **ri** : 감지된, 느껴진 / 감정, 감각
   * neri : 기록된, 알려진 / 기록물, 전달한 내용
     * nerisees : 소문, 구전
@@ -160,11 +161,12 @@
   * tesen : 독
   * entes : 핥아진 것, 겉이 먹힌 것
   * set : 뱉어진/토해낸 것
-* **si** : 잘린, 찢긴 / 자르다, 찢다, 풀다 / 조각
-  * sirane : 날카로운 / 갈다, 긁다
+* **si** : 잘린, 찢긴, 풀린 / 조각
+  * sirane : 날카로운
   * siraen : 무딘
   * site : 베인 것, 할퀴어진 것
   * is : 붙여진 것, 꿰매진 것, 묶인 것
+  * ipsi : 갈린 것, 긁힌 것
   * sine : 부드러운 것, 약한 것
   * sien : 질긴 것, 강한 것
 * **기초 합성어/파생어**
@@ -193,15 +195,15 @@
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (roen/ro) | -piraor 해야 한다 (명령) | -piaror 하지 말라 (금지) | -piraoren 의무가 없다 (면제) | -piaroren 안 할 의무가 없다 (허용) |
+| 의무 (or/oren) | -piraor 해야 한다 (명령) | -piaror 하지 말라 (금지) | -piraoren 의무가 없다 (면제) | -piaroren 안 할 의무가 없다 (허용) |
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. orra sepinu hon tu neri. tu hon ra uto espirarohi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
+1. orra sepinu hon tu neri. tu hon ra uto espiraorhi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
 2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
-3. esrao espira co irteseeso espira co ropiipo pirapirahi nuo pinepiraroenhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
+3. esrao espira co irteseeso espira co orpiipo pirapirahi nuo pinepiraorhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
-1. se ha orri or tate. tuuto orpiraroenhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
+1. se ha orri or tate. tuuto orpiraorhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
 1. osnu raut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.

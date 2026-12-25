@@ -196,9 +196,10 @@
 3. tu hon nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
 4. ipta ha orri hon esne ha neri pitao tuut pitapirane. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문에 대한 예문들
-1. sonu naanut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
+1. naanut hon iro tespira. : 너에 의해 먹힌 것은 무엇이다.
 2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.
 3. ar uto irpira. : 그 자는 무엇이다.
 4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
+* 예문-3

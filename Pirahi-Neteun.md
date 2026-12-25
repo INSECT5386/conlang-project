@@ -190,22 +190,22 @@
 | 의무 (anra/nara) | -piraanra 해야 한다 (명령) | -piaranra 하지 말라 (금지) | -piranara 의무가 없다 (면제) | -piarnara 안 할 의무가 없다 (허용) |
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
-* 예문-1
+* 예문-1 : ipta 를 통해 단어의 다의성을 통제하는 방법에 대한 예문들
 1. to pitao iptapira. : 돌에 박힌 것은 헐겁다.
 2. ar nerio iptapira. : 그 기록은 모호하다.
 3. tu hon nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
 4. ipta ha orri hon esne ha neri pitao tuut pitapirane. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
-* 예문-2
+* 예문-2 : 질문과 의문에 대한 예문들
 1. sonu naanut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
 2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.
 3. ar uto irpira. : 그 자는 무엇이다.
 4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
-* 예문-3
+* 예문-3 : 자체 스토리 예문
 1. na sepinu hon tu neri. tu hon ra uto espiraanrahi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
 2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
 3. esrao espira naan irteseeso espira naan anrapiipo pirapirahi nuo pinepiraanrahi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
-* 예문-4
+* 예문-4 : 자체 스토리 예문
 1. se ha orri anra tate. tuuto orpiraanrahi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri anra hon tuuto anrapirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.

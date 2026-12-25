@@ -87,14 +87,14 @@
   * rara : 대등한 / 옆
 * **so** : 공적인, 접근할 수 있는, 공개된, 출시(출판)된, 개방된 / 앞, 과거
   * os : 사적인, 접근할 수 없는, 비공개된, 폐쇄된, 숨겨진 / 뒤, 미래
+* **na** : 더 우월한, 개선된, 발전한 / 위
+  * napind : 쌓인, 누적된
+  * an : 더 열등한, 쇠퇴한, 망쳐진 / 아래
 * **ro** : 잠자는 것, 휴식하는 것
-  * rora : 더 열등한, 쇠퇴한, 망쳐진 / 아래
   * or : 노동하는 것, 일하는 것, 조종당하는, 지배받는, 사용되는 / 역할, 직업, 도구
     * 접미사형 : 의무가 있다
-    * orra : 더 우월한, 개선된, 발전한 / 위
     * oren : 지배받을 수 없는, 자유로운
       * 접미사형 : 의무가 없다
-    * orrapine : 쌓인, 누적된
   * roor : 노는, 즐기는
 * **ri** : 감지된, 느껴진 / 감정, 감각
   * neri : 기록된, 알려진 / 기록물, 전달한 내용
@@ -199,7 +199,7 @@
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. orra sepinu hon tu neri. tu hon ra uto espiraorhi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
+1. na sepinu hon tu neri. tu hon ra uto espiraorhi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
 2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
 3. esrao espira co irteseeso espira co orpiipo pirapirahi nuo pinepiraorhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2

@@ -207,5 +207,5 @@
 2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
 3. esrao espira naan irteseeso espira naan anrapiipo pirapirahi nuo pinepiraanrahi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-4
-1. se ha orri or tate. tuuto orpiraanrahi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
-2. ra orri hon se. se ha orri or hon tuuto anrapirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
+1. se ha orri anra tate. tuuto orpiraanrahi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
+2. ra orri hon se. se ha orri anra hon tuuto anrapirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.

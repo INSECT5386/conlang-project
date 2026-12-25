@@ -202,4 +202,4 @@
 4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
-* 예문-3 : 자체 스토리 예문
+* 예문-3 : 긴 문장

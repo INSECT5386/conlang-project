@@ -52,7 +52,7 @@
 ## 사전
 * **se** : 존재하는 것 / 만들어진
   * sepinu : 살아있는 것, 생물 / 살려진, 소생된
-  * sene : 안정적인, 건강한
+  * sene : 안정적인, 건강한, 교정된
   * es : 안(아니), 죽은 / 존재하지 않는 것, 0 / 삭제된, 죽여진
     * esra : 공격받은 / 폭력, 테러, 공격
     * esne : 잘못된, 불안정한, 부서진
@@ -107,7 +107,7 @@
   * rite : 뒤쫓히는 / 목표, 소원
   * ir : 감지되지 않은 / 무엇
     * irte : 기피된, 피해진
-      * irtesees : 소외된, 배척된 / 차별
+      * irtesees : 소외된, 배척된, 차별받는 / 차별
 * **pa** : 서있는 것 / 세워진
   * ap : 누워있는 것 / 눕혀진
   * paap : 앉아있는 것 / 앉혀진 것
@@ -161,6 +161,7 @@
   * tesen : 먹을 수 없는, 독성의
   * entes : 핥아진 것, 겉이 먹힌 것
   * set : 뱉어진, 토해낸, 더러운, 오염된 / 오염, 폐기물
+    * piset : 구토할 정도로 더러운, 악한, 추악한
 * **si** : 잘린, 찢긴, 풀린 / 조각, 일부분
   * sirane : 날카로운
   * siraen : 무딘
@@ -212,7 +213,7 @@
 5. narautha ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
 6. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nu ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
 7. irha nu ta iporriutha ut hon orri. 'naha narautha ut hon nuuno napira. hou, tu hon ri. ticanu ta tuuto tateo esrapira naan tuuto tateo es naraha orpira naan tiacnu ta tuuto tateo tesenha tespira naan naha ut tate. tuut hon seha nuun. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
-8. arha nu ta iporriutha ut hon se. narautha uto naanseesha nu. ne arha ut hon seha orri. '' : 그 곳에서 'iporriut' 라는 자에 의해 존재하는 것. 'naraut' 라는 자는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각.
+8. arha nu ta iporriutha ut hon se. narautha uto naanseesha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. irha ut hon raha nuo senepiraanra.' : 그 곳에서 'iporriut' 라는 자에 의해 존재하는 것. 'naraut' 라는 자는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
 
 
 * 예문-3 : 자체 스토리 예문

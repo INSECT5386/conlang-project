@@ -21,7 +21,7 @@
 * [A]o [B]pira[접미사].
 * [A]o [B]piar[접미사].
 * (--, 생략 가능) [so/os]nu ~
-* '--' 의 [미래/과거]에서 ~.
+* '--' 의 [과거/미래]에서 ~.
 * 단, 시간이 현재이라면 생략됨.
 1. 문장에서 o 와 pira/piar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이고, 'o' 와 'pira' 가 없는 명사구는 이 규칙에서 제외되지만, 문장이 명사화된 경우는 규칙이 적용된다.
 2. 결합 순서 : [어근]-[pira/piar]-[양태 접미사]-[hi]
@@ -85,8 +85,8 @@
     * 접미사형 : ~의 이유가 아닌 것
     * piar : 다른, 대체된
   * rara : 대등한 / 옆
-* **so** : 공적인, 접근할 수 있는, 공개된, 출시(출판)된, 개방된 / 앞, 미래
-  * os : 사적인, 접근할 수 없는, 비공개된, 폐쇄된, 숨겨진 / 뒤, 과거
+* **so** : 공적인, 접근할 수 있는, 공개된, 출시(출판)된, 개방된 / 앞, 과거
+  * os : 사적인, 접근할 수 없는, 비공개된, 폐쇄된, 숨겨진 / 뒤, 미래
 * **ro** : 잠자는 것, 휴식하는 것
   * rora : 더 열등한, 쇠퇴한, 망쳐진 / 아래
   * or : 노동하는 것, 일하는 것, 조종당하는, 지배받는, 사용되는 / 역할, 직업, 도구
@@ -200,7 +200,7 @@
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
 1. orra sepinu hon tu neri. tu hon ra uto espiraorhi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
-2. nura. osnu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
+2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
 3. esrao espira co irteseeso espira co orpiipo pirapirahi nuo pinepiraorhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
 1. se ha orri or tate. tuuto orpiraorhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.

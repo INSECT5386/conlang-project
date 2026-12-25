@@ -22,7 +22,7 @@
 2. 결합 순서 : [어근]-[pira/piar]-[양태 접미사]-[hi]
 3. A 자리에는 -hi nuo 구조를 통해 문장이 들어갈 수 있다.
 4. B 자리에는 문장이 들어갈 수 없어 단문의 나열로 풀어쓴다.
-5. 문장 마지막에 'hi' 결합 후 'nuo (다음 문장)' 가 나온다면 hi 가 붙은 문장은 명사화되며 다음 문장의 'A' 로 쓰임.
+5. 문장 마지막에 'ha' 결합 후 'nuo (다음 문장)' 가 나온다면 'ha' 가 붙은 문장은 명사화되며 다음 문장의 'A' 로 쓰임.
 6. 이 언어는 순수 좌분지 통사 구조임.
 * 위치의 구조는 '(위치) ta' 임.
 1. 만약 'A naan B ta' 구조로 쓰였다면 'A와 B 사이에' 라는 뜻으로 해석됨.
@@ -31,8 +31,8 @@
 2. 만약 'A naan B ta A-o (형용사적 의미)pira' 의 구조로 쓰였다면, 'A는 B보다 더 (형용사적 의미)한 것이다' 라는 뜻으로 해석됨.
 3. 만약 '(행위 주체) hon A naan B ta A-o ripira' 의 구조로 쓰였다면 '(행위 주체)에 의해 A와 B 중에서 A가 선택된 것이다' 라는 뜻으로 해석됨.
 * 배치가 정해져있는 배경의 구조는 '(배경, 생략 가능) ne/en/ra/ar/so/os/na/an (문장)' 임.
-1. 만약 '(이전 문장)hi nu. ne (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 안에서, -의 방법으로, -라는 조건하에' 라는 뜻으로 해석됨.
-2. 만약 '(이전 문장)hi nu. en (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 밖에서, -상황이지만' 라는 뜻으로 해석됨.
+1. 만약 '(이전 문장)ha nu. ne (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 안에서, -의 방법으로, -라는 조건하에' 라는 뜻으로 해석됨.
+2. 만약 '(이전 문장)ha nu. en (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 밖에서, -상황이지만' 라는 뜻으로 해석됨.
 * 과거의 구조는 'sonu (문장)' 임.
 * 미래의 구조는 'osnu (문장)' 임.
 * 현재 시간이 현재이라면 생략됨.
@@ -40,14 +40,13 @@
 * 이동의 구조는 '(목적지, 대상) tate' 임.
 * 병렬로 연결된 문장의 구조는 '(문장 A) naan (문장 B)' 임.
 1. (문장 A) 와 (문장 B)는 이후 문장에서 하나의 요소로 처리됨.
-* '-hi' 구조는 직전의 문장까지만 받을 수 있지만 그 문장이 다른 문장을 'A' 로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
+* '-ha' 구조는 직전의 문장까지만 받을 수 있지만 그 문장이 다른 문장을 'A' 로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 + -hi [분류]' 로 사용한다.
 2. m/ŋ -> n, p/b/v/f -> p, g/k -> c, l -> r, w -> u, j -> i, h -> 없어짐
-* -hi : -의 속성을 가진
 * ~ hon -- : ~ 에 의해 --
 * -o : 주제격
-* ha : 수식 구분
+* -ha : 수식 구분
 * hou : 그런데, 근데
 * nura : 그 이유
 ## 사전
@@ -196,20 +195,20 @@
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1 : 단어의 다의성을 통제하는 방법에 대한 예문들
 1. to pitao iptapira. : 돌에 박힌 것은 헐겁다.
-2. ar nerio iptapira. : 그 기록은 모호하다.
+2. arha nerio iptapira. : 그 기록은 모호하다.
 3. tu hon nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
-4. ipta ha orri hon esne ha neri pitao tuut pitapirane. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
+4. iptaha orri hon esneha neri pitao tuut pitapirane. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문에 대한 예문들
 1. naanut hon iro tespira. : 너에 의해 먹힌 것은 무엇이다.
 2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.
-3. ar uto irpira. : 그 자는 무엇이다.
+3. arha uto irpira. : 그 자는 무엇이다.
 4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
 * 예문-3
-2. iporriuthi es uto naranuhi nu anpira. : 'iporriut' 라는 죽은 자는 'naranu' 라는 장소 아래에 있다.
-3. nuun ut hon ar uto naanepira naan ar ut hon seo nuun ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
-4. ra pine sonu irut hon se. narauthi ut hon tuuto anrapira. : 이 단체에서 누군가에 의해 존재했던 것. 'naraut' 라는 자에 의해 모든 자는 지배받는 것이었다.
-5. narauthi ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
-6. sonu narauthi ut hon nuun uto anseespira naan ar ut hon nuunnu ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-7. irnu ta iporriuthi ut hon orri. 'na ha narauthi ut hon nuuno napira. hou, tu hon ri. tuuto ropiraen naan piarut hon nuun uto naanen utpira. nura irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 우리는 휴식할 수 없는 것이고 다른 자에 의해 모든 자는 불신받즌 것이다. 그 이유는 무엇이다.'
+2. iporriutha es uto naranuha nu anpira. : 'iporriut' 라는 시체는 'naranu' 라는 장소 아래에 있다.
+3. nuunha ut hon arha uto naanepira naan arha ut hon seo nuun ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+4. raha pine sonu irha ut hon se. narautha ut hon tuuto anrapira. : 이 단체에서 누군가에 의해 존재했던 것. 'naraut' 라는 자에 의해 모든 자는 지배받는 것이었다.
+5. narautha ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
+6. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nu ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
+7. irha nu ta iporriutha ut hon orri. 'na ha narautha ut hon nuuno napira. hou, tu hon ri. tuuto ropiraen naan piarha ut hon nuun uto naanenha utpira. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 우리는 휴식할 수 없는 것이고 다른 자에 의해 모든 자는 불신받즌 것이다. 그 이유는 무엇이다.'

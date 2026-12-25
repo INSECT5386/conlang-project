@@ -110,7 +110,7 @@
 * **tu** : 나, 1인칭 주어
   * ut : 내가 아닌 동족
   * tuut : 우리
-  * raut : 너
+  * cout : 너
 * **pi** : 큰, 많은 / 성체
   * ip : 작은, 적은, 요약된, 축소된 / 어린 것
   * piip : 크기, 큰/많은 정도, 개수
@@ -205,9 +205,9 @@
 1. se ha orri or tate. tuuto orpiraorhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
-1. sonu raut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
-2. rauto ir tapira. : 너는 무엇에 위치하는 것이다.
+1. sonu cout hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
+2. couto ir tapira. : 너는 무엇에 위치하는 것이다.
 3. ar uto irpira. : 그 자는 무엇이다.
-4. raut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
+4. cout hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.

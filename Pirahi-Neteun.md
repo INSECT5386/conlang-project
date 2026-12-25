@@ -31,15 +31,15 @@
 6. 이 언어는 순수 좌분지 통사 구조임.
 * **위치, 이동, 배경**
 * A [위치] : A의 위치에 있는 것
-1. ~ co -- ta : ~와 -- 사이에 위치하는 것
+1. ~ naan -- ta : ~와 -- 사이에 위치하는 것
 * A [위치]te : A의 위치로 이동하는 것
 * A [위치] -- : A의 위치에서, A의 위치에 있는 것으로서
 1. -- ne ~ : 문장 '--' 안에서, 그렇다는 조건하에, 방법으로
-2. A co B ta A-o [형용사]pira. : A가 B보다 더 [형용사]
-3. A co B ta A-o ripira. : A와 B 중에서 A가 감지된(선택된) 것이다
-1. co 로 병렬 연결된 문장 '--' 와 '~' 는 이후 문장에서 하나의 요소로 처리한다.
-2. ~ (co --) 이후 문장... = X
-3. (~ co --) 이후 문장... = O
+2. A naan B ta A-o [형용사]pira. : A가 B보다 더 [형용사]
+3. A naan B ta A-o ripira. : A와 B 중에서 A가 감지된(선택된) 것이다
+1. 병렬 연결된 문장 '--' 와 '~' 는 이후 문장에서 하나의 요소로 처리한다.
+2. ~ (naan --) 이후 문장... = X
+3. (~ naan --) 이후 문장... = O
 * '-hi' 구조는 직전의 문장까지만 받을 수 있지만 그 문장이 다른 문장을 'A' 로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 + -hi [분류사]' 로 사용한다.
@@ -109,7 +109,7 @@
 * **tu** : 나, 1인칭 주어
   * ut : 내가 아닌 동족
   * tuut : 우리
-  * cout : 너
+  * naanut : 너
 * **pi** : 큰, 많은 / 성체
   * ip : 작은, 적은, 요약된, 축소된 / 어린 것
   * piip : 크기, 큰/많은 정도, 개수
@@ -194,14 +194,14 @@
 * 예문-1
 1. na sepinu hon tu neri. tu hon ra uto espiraorhi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
 2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
-3. esrao espira co irteseeso espira co orpiipo pirapirahi nuo pinepiraorhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
+3. esrao espira naan irteseeso espira naan orpiipo pirapirahi nuo pinepiraorhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
 1. se ha orri or tate. tuuto orpiraorhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
-1. sonu cout hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
-2. couto ir tapira. : 너는 무엇에 위치하는 것이다.
+1. sonu naanut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
+2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.
 3. ar uto irpira. : 그 자는 무엇이다.
-4. cout hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
+4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.

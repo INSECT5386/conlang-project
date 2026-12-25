@@ -84,10 +84,12 @@
 * **so** : 공적인, 접근할 수 있는, 공개된, 출시(출판)된, 개방된 / 앞, 과거
   * os : 사적인, 접근할 수 없는, 비공개된, 폐쇄된, 숨겨진 / 뒤, 미래
 * **na** : 더 우월한, 개선된, 발전한, 곧은, 승리한 / 위
-  * nara : 자유로운, 능동적인
   * napine : 쌓인, 누적된
+  * nara : 자유로운, 능동적인
+    * 접미사형 : 의무가 없다
   * an : 더 열등한, 쇠퇴한, 망쳐진, 꺾인(부러진), 패배한 / 아래
     * anra : 종속된, 수동적인, 조종당하는, 지배받는, 사용되는
+      * 접미사형 : 의무가 있다
   * naan : 무승부의, 대등한 / 옆
     * naanne : 신뢰할 수 있는, 신뢰받는 / 진실, 현실, 사실
     * naanen : 신뢰할 수 없는, 거짓된 / 거짓, 비현실, 환상, 환각, 꿈
@@ -185,15 +187,15 @@
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (or/oren) | -piraor 해야 한다 (명령) | -piaror 하지 말라 (금지) | -piraoren 의무가 없다 (면제) | -piaroren 안 할 의무가 없다 (허용) |
+| 의무 (anra/nara) | -piraanra 해야 한다 (명령) | -piaanra 하지 말라 (금지) | -piranara 의무가 없다 (면제) | -piarnara 안 할 의무가 없다 (허용) |
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1
-1. na sepinu hon tu neri. tu hon ra uto espiraorhi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
+1. na sepinu hon tu neri. tu hon ra uto espiraanrahi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
 2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
-3. esrao espira naan irteseeso espira naan orpiipo pirapirahi nuo pinepiraorhi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
+3. esrao espira naan irteseeso espira naan orpiipo pirapirahi nuo pinepiraanrahi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
 * 예문-2
-1. se ha orri or tate. tuuto orpiraorhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
+1. se ha orri or tate. tuuto orpiraanrahi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri or hon tuuto anrapirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
 1. sonu naanut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.

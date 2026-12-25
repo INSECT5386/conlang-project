@@ -19,8 +19,8 @@
 * [A]o [B]pira[접미사].
 * [A]o [B]piar[접미사].
 1. 문장에서 o 와 pira/piar의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이고, 'o' 와 'pira' 가 없는 명사구는 이 규칙에서 제외되지만, 문장이 명사화된 경우는 규칙이 적용된다.
-2. 결합 순서 : [어근]-[pira/piar]-[양태 접미사]-[hi]
-3. A 자리에는 -hi nuo 구조를 통해 문장이 들어갈 수 있다.
+2. 결합 순서 : [어근]-[pira/piar]-[양태 접미사]-[ha]
+3. A 자리에는 -ha nuo 구조를 통해 문장이 들어갈 수 있다.
 4. B 자리에는 문장이 들어갈 수 없어 단문의 나열로 풀어쓴다.
 5. 문장 마지막에 'ha' 결합 후 'nuo (다음 문장)' 가 나온다면 'ha' 가 붙은 문장은 명사화되며 다음 문장의 'A' 로 쓰임.
 6. 이 언어는 순수 좌분지 통사 구조임.
@@ -42,7 +42,7 @@
 1. (문장 A) 와 (문장 B)는 이후 문장에서 하나의 요소로 처리됨.
 * '-ha' 구조는 직전의 문장까지만 받을 수 있지만 그 문장이 다른 문장을 'A' 로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
-1. 고유명사, 지역, 음식, 사람 이름은 '음차 + -hi [분류]' 로 사용한다.
+1. 고유명사, 지역, 음식, 사람 이름은 '음차 + -ha [분류]' 로 사용한다.
 2. m/ŋ -> n, p/b/v/f -> p, g/k -> c, l -> r, w -> u, j -> i, h -> 없어짐
 * ~ hon -- : ~ 에 의해 --
 * -o : 주제격
@@ -51,7 +51,7 @@
 * nura : 그 이유
 ## 사전
 * **se** : 존재하는 것 / 만들어진
-  * sepinu : 살아있는 것, 생물 / 살려진, 소생된
+  * sepinu : 살아있는 것 / 살려진, 소생된 / 생존
   * sene : 안정적인, 건강한, 교정된
   * es : 안(아니), 죽은 / 존재하지 않는 것, 0 / 삭제된, 죽여진
     * esra : 공격받은 / 폭력, 테러, 공격
@@ -207,16 +207,12 @@
 5. otuno tatepira. nurao irpira. : 바람은 이동하는 것이다. 그 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
 * 예문-3
-2. iporriutha es uto naranuha nu anpira. : 'iporriut' 라는 시체는 'naranu' 라는 장소 아래에 있다.
-3. nuunha ut hon arha uto naanepira naan arha ut hon seo nuun ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
-4. raha pine sonu irha ut hon se. narautha ut hon tuuto anrapira. : 이 단체에서 누군가에 의해 존재했던 것. 'naraut' 라는 자에 의해 모든 자는 지배받는 것이었다.
-5. narautha ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
-6. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nu ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-7. irha nu ta iporriutha ut hon orri. 'naha narautha ut hon nuuno napira. hou, tu hon ri. ticanu ta tuuto tateo esrapira naan tuuto tateo es naraha orpira naan tiacnu ta tuuto tateo tesenha tespira naan naha ut tate. tuut hon seha nuun. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
-8. arha nu ta iporriutha ut hon se. narautha uto naanseesha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. irha ut hon raha nuo senepiraanra.' : 그 곳에서 'iporriut' 라는 자에 의해 존재하는 것. 'naraut' 라는 자는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-9. arha ticanu pine ta iporriutha uto piha ut neri. 'es espira. es irtesees. piraha anrapiip. raha ' : 그 낮 단체에서 'iporriut' 라는 자에 의해 알려진 것.
-
-* 예문-3 : 자체 스토리 예문
-1. na sepinu hon tu neri. tu hon ra uto espiraanrahi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.
-2. nura. sonu ra ut hon tuut neri. : 그 이유. 과거에서 저 동족에 의해 우리에게 알려진 것
-3. esrao espira naan irteseeso espira naan anrapiipo pirapirahi nuo pinepiraanrahi orri. : 폭력은 없는 것이고 차별은 없는 것이고 의무의 크기는 같은 것인 상황은 다수이어야 한다는 생각
+1. iporriutha es uto naranuha nu anpira. : 'iporriut' 라는 시체는 'naranu' 라는 장소 아래에 있다.
+2. nuunha ut hon arha uto naannepira naan arha ut hon seo nuun ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+3. raha pine sonu ir ut hon se. narautha ut hon nuunha uto anrapira. : 이 단체에서 누군가에 의해 존재했던 것. 'naraut' 라는 자에 의해 모든 자는 지배받는 것이었다.
+4. narautha ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
+5. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nuo ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
+6. irha nu ta iporriutha ut hon orri. 'naha narautha ut hon nuuno napira. hou, tu hon ri. ticanu ta tuut tateo esrapira naan tuuto tateo es naraha orpira naan tiacnu ta tuuto tateo tesenha tespira naan naha ut tate. tuut hon seha nuun. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+7. arha nu ta iporriutha ut hon se. narautha uto naanseespiraha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. ir ut hon raha nuo senepiraanra.' : 그 곳에서 'iporriut' 라는 자에 의해 존재하는 것. 'naraut' 라는 자는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
+8. arha ticanu pine ta iporriutha ut hon piha ut neri. 'es esra. es irtesees. seneha sepinu. seneha nara.' : 그 낮 단체에서 'iporriut' 라는 자에 의해 알려진 것. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
+9. arha tiacnu ta narautha ut hon ir ut neri. 'naanut hon iporriutha uto espiraanra.' : 그 밤에서 'naraut' 라는 자에 의해 누군가에게 알려진 것. '너에 의해 iporriut 라는 자가 죽어야 한다.'

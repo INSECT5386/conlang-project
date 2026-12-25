@@ -190,7 +190,7 @@
 | 의무 (anra/nara) | -piraanra 해야 한다 (명령) | -piaranra 하지 말라 (금지) | -piranara 의무가 없다 (면제) | -piarnara 안 할 의무가 없다 (허용) |
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
-* 예문-1 : ipta 를 통해 단어의 다의성을 통제하는 방법에 대한 예문들
+* 예문-1 : 단어의 다의성을 통제하는 방법에 대한 예문들
 1. to pitao iptapira. : 돌에 박힌 것은 헐겁다.
 2. ar nerio iptapira. : 그 기록은 모호하다.
 3. tu hon nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.

@@ -187,7 +187,7 @@
 ---
 | 양태 축 | pira + 긍정 접미사 | piar + 긍정 접미사 | pira + 부정 접미사 | piar + 부정 접미사 |
 |---|---|---|---|---|
-| 의무 (anra/nara) | -piraanra 해야 한다 (명령) | -piaanra 하지 말라 (금지) | -piranara 의무가 없다 (면제) | -piarnara 안 할 의무가 없다 (허용) |
+| 의무 (anra/nara) | -piraanra 해야 한다 (명령) | -piaranra 하지 말라 (금지) | -piranara 의무가 없다 (면제) | -piarnara 안 할 의무가 없다 (허용) |
 | 가능성 (ne/en) | -pirane 가능성/능력/자격이 있다 (허가) | -piarne 안 할 가능성/능력/자격이 있다 (자유) | -piraen 가능성/능력/자격이 없다 (불가, 불허) | -piaren 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -pirarite 하고 싶다(원함) | | -pirairte 하기 싫다(원하지 않음) | |
 * 예문-1

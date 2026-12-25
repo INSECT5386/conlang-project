@@ -208,7 +208,7 @@
 6. unotnuo irpira. : 비 상황은 무엇이다.
 * 예문-3
 1. iporriutha es uto naranuha nu anpira. : 'iporriut' 라는 시체는 'naranu' 라는 장소 아래에 있다.
-2. nuunha ut hon arha uto naannepira naan arha ut hon seo nuun ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+2. nuunha ut hon arha uto naannepira naan arha ut hon seo nuunha ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 3. raha pine sonu ir ut hon se. narautha ut hon nuunha uto anrapira. : 이 단체에서 누군가에 의해 존재했던 것. 'naraut' 라는 자에 의해 모든 자는 지배받는 것이었다.
 4. narautha ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
 5. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nuo ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.

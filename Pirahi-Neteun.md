@@ -206,7 +206,7 @@
 1. se ha orri or tate. tuuto orpiraorhi nu. ne tuuto roorpiraritehi orri. : 인공 뇌에게 이동된 것. 우리가 노동해야 하는 상황. 안에서 우리는 놀고 싶다는 생각.
 2. ra orri hon se. se ha orri or hon tuuto orpirahi nu. : 이 생각이 만든 것. 인공 뇌가 우리를 지배하는 상황.
 * 예문-3
-1. osnu raut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
+1. sonu raut hon iro tespira. : 과거에서 너에 의해 먹힌 것은 무엇이다.
 2. rauto ir tapira. : 너는 무엇에 위치하는 것이다.
 3. ar uto irpira. : 그 자는 무엇이다.
 4. raut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.

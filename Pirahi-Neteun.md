@@ -214,7 +214,7 @@
 6. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nu ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
 7. irha nu ta iporriutha ut hon orri. 'naha narautha ut hon nuuno napira. hou, tu hon ri. ticanu ta tuuto tateo esrapira naan tuuto tateo es naraha orpira naan tiacnu ta tuuto tateo tesenha tespira naan naha ut tate. tuut hon seha nuun. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 8. arha nu ta iporriutha ut hon se. narautha uto naanseesha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. irha ut hon raha nuo senepiraanra.' : 그 곳에서 'iporriut' 라는 자에 의해 존재하는 것. 'naraut' 라는 자는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-
+9. arha ticanu pine ta iporriutha uto piha ut neri. 'es espira. es irtesees. piraha anrapiip. raha ' : 그 낮 단체에서 'iporriut' 라는 자에 의해 알려진 것.
 
 * 예문-3 : 자체 스토리 예문
 1. na sepinu hon tu neri. tu hon ra uto espiraanrahi piceun. : 더 우월한 생물에 의해 나에게 알려진 것. 나에 의해 이 동족은 죽여진 것이어야 한다는 소리.

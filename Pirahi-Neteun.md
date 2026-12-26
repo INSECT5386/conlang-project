@@ -178,7 +178,7 @@
   * otse : 물고기, 어류
   * unot : 비
   * acunot : 하늘에서 내리는 눈
-  * acunto : 우박
+  * acunnucur : 우박
   * unotra : 구름
   * otuncur : 바람
   * tiac : 밝고 차가운 것, 위성

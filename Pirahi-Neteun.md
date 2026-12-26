@@ -196,7 +196,7 @@
 * 예문-1 : 단어의 다의성을 통제하는 방법에 대한 예문들
 1. to pitao iptapira. : 돌에 박힌 것은 헐겁다.
 2. arha nerio iptapira. : 그 기록은 모호하다.
-3. tu hon nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
+3. tu hon arha nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
 4. iptaha orri hon esneha neri pitao tuut pitapirane. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문에 대한 예문들
 1. naanut hon iro tespira. : 너에 의해 먹힌 것은 무엇이다.

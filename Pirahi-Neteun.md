@@ -32,7 +32,7 @@
 3. 만약 '(행위 주체) hon A naan B ta A-o ripira' 의 구조로 쓰였다면 '(행위 주체)에 의해 A와 B 중에서 A가 선택된 것이다' 라는 뜻으로 해석됨.
 * 배치가 정해져있는 배경의 구조는 '(배경, 생략 가능) ne/en/ra/ar/so/os/na/an (문장)' 임.
 1. 만약 '(이전 문장)ha nu. ne (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 안에서, -의 방법으로, -라는 조건하에' 라는 뜻으로 해석됨.
-2. 만약 '(이전 문장)ha nu. en (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 밖에서, -상황이지만' 라는 뜻으로 해석됨.
+2. 만약 '(이전 문장)ha nu. en (문장)' 구조로 쓰였다면, '(이전 문장)의 상황 밖에서, -상황이지만, 그런데' 라는 뜻으로 해석됨.
 * 과거의 구조는 'sonu (문장)' 임.
 * 미래의 구조는 'osnu (문장)' 임.
 * 현재 시간이 현재이라면 생략됨.
@@ -47,7 +47,6 @@
 * ~ hon -- : ~ 에 의해 --
 * -o : 주제격
 * -ha : 수식 구분
-* hou : 그런데, 근데
 * nura : 그 이유
 ## 사전
 * **se** : 존재하는 것 / 만들어진
@@ -212,7 +211,7 @@
 3. raha pine sonu ir ut hon se. narautha ut hon nuunha uto anrapira. : 이 단체에서 누군가에 의해 존재했던 것. 'naraut' 라는 자에 의해 모든 자는 지배받는 것이었다.
 4. narautha ut hon orri. 'tuo nuun napira.' : 'naraut' 라는 자에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
 5. sonu narautha ut hon nuunha uto anseespira naan arha ut hon nuunha nuo ippitatepira. : 'naraut' 라는 자에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-6. ir nu ta iporriutha ut hon orri. 'naha narautha ut hon nuuno napira. hou, tu hon ri. ticanu ta tuut tateo esrapira naan tuut tateo es naraha orpira naan tiacnu ta tuut tateo tesenha tespira naan naha ut tate. tuut hon seha nuun. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+6. ir nu ta iporriutha ut hon orri. 'naha narautha ut hon nuuno napiraha nu. en tu hon ri. ticanu ta tuut tateo esrapira naan tuut tateo es naraha orpira naan tiacnu ta tuut tateo tesenha tespira naan naha ut tate. tuut hon seha nuun. nurao irpira.' : 어느 곳에서 'iporriut' 라는 자에 의해 생각된 것. '우월한 naraut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 7. arha nu ta iporriutha ut hon se. narautha uto naanseespiraha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. ir ut hon raha nuo senepiraanra.' : 그 곳에서 'iporriut' 라는 자에 의해 존재하는 것. 'naraut' 라는 자는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
 8. arha ticanu pine ta iporriutha ut hon piha ut neri. 'es esra. es irtesees. seneha sepinu. seneha nara.' : 그 낮 단체에서 'iporriut' 라는 자에 의해 알려진 것. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
 9. arha tiacnu ta narautha ut hon ir ut neri. 'naanut hon iporriutha uto espiraanra.' : 그 밤에서 'naraut' 라는 자에 의해 누군가에게 알려진 것. '너에 의해 iporriut 라는 자가 죽어야 한다.'

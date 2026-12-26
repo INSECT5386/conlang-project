@@ -82,18 +82,18 @@
 * **so** : 공적인, 접근할 수 있는, 공개된, 출시(출판)된, 개방된 / 앞, 과거
   * os : 사적인, 접근할 수 없는, 비공개된, 폐쇄된, 숨겨진 / 뒤, 미래
 * **na** : 더 우월한, 개선된, 발전한, 곧은, 승리한 / 위
-  * nasees : 우대받는, 고평가된
+  * ipna : 우대받는, 고평가된
   * napine : 쌓인, 누적된
   * nahon : 자유로운, 능동적인
     * 접미사형 : 의무가 없다
   * an : 더 열등한, 쇠퇴한, 망쳐진, 꺾인(부러진), 패배한 / 아래
-    * ansees : 하대받는, 저평가된
+    * ipan : 하대받는, 저평가된
     * anhon : 종속된, 수동적인, 조종당하는, 지배받는, 사용되는, 강제적인
       * 접미사형 : 의무가 있다
   * naan : 무승부의, 대등한 / 옆
     * naancur : 신뢰할 수 있는, 신뢰받는 / 진실, 현실, 사실
     * esnaancur : 신뢰할 수 없는, 거짓된 / 거짓, 비현실, 환상, 환각, 꿈
-    * naansees : 의심받는, 이상한
+    * ipnaan : 의심받는, 이상한
 * **ro** : 잠자는 것, 휴식하는 것
   * or : 활동적인, 활발한 / 노동하는 것, 일하는 것 / 역할, 직업, 행동(행위)
   * roor : 노는, 즐기는 / 놀이, 예술, 게임
@@ -209,8 +209,8 @@
 2. nuunha ut hon arha uto naancurpira naan arha ut hon seo nuunha ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 3. raha pine sonu ir ut hon se. nahonut hon nuunha uto anhonpira. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
 4. nahonut hon orri. 'tuo nuun napira.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
-5. sonu nahonut hon nuunha uto anseespira naan arha ut hon nuunha nuo ippitatepira. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
+5. sonu nahonut hon nuunha uto ipanpira naan arha ut hon nuunha nuo ippitatepira. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
 6. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno napiraha nu. en tu hon ri. ticanu ta tuut tateo eshonpira naan tuut tateo es nahonha orpira naan tiacnu ta tuut tateo estescurha tespira naan naha ut tate. tuut hon seha nuun. nuhono irpira.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
-7. arha nu ta iporriut hon se. nahonuto naanseespiraha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. ir ut hon raha nuo securpiraanhon.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
+7. arha nu ta iporriut hon se. nahonuto ipnaanpiraha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. ir ut hon raha nuo securpiraanhon.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
 8. arha ticanu pine ta iporriut hon piha ut neri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 알려진 것. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
 9. arha tiacnu ta nahonut hon ir ut neri. 'naanut hon iporriuto espiraanhon.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 것. '너에 의해 iporriut는 죽어야 한다.'

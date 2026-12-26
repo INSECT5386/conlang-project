@@ -131,11 +131,12 @@
     * tipiip : 밝기
     * rapiip : 가까운 정도, 유사도
     * arpiip : 차이
-* **to** : 단단한 / 돌, 바위
-  * ot : 흐르는, 쏟아지는 / 액체
-  * ipto : 무른 / 흙, 모래, 가루, 먼지
+* **ot** : 흐르는, 쏟아지는 / 액체
 * **nu** : 땅, 장소, 상황
+  * nucur : 단단한 / 고체
+  * ipnucur : 무른 / 흙, 모래, 먼지, 가루
   * un : 하늘
+  * uncur : 기체, 냄새, 공기
   * nuun : 세계, 세상, 우주, 모든 것
 * **ti** : 밝은, 흰 / 빛
   * tisees : 흐린 것, 빛이 그리 밝지 않은 것, 회색
@@ -178,8 +179,7 @@
   * acunot : 하늘에서 내리는 눈
   * acunto : 우박
   * unotra : 구름
-  * ipun : 기체, 냄새
-  * otun : 바람
+  * otuncur : 바람
   * tiac : 밝고 차가운 것, 위성
   * tica : 밝고 뜨거운 것, 항성
   * secur orri : 의학
@@ -190,7 +190,7 @@
 | 가능성 (cur/es cur) | -curpira 가능성/능력/자격이 있다 (허가) | -curpiar 안 할 가능성/능력/자격이 있다 (자유) | es -curpira 가능성/능력/자격이 없다 (불가, 불허) | es -curpiar 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -ritepira 하고 싶다(원함) | | -irtepira 하기 싫다(원하지 않음) | |
 * 예문-1 : 단어의 다의성을 통제하는 방법에 대한 예문들
-1. to pitao iptapira. : 돌에 박힌 것은 헐겁다.
+1. nucur pitao iptapira. : 고체에 박힌 것은 헐겁다.
 2. arha nerio iptapira. : 그 기록은 모호하다.
 3. tu hon arha nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
 4. iptaha orri hon escurha neri pitao tuut pitacurpira. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
@@ -199,7 +199,7 @@
 2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.
 3. arha uto irpira. : 그 자는 무엇이다.
 4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
-5. otuno tatepira. nuhono irpira. : 바람은 이동하는 것이다. 상황의 이유는 무엇이다.
+5. otuncuro tatepira. nuhono irpira. : 바람은 이동하는 것이다. 상황의 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
 * 예문-3
 1. iporriutha es uto nahonnuha nu anpira. nuunha ut hon arha uto naancurpira naan arha ut hon seo nuunha ut pitapira. : 'iporriut' 라는 시체는 'nahonnu' 라는 장소 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.

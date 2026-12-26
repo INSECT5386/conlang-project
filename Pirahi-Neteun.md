@@ -160,8 +160,8 @@
     * piset : 구토할 정도로 더러운, 악한, 추악한
     * ipset : 징그러운, 기괴한, 미친
 * **si** : 잘린, 찢긴, 풀린 / 조각, 일부분
-  * siracur : 날카로운
-  * essiracur : 무딘
+  * sihoncur : 날카로운
+  * essihoncur : 무딘
   * site : 베인 것, 할퀴어진 것
   * is : 붙여진 것, 꿰매진 것, 묶인 것
   * ipsi : 갈린 것, 긁힌 것

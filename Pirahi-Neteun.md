@@ -189,7 +189,7 @@
 ---
 | 양태 축 | 긍정 접미사 + pira | 긍정 접미사 + piar | 부정 접미사 + pira | 부정 접미사 + piar |
 |---|---|---|---|---|
-| 의무 (anhon/nahon) | -anhonpira 해야 한다 (명령) | -anhonpiar 하지 말라 (금지) | -nahonpira 의무가 없다 (면제) | -piarnahon 안 할 의무가 없다 (허용) |
+| 의무 (anhon/nahon) | -anhonpira 해야 한다 (명령) | -anhonpiar 하지 말라 (금지) | -nahonpira 의무가 없다 (면제) | -nahonpiar 안 할 의무가 없다 (허용) |
 | 가능성 (cur/es cur) | -curpira 가능성/능력/자격이 있다 (허가) | -curpiar 안 할 가능성/능력/자격이 있다 (자유) | es -curpira 가능성/능력/자격이 없다 (불가, 불허) | es -curpiar 안 할 가능성/능력/자격이 없다 (필연, 강제) |
 | 원함(rite/irte) | -ritepira 하고 싶다(원함) | | -irtepira 하기 싫다(원하지 않음) | |
 * 예문-1 : 단어의 다의성을 통제하는 방법에 대한 예문들

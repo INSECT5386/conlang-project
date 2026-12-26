@@ -202,12 +202,11 @@
 5. otuno tatepira. nuhono irpira. : 바람은 이동하는 것이다. 상황의 이유는 무엇이다.
 6. unotnuo irpira. : 비 상황은 무엇이다.
 * 예문-3
-1. iporriutha es uto nahonnuha nu anpira. : 'iporriut' 라는 시체는 'nahonnu' 라는 장소 아래에 있다.
-2. nuunha ut hon arha uto naancurpira naan arha ut hon seo nuunha ut pitapira. : 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
-3. raha pine sonu ir ut hon se. nahonut hon nuunha uto anhonpira. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
-4. nahonut hon orri. 'tuo nuun napira.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
-5. sonu nahonut hon nuunha uto ipanpira naan arha ut hon nuunha nuo ippitatepira. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-6. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno napiraha nu. en tu hon ri. ticanu ta tuut tateo eshonpira naan tuut tateo es nahonha orpira naan tiacnu ta tuut tateo estescurha tespira naan naha ut tate. tuut hon seha nuun. nuhono irpira.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
-7. arha nu ta iporriut hon se. nahonuto ipnaanpiraha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. ir ut hon raha nuo securanhonpira.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-8. arha ticanu pine ta iporriut hon piha ut neri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 알려진 것. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
-9. arha tiacnu ta nahonut hon ir ut neri. 'naanut hon iporriuto esanhonpira.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 것. '너에 의해 iporriut는 죽어야 한다.'
+1. iporriutha es uto nahonnuha nu anpira. nuunha ut hon arha uto naancurpira naan arha ut hon seo nuunha ut pitapira. : 'iporriut' 라는 시체는 'nahonnu' 라는 장소 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+2. raha pine sonu ir ut hon se. nahonut hon nuunha uto anhonpira. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
+3. nahonut hon orri. 'tuo nuun napira.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
+4. sonu nahonut hon nuunha uto ipanpira naan arha ut hon nuunha nuo ippitatepira. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
+5. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno napiraha nu. en tu hon ri. ticanu ta tuut tateo eshonpira naan tuut tateo es nahonha orpira naan tiacnu ta tuut tateo estescurha tespira naan naha ut tate. tuut hon seha nuun. nuhono irpira.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 죽은 자유(자유롭지 못한) 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+6. arha nu ta iporriut hon se. nahonuto ipnaanpiraha nu. ne arha ut hon seha orri. 'raha nuo pisetpira. ir ut hon raha nuo securanhonpira.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황의 안에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
+7. arha ticanu pine ta iporriut hon piha ut neri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 알려진 것. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
+8. arha tiacnu ta nahonut hon ir ut neri. 'naanut hon iporriuto esanhonpira.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 것. '너에 의해 iporriut는 죽어야 한다.'

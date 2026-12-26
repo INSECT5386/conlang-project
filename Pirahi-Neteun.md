@@ -168,7 +168,7 @@
   * ipsi : 갈린, 긁힌
   * sicur : 부드러운
   * essicur : 질긴
-  * escur si : 찢긴
+  * escur si : 찢긴, 터진
 * **기초 합성어**
   * ipnu : 단기간
   * pinu : 장기간

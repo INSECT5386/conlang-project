@@ -124,7 +124,6 @@
 * **ot** : 흐르는, 쏟아지는 / 액체
 * **nu** : 땅, 장소, 상황
   * nupiip : 넓이, 기간
-  * si nupiip : 굵은/두꺼운 정도
   * nucur : 단단한 / 고체
     * nucurpiip : 밀도
   * ipnucur : 무른 / 흙, 모래, 먼지, 가루
@@ -157,6 +156,8 @@
     * piset : 구토할 정도로 더러운, 악한, 추악한
     * ipset : 징그러운, 기괴한, 미친
 * **si** : 잘리는, 나뉘는 / 조각, 일부분
+  * sinu : 단면
+    * sinupiip : 굵은/두꺼운 정도
   * sihoncur : 날카로운
   * essihoncur : 무딘
   * site : 베이는, 할퀴어지는

@@ -202,11 +202,11 @@
 5. ir hon otuncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. unotnuo irsa. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. iporriutha es uto nahonnu ansa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut ta pitasa. : 'iporriut' 라는 시체는 'nahonnu' 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+1. iporriutha es uto nahonnuha an tasa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut ta pitasa. : iporriut 라는 시체는 nahonnu의 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine ta ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
-3. nahonut hon orri. 'tuo nuun nasa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
+3. nahonut hon orri. 'tuo nuunha na tasa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
 4. sonu ta nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-5. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno nasa. orri en, tu hon ri. ticanu ta tuut tateo eshonsa naan tuut tateo es nahonha orsa naan tiacnu ta tuut tateo tesrucha tessa naan naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 자유롭지 못한 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+5. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno na tasa. orri en, tu hon ri. ticanu ta tuut tateo eshonsa naan tuut tateo es nahonha orsa naan tiacnu ta tuut tateo tesrucha tessa naan naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 자유롭지 못한 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 6. arha nu ta iporriut hon se. nahonuto ipnaansaha nu ta arha ut hon seha orri. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
 7. arha ticanu pine ta iporriut hon ut tateha ri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
 8. arha tiacnu ta nahonut hon ir ut tateha ri. 'naanut hon iporriuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 iporriut는 죽어야 한다.'

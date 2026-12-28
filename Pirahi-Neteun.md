@@ -47,10 +47,10 @@
 * **hon** : 이유, 원인, 시작 / 에 의해, 때문에, 에서 시작하여
   * noh : 결과, 결론, 끝 / 까지
 * **cur** : 용도로 적합한, 가공된, 가능해진 / 가능성, 능력, 힘, 권한(자격)
-* **se** : 존재하는, 만들어진
+* **se** : 존재하는, 만들어진 / 긍정 의사 표현
   * sepinu : 살아있는 / 생존
   * secur : 안정적인, 건강한, 교정된
-  * es : 존재하지 않는, 죽은, 안(아니)
+  * es : 존재하지 않는, 죽은, 안(아니) / 부정 의사 표현
     * eshon : 공격받은 / 폭력, 테러, 공격
     * escur : 잘못된, 불안정한, 부서진
   * sees : 중간 부정
@@ -192,13 +192,13 @@
 2. tu tate rio iptasa. : 나에게 주어진 정보는 모호한 것이다.
 3. osnu ta tu hon arha rio iptasa : 미래 나에 의해 그 정보는 교란될 것이다.
 4. iptaha orri hon escurha pitao tuut ta pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
-* 예문-2 : 질문과 의문
-1. naanut hon iro tessa. : 너에 의해 먹힌 것은 무엇이다.
-2. naanuto ir tasa. : 너는 무엇에 위치하는 것이다.
-3. arha uto irsa. : 그 자는 무엇이다.
-4. naanut hon rio irsa. : 너에 의해 감지된 것은 무엇이다.
-5. ir hon otuncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다.
-6. unotnuo irsa. : 비 상황은 무엇이다.
+* 예문-2 : 질문과 의문문
+1. naanut hon iro tessa. : 너에 의해 먹힌 것은 무엇이다(너는 뭘 먹었니?).
+2. naanuto ir tasa. : 너는 무엇에 위치하는 것이다(너는 어디에 있니?).
+3. arha uto irsa. : 그 자는 무엇이다(그 자는 누구니?).
+4. naanut hon rio irsa. : 너에 의해 감지된 것은 무엇이다(너는 뭘 감지했니?).
+5. ir hon otuncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
+6. unotnuo irsa. : 비 상황은 무엇이다(비는 언제 오니?).
 * 예문-3
 1. iporriutha es uto nahonnu ansa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut ta pitasa. : 'iporriut' 라는 시체는 'nahonnu' 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine ta ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.

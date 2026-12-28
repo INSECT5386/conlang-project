@@ -180,7 +180,7 @@
 |---|---|---|
 | 의무 (anhon/nahon) | -anhonpira 해야 한다 (명령) | -nahonpira 의무가 없다 (면제) |
 | 가능성 (cur/es cur) | -curpira 가능성/능력/자격이 있다 (허가) | es -curpira 할 가능성/능력/자격이 없다 (불가, 불허) |
-| 원함(rite/irte) | -ritepira 하고 싶다(원함) | | -irtepira 하기 싫다(원하지 않음) | |
+| 원함(rite/irte) | -ritepira 하고 싶다(원함) | -irtepira 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법에 대한 예문들
 1. nucur pitao iptapira. : 고체에 박힌 것은 헐겁다.
 2. arha nerio iptapira. : 그 기록은 모호하다.

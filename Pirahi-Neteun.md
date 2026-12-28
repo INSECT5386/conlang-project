@@ -192,7 +192,7 @@
 * 예문-1 : 단어의 다의성을 통제하는 방법
 1. sonu nahonnu ta tu hon nucur ta pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
 2. tu tateha rio iptasa. : 나에게 주어진 정보는 모호한 것이다.
-3. osnu ta tu hon arha rio iptasa : 미래 나에 의해 그 정보는 교란될 것이다.
+3. osnu ta tu hon arha rio iptasa. : 미래 나에 의해 그 정보는 교란될 것이다.
 4. iptaha orri hon escurha pitao tuut ta pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문문
 1. naanut hon iro tessa. : 너에 의해 먹히는 것은 무엇이다(너는 뭘 먹니?).

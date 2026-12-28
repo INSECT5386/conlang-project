@@ -47,6 +47,7 @@
 * **hon** : 이유, 원인, 시작 / 에 의해, 때문에, 에서 시작하여
   * noh : 결과, 결론, 끝 / 까지
 * **cur** : 용도로 적합한, 가공된, 가능해진 / 가능성, 능력, 힘, 권한(자격)
+  * ruc : 용도로 부적합한 / 불가능성, 무능력, 권한(자격) 없음
 * **se** : 존재하는, 만들어진 / 긍정 의사 표현
   * sepinu : 살아있는 / 생존
   * secur : 안정적인, 건강한, 교정된
@@ -150,7 +151,7 @@
 * **tes** : 먹히는, 삼켜지는 / 음식
   * teste : 씹히는, 깨물리는
   * tescur : 먹을 만한, 식용 가능한
-  * estescur : 먹을 수 없는, 독성의
+  * tesruc : 먹을 수 없는, 독성의
   * entes : 핥아지는, 겉이 먹히는
   * set : 뱉어지는, 토해내는, 더러운, 오염된 / 오염, 폐기물
     * piset : 구토할 정도로 더러운, 악한, 추악한
@@ -185,7 +186,7 @@
 | 양태 축 | 긍정 접미사 + sa | 부정 접미사 + sa |
 |---|---|---|
 | 의무 (anhon/nahon) | -anhonsa 해야 한다 (명령) | -nahonsa 의무가 없다 (면제) |
-| 가능성 (cur/es cur) | -cursa 가능성/능력/자격이 있다 (허가) | es -cursa 할 가능성/능력/자격이 없다 (불가, 불허) |
+| 가능성 (cur/ruc) | -cursa 가능성/능력/자격이 있다 (허가) | -rucsa 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
 1. sonu nahonnu ta tu hon nucur ta pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
@@ -204,7 +205,7 @@
 2. sonu raha pine ta ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
 3. nahonut hon orri. 'tuo nuun nasa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
 4. sonu ta nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-5. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno nasa. orri en, tu hon ri. ticanu ta tuut tateo eshonsa naan tuut tateo es nahonha orsa naan tiacnu ta tuut tateo estescurha tessa naan naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 자유롭지 못한 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+5. ir nu ta iporriut hon orri. 'naha nahonut hon nuuno nasa. orri en, tu hon ri. ticanu ta tuut tateo eshonsa naan tuut tateo es nahonha orsa naan tiacnu ta tuut tateo tesrucha tessa naan naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 더 우월해진 것이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리에게 이동된 것은 공격이고 우리에게 이동된 것은 자유롭지 못한 작업이고 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 6. arha nu ta iporriut hon se. nahonuto ipnaansaha nu ta arha ut hon seha orri. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
 7. arha ticanu pine ta iporriut hon ut tate ri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
 8. arha tiacnu ta nahonut hon ir ut tate ri. 'naanut hon iporriuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 iporriut는 죽어야 한다.'

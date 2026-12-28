@@ -196,7 +196,7 @@
 5. ir hon otuncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다.
 6. unotnuo irsa. : 비 상황은 무엇이다.
 * 예문-3
-1. iporriutha es uto nahonnu ansa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut pitasa. : 'iporriut' 라는 시체는 'nahonnu' 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+1. iporriutha es uto nahonnu ansa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut ta pitasa. : 'iporriut' 라는 시체는 'nahonnu' 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine ta ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
 3. nahonut hon orri. 'tuo nuun nasa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 우월한 것이다.'
 4. sonu ta nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.

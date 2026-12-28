@@ -182,10 +182,10 @@
 | 가능성 (cur/es cur) | -curpira 가능성/능력/자격이 있다 (허가) | es -curpira 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(rite/irte) | -ritepira 하고 싶다(원함) | -irtepira 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. nucur pitao iptapira. : 고체에 박힌 것은 헐겁다.
-2. arha nerio iptapira. : 그 기록은 모호하다.
-3. tu hon arha nerio iptapira. : 나에 의해 그 기록은 교란된 것이다.
-4. iptaha orri hon escurha neri pitao tuut pitacurpira. : 혼란스러운 생각에 의해 불안정한 기록된-박힌(규칙)은 우리에게 약속될 수 있다.
+1. sonu nahonnu ta tu hon nucur ta pitao iptapira. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
+2. tu tate rio iptapira. : 나에게 주어진 정보는 모호한 것이다.
+3. osnu ta tu hon arha rio iptapira : 미래 나에 의해 그 정보는 교란될 것이다.
+4. iptaha orri hon escurha pitao tuut ta pitacurpira. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문
 1. naanut hon iro tespira. : 너에 의해 먹힌 것은 무엇이다.
 2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.

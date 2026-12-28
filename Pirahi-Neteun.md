@@ -16,8 +16,8 @@
 3. 강세와 성조는 전부 없지만, 문장의 끝에서 길게 쉬며 띄어쓰기가 들어간 곳은 짧게 쉼.
 4. 탄설음 /ɾ/ 가 2개 겹치면 치경 전동음 /r/ 하나로 발음됨.
 * 감정 어휘를 만드는 경우에는 상황을 서술하고 해당 상황에 대한 자신의 평가를 내리는 식으로 서술한다.
-* ([원인] hon) [A]o [B][양태 접미사][pira][ha]
-1. 문장에서 o 와 pira의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이고, o 와 pira 가 없는 명사구는 이 규칙에서 제외되지만, 문장이 명사화된 경우는 규칙이 적용된다.
+* ([원인] hon) [A]o [B][양태 접미사][sa][ha]
+1. 문장에서 o 와 sa의 수는 항상 같으며, 둘의 개수가 다른 문장은 비문이고, o 와 sa 가 없는 명사구는 이 규칙에서 제외되지만, 문장이 명사화된 경우는 규칙이 적용된다.
 2. A 자리에는 명사화된 문장이 들어갈 수 있지만, B 자리에는 문장이 들어갈 수 없어 단문의 나열로 풀어쓴다.
 3. 문장 마지막에 'ha' 결합 후 nu 가 나온다면 'ha' 가 붙은 문장은 명사화됨.
 4. '-ha' 구조는 직전의 문장까지만 받을 수 있지만 그 문장이 다른 문장을 구성 요소로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
@@ -25,8 +25,8 @@
 * [시간, 현재라면 생략] [위치] [ta, ne, ra, so, na/at, en, ar, os, an]
 * (이전 문장)ha nu [ta/at]
 1. 만약 'A naan B ta' 구조로 쓰였다면 'A와 B 사이에' 라는 뜻으로 해석됨.
-2. 만약 'A naan B ta A-o (형용사적 의미)pira' 의 구조로 쓰였다면, 'A는 B보다 더 (형용사적 의미)한 것이다' 라는 뜻으로 해석됨.
-3. 만약 '(행위 주체) hon A naan B ta A-o ripira' 의 구조로 쓰였다면 '(행위 주체)에 의해 A와 B 중에서 A가 선택된 것이다' 라는 뜻으로 해석됨.
+2. 만약 'A naan B ta A-o (형용사적 의미)sa' 의 구조로 쓰였다면, 'A는 B보다 더 (형용사적 의미)한 것이다' 라는 뜻으로 해석됨.
+3. 만약 '(행위 주체) hon A naan B ta A-o risa' 의 구조로 쓰였다면 '(행위 주체)에 의해 A와 B 중에서 A가 선택된 것이다' 라는 뜻으로 해석됨.
 * 이동의 구조는 '(목적지, 대상) tate' 임.
 * 병렬로 연결된 문장의 구조는 '(문장 A) naan (문장 B)' 임.
 1. (문장 A) 와 (문장 B)는 이후 문장에서 하나의 요소로 처리됨.
@@ -177,23 +177,23 @@
   * tica : 밝고 뜨거운 것, 항성
   * secur orri : 의학
 ---
-| 양태 축 | 긍정 접미사 + pira | 부정 접미사 + pira |
+| 양태 축 | 긍정 접미사 + sa | 부정 접미사 + sa |
 |---|---|---|
-| 의무 (anhon/nahon) | -anhonpira 해야 한다 (명령) | -nahonpira 의무가 없다 (면제) |
-| 가능성 (cur/es cur) | -curpira 가능성/능력/자격이 있다 (허가) | es -curpira 할 가능성/능력/자격이 없다 (불가, 불허) |
-| 원함(rite/irte) | -ritepira 하고 싶다(원함) | -irtepira 하기 싫다(원하지 않음) |
+| 의무 (anhon/nahon) | -anhonsa 해야 한다 (명령) | -nahonsa 의무가 없다 (면제) |
+| 가능성 (cur/es cur) | -cursa 가능성/능력/자격이 있다 (허가) | es -cursa 할 가능성/능력/자격이 없다 (불가, 불허) |
+| 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. sonu nahonnu ta tu hon nucur ta pitao iptapira. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
-2. tu tate rio iptapira. : 나에게 주어진 정보는 모호한 것이다.
-3. osnu ta tu hon arha rio iptapira : 미래 나에 의해 그 정보는 교란될 것이다.
-4. iptaha orri hon escurha pitao tuut ta pitacurpira. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+1. sonu nahonnu ta tu hon nucur ta pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
+2. tu tate rio iptasa. : 나에게 주어진 정보는 모호한 것이다.
+3. osnu ta tu hon arha rio iptasa : 미래 나에 의해 그 정보는 교란될 것이다.
+4. iptaha orri hon escurha pitao tuut ta pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문
-1. naanut hon iro tespira. : 너에 의해 먹힌 것은 무엇이다.
-2. naanuto ir tapira. : 너는 무엇에 위치하는 것이다.
-3. arha uto irpira. : 그 자는 무엇이다.
-4. naanut hon rio irpira. : 너에 의해 감지된 것은 무엇이다.
-5. ir hon otuncuro tatepira. : 무엇에 의해 바람은 이동하는 것이다.
-6. unotnuo irpira. : 비 상황은 무엇이다.
+1. naanut hon iro tessa. : 너에 의해 먹힌 것은 무엇이다.
+2. naanuto ir tasa. : 너는 무엇에 위치하는 것이다.
+3. arha uto irsa. : 그 자는 무엇이다.
+4. naanut hon rio irsa. : 너에 의해 감지된 것은 무엇이다.
+5. ir hon otuncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다.
+6. unotnuo irsa. : 비 상황은 무엇이다.
 * 예문-3
 1. iporriutha es uto nahonnu anpira. nuunha ut hon arha uto naancurpira naan arha ut hon seo nuunha ut pitapira. : 'iporriut' 라는 시체는 'nahonnu' 아래에 있다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine ta ir ut hon se. nahonut hon nuunha uto orpira. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.

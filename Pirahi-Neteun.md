@@ -19,8 +19,8 @@
 * -o : 주제격
 * -ha : 수식 구분
 * 단어를 조어하는 경우에는 'ha' 없이 어근을 나열함.
-1. secur nerint : 건강 학문, 의학 [옳음]
-2. securha nerint : 건강한 학문 [틀림]
+1. secur nerin : 건강 학문, 의학 [옳음]
+2. securha nerin : 건강한 학문 [틀림]
 3. eshonha roor ut : 공격받은 (노는 사람)
 * 감정 어휘를 만드는 경우에는 상황을 서술하고 해당 상황에 대한 자신의 평가를 내리는 식으로 서술한다.
 * ([원인] hon) [A]o [B][양태 접미사][sa]([ha])
@@ -124,10 +124,10 @@
   * rite : 뒤쫓히는 / 목표, 소원
   * ir : 감지되지 않은 / 무엇
     * irte : 기피된, 피해진
-* **rint** : 기록되는, 그려지는 / 기록물, 그림
-  * esrint : 소문, 구전
-  * nerint : 생각되는, 계산되는, 분석되는, 연구되는 / 사상, 학문, 생각
-  * osrint : 추정되는, 예상되는, 예측되는
+* **rin** : 기록되는, 그려지는 / 기록물, 그림
+  * esrin : 소문, 구전
+  * nerin : 생각되는, 계산되는, 분석되는, 연구되는 / 사상, 학문, 생각
+  * osrin : 추정되는, 예상되는, 예측되는
 * **sa** : 같은, 동일한
   * ipsa : 유사한, 베껴진, 모방된
     * ipsa piip : 유사도
@@ -223,7 +223,7 @@
 1. sonu nahonnu taha tu hon nucur taha pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
 2. tu tateha rio iptasa. : 나에게 주어진 정보는 모호한 것이다.
 3. osnu taha tu hon arha rio iptasa. : 미래 나에 의해 그 정보는 교란될 것이다.
-4. iptaha nerint hon escurha pitao tuut taha pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+4. iptaha nerin hon escurha pitao tuut taha pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문문
 1. naanut hon iro tessa. : 너에 의해 먹히는 것은 무엇이다(너는 뭘 먹니?).
 2. naanuto ir taha sesa. : 너는 무엇에 위치하는 것이다(너는 어디에 있니?).
@@ -232,11 +232,11 @@
 5. ir hon ot uncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. osrintuto nahonnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pitasa. : osrintut는 nahonnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
-3. sonu raha pine taha ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
-4. nahonut hon nerint. 'tuo nuun naha sesa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 더 우월한 존재이다.'
-5. sonu taha nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-6. ir nu taha osrintut hon nerint. 'nuun naha nahonut hon nuuno sonu naha sesa. orri enha tu hon ri. catinu taha tuuto eshonsa naan tuuto es nahonha orsa naan actinu taha tuut tateo tesrucha tessa naan tuut naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 osrintut에 의해 생각된 것. '모든 것보다 더 우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우리 보다 더 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
-7. arha nu taha osrintut hon se. nahonuto ipnaansaha nu taha arha ut hon seha nerint. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 osrintut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-8. arha catinu pine taha osrintut hon ut tateha ri. 'es eshon. es ipen. securha sepinu. securha nahon.' : 그 낮 단체에서 osrintut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
-9. arha actinu taha nahonut hon ir ut tateha ri. 'naanut hon osrintuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 osrintut는 죽어야 한다.'
+1. osrinuto nahonnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pitasa. : osrinut는 nahonnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+2. sonu raha pine taha ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
+3. nahonut hon nerin. 'tuo nuun naha sesa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 더 우월한 존재이다.'
+4. sonu taha nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
+5. ir nu taha osrinut hon nerin. 'nuun naha nahonut hon nuuno sonu naha sesa. nerin enha tu hon ri. catinu taha tuuto eshonsa naan tuuto es nahonha orsa naan actinu taha tuut tateo tesrucha tessa naan tuut naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 osrinut에 의해 생각된 것. '모든 것보다 더 우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우리 보다 더 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+6. arha nu taha osrinut hon se. nahonuto ipnaansaha nu taha arha ut hon seha nerin. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 osrinut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
+7. arha catinu pine taha osrinut hon ut tateha ri. 'es eshon. es ipen. securha sepinu. securha nahon.' : 그 낮 단체에서 osrinut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
+8. arha actinu taha nahonut hon ir ut tateha ri. 'naanut hon osrinuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 osrinut는 죽어야 한다.'

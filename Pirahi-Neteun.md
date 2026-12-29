@@ -64,16 +64,15 @@
   * es : 존재하지 않는, 죽은, 안(아니) / 부정 의사 표현
     * eshon : 공격받은 / 폭력, 테러, 공격
     * escur : 잘못된, 불안정한, 부서진
-  * sees : 중간 부정
-    * 조어 접미사형 : 와 반대되는 것과의 평균, 중간값, 불완전
+  * sees : 와 반대되는 것과의 평균, 중간값, 불완전
 * **ta** : 에 위치하는
   * tapinu : 거주하는, 기생하는
   * tate : 으로 이동되는(으로 옮겨지는, 에게 주어지는) / 이송
-    * tatepiip : 속도
+    * tate piip : 속도
   * pita : 박힌, 고정된, 약속된, 결정(결심)된 / 규칙, 못
   * pitate : 찔린, 뚫린, 파인 / 구멍, 구덩이
   * ippitate : 눌린, 통제된, 제압된, 억압된
-    * ippitatepiip : 무게, 억압된 정도
+    * ippitate piip : 무게, 억압된 정도
   * ipta : 모호한, 헐거운, 혼란스러운, 교란된 / 혼돈
   * at : 위치하지 않는
     * atpinu : 거주하지 않는, 기생하지 않는
@@ -94,14 +93,14 @@
     * osnu : 미래
 * **na** : 보다 더 우월한, 개선된, 발전한, 위에 위치하는
   * natate : 의 위로 이동되는, 보다 우월해지는
-  * napiip : 높이, 발전한 정도
+  * na piip : 높이, 발전한 정도
   * ipna : 우대받는, 고평가된
   * napine : 쌓인, 누적된
   * nahon : 풀린, 자유로운
     * 접미사형 : 의무가 없다
   * an : 보다 더 열등한, 쇠퇴한, 망쳐진, 아래에 위치하는
     * antate : 의 아래로 이동되는, 보다 열등해지는
-    * anpiip : 깊이, 쇠퇴한 정도
+    * an piip : 깊이, 쇠퇴한 정도
     * ipan : 하대받는, 저평가된
     * anhon : 묶인, 종속된, 의존하는 / 도구, 기계, 장치
       * 접미사형 : 의무가 있다
@@ -117,18 +116,18 @@
   * roor : 노는 / 놀이, 예술, 게임
 * **ri** : 감지되는, 느껴지는 / 정보
   * neri : 기록되는, 그려지는 / 기록물, 그림
-    * nerisees : 소문, 구전
+    * neri sees : 소문, 구전
   * orri : 생각되는, 계산되는, 분석되는, 연구되는 / 사상, 생각, 학문
     * iporri : 추정되는, 예상되는
   * rite : 뒤쫓히는 / 목표, 소원
   * ir : 감지되지 않은 / 무엇
     * irte : 기피된, 피해진
-      * irtesees : 소외된, 배척된, 차별받는 / 차별
+      * irte sees : 소외된, 배척된, 차별받는 / 차별
 * **sa** : 같은, 동일한
   * ipsa : 유사한, 베껴진, 모방된
-    * ipsapiip : 유사도
+    * ipsa piip : 유사도
   * as : 다른, 대체된
-    * aspiip : 차이
+    * as piip : 차이
 * **pa** : 서있는
   * ap : 누워있는
   * paap : 앉아있는
@@ -141,36 +140,35 @@
   * 조어 접두사형 : 크게, 많이, 강조
   * ip : 작은, 적은, 요약된, 축소된 / 어린 것
     * 조어 접두사형 : 작게, 조금, 약화
-  * piip : 크기, 개수
-    * 조어 접미사형 : -의 정도
+  * piip : 크기, 개수, 정도
 * **ot** : 흐르는, 쏟아지는 / 액체
 * **nu** : 땅, 장소, 상황
   * 조어 접미사형 : -땅, -시간
-  * nupiip : 넓이, 기간
+  * nu piip : 넓이, 기간
   * nucur : 단단한 / 고체
-    * nucurpiip : 밀도
+    * nucur piip : 밀도
   * ipnucur : 무른 / 흙, 모래, 먼지, 가루
   * un : 하늘
   * uncur : 기체, 냄새, 공기
   * nuun : 세계, 세상, 우주, 모든 것
 * **ti** : 밝은, 흰 / 빛
-  * tipiip : 밝기
-  * tisees : 흐린 것, 빛이 그리 밝지 않은 것, 회색
+  * ti piip : 밝기
+  * ti sees : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운, 검은 / 어둠
 * **ca** : 온도가 높은
   * 조어 접두사형 : 뜨거운, 뜨겁게
-  * capiip : 온도
-  * casees : 상온의
+  * ca piip : 온도
+  * ca sees : 상온의
   * ac : 온도가 낮은
     * 조어 접두사형 : 차가운, 차갑게
 * **te** : 구부려지는, 시도되는
   * 조어 접미사형 : 을 시도하다
   * pite : 꺾인(부러진), 패배한
-    * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
+    * pite piip : 각도, (싸움/승부 등에서) 불리한 정도
     * espite : 회전하는, 순환하는 / 구체, 구
   * et : 펴진, 곧은, 승리한
-    * etpiip : 우세한 정도
-  * etsees : 무승부의
+    * et piip : 우세한 정도
+  * et sees : 무승부의
 * **ce** : 기울어지는, 겨누어지는, 기대는
   * pice : 휘둘리는, 흔들리는
     * piceun : (소리가) 울리는 / 진동, 파동, 소리
@@ -184,15 +182,15 @@
     * ipset : 징그러운, 기괴한, 미친
 * **si** : 잘리는, 나뉘는 / 조각, 일부분
   * sinu : 단면
-    * sinupiip : 굵은/두꺼운 정도
+    * sinu piip : 굵은/두꺼운 정도
   * sihoncur : 날카로운
   * essihoncur : 무딘
   * site : 베이는, 할퀴어지는
   * is : 붙여진, 꿰매진
-    * ispiip : 점성, 끈적이는 정도
+    * is piip : 점성, 끈적이는 정도
   * ipsi : 갈리는, 긁히는
   * escursi : 찢기는, 터지는
-    * ipsipiip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
+    * ipsi piip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
   * sicur : 부드러운
   * essicur : 질긴
 * **기초 합성어**
@@ -235,5 +233,5 @@
 4. sonu taha nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
 5. ir nu taha iporriut hon orri. 'nuun naha nahonut hon nuuno sonu naha sesa. orri enha tu hon ri. catinu taha tuuto eshonsa naan tuuto es nahonha orsa naan actinu taha tuut tateo tesrucha tessa naan tuut naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '모든 것보다 더 우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우리 보다 더 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 6. arha nu taha iporriut hon se. nahonuto ipnaansaha nu taha arha ut hon seha orri. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-7. arha catinu pine taha iporriut hon ut tateha ri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
+7. arha catinu pine taha iporriut hon ut tateha ri. 'es eshon. es irte sees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
 8. arha actinu taha nahonut hon ir ut tateha ri. 'naanut hon iporriuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 iporriut는 죽어야 한다.'

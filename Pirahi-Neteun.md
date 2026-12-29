@@ -31,7 +31,7 @@
 5. 의문문을 표시하기 위한 별도 표지와 억양은 없다.
 * 위치/배경 : [시간, 현재라면 생략] [배경] ([위치 단어], -에)
 * (이전 문장)ha nu [위치 단어]
-* [위치 단어] 는 혼자 쓰일 수 없고 무조건적으로 [시간], [배경]과 함께 쓰임.
+* [위치 단어] 는 혼자 쓰일 수 없고 무조건적으로 [시간], [배경]과 함께 쓰이며 문장 종결 표지 '-sa' 와 주제격 표지 '-o' 와 결합할 수 없음.
 * 만약 'A naan B ta' 구조로 쓰였다면 'A와 B 사이에' 라는 뜻으로 해석됨.
 * 만약 'A naan B ta A-o (형용사적 의미)sa' 의 구조로 쓰였다면, 'A는 B보다 더 (형용사적 의미)한 것이다' 라는 뜻으로 해석됨.
 * 단, 'na', 'an' 처럼 이미 비교가 내장된 위치 단어는 '위치/배경' 과 같은 구조로 쓰임.
@@ -200,10 +200,10 @@
 | 가능성 (cur/ruc) | -cursa 가능성/능력/자격이 있다 (허가) | -rucsa 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. sonu nahonnu ta tu hon nucur ta pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
+1. sonu nahonnu ta tu hon nucur taha pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
 2. tu tateha rio iptasa. : 나에게 주어진 정보는 모호한 것이다.
-3. osnu ta tu hon arha rio iptasa. : 미래 나에 의해 그 정보는 교란될 것이다.
-4. iptaha orri hon escurha pitao tuut ta pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+3. osnu taha tu hon arha rio iptasa. : 미래 나에 의해 그 정보는 교란될 것이다.
+4. iptaha orri hon escurha pitao tuut taha pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문문
 1. naanut hon iro tessa. : 너에 의해 먹히는 것은 무엇이다(너는 뭘 먹니?).
 2. naanuto ir tasa. : 너는 무엇에 위치하는 것이다(너는 어디에 있니?).

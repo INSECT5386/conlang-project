@@ -42,8 +42,8 @@
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 [분류]' 로 사용한다.
 2. m/ŋ -> n, p/b/v/f -> p, g/k -> c, l -> r, w -> u, sh/z -> s, j/ch/d/th -> t, y -> i
-* orri ne A. ~. : 만약 A 이라면 ~
-* (이전 문장). orri en, ~ : 하지만, 그런데
+* orri neha A. ~. : 만약 A 이라면 ~
+* (이전 문장). orri enha ~ : 하지만, 그런데
 ## 사전
 * **hon** : 이유, 원인, 시작 / 에 의해, 때문에, 에서 시작하여
   * noh : 결과, 결론, 끝 / 까지
@@ -216,7 +216,7 @@
 2. sonu raha pine taha ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
 3. nahonut hon orri. 'tuo nuun naha sesa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 더 우월한 존재이다.'
 4. sonu taha nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-5. ir nu taha iporriut hon orri. 'naha nahonut hon nuuno sonu naha sesa. orri en, tu hon ri. ticanu taha tuuto eshonsa naan tuuto es nahonha orsa naan tiacnu taha tuut tateo tesrucha tessa naan naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+5. ir nu taha iporriut hon orri. 'naha nahonut hon nuuno sonu naha sesa. orri enha tu hon ri. ticanu taha tuuto eshonsa naan tuuto es nahonha orsa naan tiacnu taha tuut tateo tesrucha tessa naan naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 6. arha nu taha iporriut hon se. nahonuto ipnaansaha nu taha arha ut hon seha orri. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
 7. arha ticanu pine taha iporriut hon ut tateha ri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
 8. arha tiacnu taha nahonut hon ir ut tateha ri. 'naanut hon iporriuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 iporriut는 죽어야 한다.'

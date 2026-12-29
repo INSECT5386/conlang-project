@@ -147,10 +147,13 @@
   * tisees : 흐린 것, 빛이 그리 밝지 않은 것, 회색
   * it : 어두운, 검은 / 어둠
 * **ca** : 온도가 높은
+  * 조어 접두사형 : 뜨거운, 뜨겁게
   * capiip : 온도
   * casees : 상온의
   * ac : 온도가 낮은
+    * 조어 접두사형 : 차가운, 차갑게
 * **te** : 구부려지는, 시도되는
+  * 조어 접미사형 : 을 시도하다
   * pite : 꺾인(부러진), 패배한
     * pitepiip : 각도, (싸움/승부 등에서) 불리한 정도
     * espite : 회전하는, 순환하는 / 구체, 구
@@ -184,8 +187,10 @@
 * **기초 합성어**
   * ipnu : 단기간
   * pinu : 장기간
-  * tiacnu : 위성의 시간, 밤
-  * ticanu : 항성의 시간, 낮
+  * acti : 위성
+  * cati : 항성
+  * acti nu : 위성의 시간, 밤
+  * cati nu : 항성의 시간, 낮
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
   * otse : 물고기, 어류
@@ -194,8 +199,6 @@
   * acunnucur : 우박
   * unotra : 구름
   * otuncur : 바람
-  * tiac : 밝고 차가운 것, 위성
-  * tica : 밝고 뜨거운 것, 항성
 ---
 | 양태 축 | 긍정 접미사 + sa | 부정 접미사 + sa |
 |---|---|---|
@@ -219,7 +222,7 @@
 2. sonu raha pine taha ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
 3. nahonut hon orri. 'tuo nuun naha sesa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 더 우월한 존재이다.'
 4. sonu taha nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-5. ir nu taha iporriut hon orri. 'nuun naha nahonut hon nuuno sonu naha sesa. orri enha tu hon ri. ticanu taha tuuto eshonsa naan tuuto es nahonha orsa naan tiacnu taha tuut tateo tesrucha tessa naan tuut naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '모든 것보다 더 우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우리 보다 더 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
+5. ir nu taha iporriut hon orri. 'nuun naha nahonut hon nuuno sonu naha sesa. orri enha tu hon ri. cati nu taha tuuto eshonsa naan tuuto es nahonha orsa naan acti nu taha tuut tateo tesrucha tessa naan tuut naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 iporriut에 의해 생각된 것. '모든 것보다 더 우월한 nahonut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우리 보다 더 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
 6. arha nu taha iporriut hon se. nahonuto ipnaansaha nu taha arha ut hon seha orri. 'raha nuo pisetsa. ir ut hon raha nuo securanhonsa.' : 그 곳에서 iporriut에 의해 존재하는 것. nahonut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-7. arha ticanu pine taha iporriut hon ut tateha ri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
-8. arha tiacnu taha nahonut hon ir ut tateha ri. 'naanut hon iporriuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 iporriut는 죽어야 한다.'
+7. arha cati nu pine taha iporriut hon ut tateha ri. 'es eshon. es irtesees. securha sepinu. securha nahon.' : 그 낮 단체에서 iporriut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
+8. arha acti nu taha nahonut hon ir ut tateha ri. 'naanut hon iporriuto esanhonsa.' : 그 밤에서 nahonut에 의해 누군가에게 알려진 정보. '너에 의해 iporriut는 죽어야 한다.'

@@ -50,7 +50,9 @@
   * ar : 그것
     * piar : 그것들
 * **hon** : 이유, 원인, 시작 / 에 의해, 때문에, 에서 시작하여
+  * 조어 접미사형 : -의 이유
   * noh : 결과, 결론, 끝 / 까지
+  * 조어 접미사형 : -의 결과
 * **cur** : 가공된, 가능해진 / 가능성, 능력, 힘, 권한(자격)
   * 조어 접미사형 : 용도로 적합한
   * ruc : 용도로 부적합한 / 불가능성, 무능력, 권한(자격) 없음
@@ -193,14 +195,14 @@
   * cati : 항성
   * actinu : 위성의 시간, 밤
   * catinu : 항성의 시간, 낮
+  * un ot : 비
+  * acun ot : 하늘에서 내리는 눈
+  * acun nucur : 우박
+  * un othon : 구름
+  * ot uncur : 바람
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
   * otse : 물고기, 어류
-  * unot : 비
-  * acunot : 하늘에서 내리는 눈
-  * acunnucur : 우박
-  * unotra : 구름
-  * otuncur : 바람
 ---
 | 양태 축 | 긍정 접미사 + sa | 부정 접미사 + sa |
 |---|---|---|
@@ -217,8 +219,8 @@
 2. naanuto ir taha sesa. : 너는 무엇에 위치하는 것이다(너는 어디에 있니?).
 3. arha uto irsa. : 그 자는 무엇이다(그 자는 누구니?).
 4. naanut hon rio irsa. : 너에 의해 감지되는 것은 무엇이다(너는 뭘 감지하니?).
-5. ir hon otuncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
-6. unotnuo irsa. : 비 상황은 무엇이다(비는 언제 오니?).
+5. ir hon ot uncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
+6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
 1. iporriuto nahonnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pitasa. : iporriut는 nahonnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine taha ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.

@@ -69,11 +69,6 @@
   * tapinu : 거주하는, 기생하는
   * tate : 으로 이동되는(으로 옮겨지는, 에게 주어지는) / 이송
     * tate piip : 속도
-  * pita : 박힌, 고정된, 약속된, 결정(결심)된 / 규칙, 못
-  * pitate : 찔린, 뚫린, 파인 / 구멍, 구덩이
-  * ippitate : 눌린, 통제된, 제압된, 억압된
-    * ippitate piip : 무게, 억압된 정도
-  * ipta : 모호한, 헐거운, 혼란스러운, 교란된 / 혼돈
   * at : 위치하지 않는
     * atpinu : 거주하지 않는, 기생하지 않는
     * atte : 머무르는, 남아 있는, 유지된, 정지된
@@ -122,6 +117,11 @@
 * **ro** : 정적인 / 잠자는, 휴식하는
   * or : 활동적인, 활발한 / 노동하는, 일하는, 조종당하는, 지배받는, 사용되는 / 역할, 직업, 행동(행위)
   * roor : 노는 / 놀이, 예술, 게임
+* **pe** : 박힌, 고정된, 약속된, 결정(결심)된 / 규칙, 못
+  * pete : 찔린, 뚫린, 파인 / 구멍, 구덩이
+    * ippete : 눌린, 통제된, 제압된, 억압된
+    * ippiete piip : 무게, 억압된 정도
+  * ippe : 모호한, 헐거운, 혼란스러운, 교란된 / 혼돈
 * **ri** : 감지되는, 느껴지는 / 정보
   * rite : 뒤쫓히는 / 목표, 소원
   * ir : 감지되지 않은 / 무엇
@@ -222,10 +222,10 @@
 | 가능성 (cur/ruc) | -cursa 가능성/능력/자격이 있다 (허가) | -rucsa 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. sonu nahonnu taha tu hon nucur taha pitao iptasa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
-2. tu tateha rio iptasa. : 나에게 주어진 정보는 모호한 것이다.
-3. osnu taha tu hon arha rio iptasa. : 미래 나에 의해 그 정보는 교란될 것이다.
-4. iptaha nerin hon escurha pitao tuut taha pitacursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+1. sonu nahonnu taha tu hon nucur taha peo ippesa. : 과거 nahonnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
+2. tu tateha rio ippesa. : 나에게 주어진 정보는 모호한 것이다.
+3. osnu taha tu hon arha rio ippesa. : 미래 나에 의해 그 정보는 교란될 것이다.
+4. ippeha nerin hon escurha peo tuut taha pecursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문문
 1. naanut hon iro tessa. : 너에 의해 먹히는 것은 무엇이다(너는 뭘 먹니?).
 2. naanuto ir taha sesa. : 너는 무엇에 위치하는 것이다(너는 어디에 있니?).
@@ -234,7 +234,7 @@
 5. ir hon ot uncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. osrinuto nahonnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pitasa. : osrinut는 nahonnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+1. osrinuto nahonnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pesa. : osrinut는 nahonnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine taha ir ut hon se. nahonut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nahonut에 의해 모든 자는 지배받는 것이었다.
 3. nahonut hon nerin. 'tuo nuun naha sesa.' : nahonut에 의해 생각된 것. '나는 모든 것보다 더 우월한 존재이다.'
 4. sonu taha nahonut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippitatesa. : nahonut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.

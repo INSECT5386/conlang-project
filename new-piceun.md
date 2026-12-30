@@ -227,7 +227,7 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. so nuun pa tere istihonut o hon piset ippeuto essa naan nuun sepinu hon ar uto ipne. istihonut hon se nicnu tere
+1. so nuun pa tere istihonut o hon piset ippeuto essa naan nuun sepinu hon ar uto ipne. istihonut hon tio nicut teresa naan istihonuto essa. ar naancuro as ut hon risa naan nuun uto 
 
 
 1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.

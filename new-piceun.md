@@ -213,7 +213,7 @@
 | 가능성 (cur/ruc) | -cursa 가능성/능력/자격이 있다 (허가) | -rucsa 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. so nicnu tere tu hon nucur tere peo ippesa. : 과거 nicnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
+1. so tere tu hon nucur tere peo ippesa. : 과거 나에 의해 고체에 박힌 것은 헐거운 것이다.
 2. tu tere rio ippesa. : 나에게 남아 있는 정보는 모호한 것이다.
 3. os tere tu hon ar rio ippesa. : 미래 나에 의해 그 정보는 교란될 것이다.
 4. ippe nerin hon escur peo tuut tere pecursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
@@ -225,6 +225,9 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
+1. esnaan so ra nicnu tere pineo sesa. nicut hon pineo orsa naan ra
+
+
 1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine taha ir ut hon se. nicut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nicut에 의해 모든 자는 지배받는 것이었다.
 3. 

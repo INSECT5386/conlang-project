@@ -228,7 +228,7 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipne. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입페우트(사악한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipnesa. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입페우트(사악한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
 2. so istihonuto essaha nu tere nicut hon pineo nairsa. : 이스티호누트가 죽은 곳에서 니쿠트에 의해 피네(단체, 첫 국가)가 건설되었다.
 3. nerin en tere istihonut hon ir naancur. nicuto piset ippeut hon se utsa. : 하지만, 이스티호누트에 의해 감지되지 않은 현실. 니쿠트는 피세트 입페우트의 자식이다.
 4. is uto sesa naan nicut hon pe. os tere ar is ut hon se nuun esneen. os tere ar is ut hon rin. ar is ut net esneen ne tere as nuun ut net ri. nerin en tere ar as nuun uto rihonut. is ut net nuun esneeno sise rihon nairsa naan nuun ut hon nerin. 'tuo rihonutsa. nerin en tere as nuun uto es rihonutsa.' nicut hon se ra nairo sise ri nairsa. : 한명이 존재하는 동시에 니쿠트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 다른 모든 자의 정보. 하지만, 그 다른 모든 자들은 리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 다른 모든 자는 비 감시자이다.' 니쿠트에 의해 존재하는 이 시스템은 시세 리 나이르(양방향 정보 시스템)이다

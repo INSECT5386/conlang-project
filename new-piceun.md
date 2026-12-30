@@ -136,7 +136,7 @@
   * ip : 작은, 미세한 / 요약되다, 축소되다
     * 조어 접두사형 : 작게, 약화
   * piip : 크기, 개수, 정도
-* **nu** : 땅, 장소, 상황
+* **nu** : 땅, 장소
   * 조어 접미사형 : -땅, -시간
   * nu piip : 넓이, 기간
   * nucur : 단단한 / 굳다, 단단하게 되다 / 고체
@@ -213,16 +213,16 @@
 | 가능성 (cur/ruc) | -cursa 가능성/능력/자격이 있다 (허가) | -rucsa 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. sonu nicnu taha tu hon nucur taha peo ippesa. : 과거 nicnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
-2. tu tateha rio ippesa. : 나에게 주어진 정보는 모호한 것이다.
-3. osnu taha tu hon arha rio ippesa. : 미래 나에 의해 그 정보는 교란될 것이다.
-4. ippeha nerin hon escurha peo tuut taha pecursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+1. so nicnu tere tu hon nucur tere peo ippesa. : 과거 nicnu에서 나에 의해 고체에 박힌 것은 헐거운 것이다.
+2. tu tere rio ippesa. : 나에게 남아 있는 정보는 모호한 것이다.
+3. os tere tu hon ar rio ippesa. : 미래 나에 의해 그 정보는 교란될 것이다.
+4. ippe nerin hon escur peo tuut tere pecursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 * 예문-2 : 질문과 의문문
-1. naanut hon iro tessa. : 너에 의해 먹히는 것은 무엇이다(너는 뭘 먹니?).
-2. naanuto ir taha sesa. : 너는 무엇에 위치하는 것이다(너는 어디에 있니?).
-3. arha uto irsa. : 그 자는 무엇이다(그 자는 누구니?).
-4. naanut hon rio irsa. : 너에 의해 감지되는 것은 무엇이다(너는 뭘 감지하니?).
-5. ir hon ot uncuro tatesa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
+1. naanut hon iro tessa. : 너에 의해 무엇은 먹힌다(너는 뭘 먹니?).
+2. naanuto ir teresa. : 너는 무엇에 위치한다(너는 어디에 있니?).
+3. ar uto irsa. : 그 자는 무엇이다(그 자는 누구니?).
+4. naanut hon iro risa. : 너에 의해 무엇은 감지된다(너는 뭘 감지하니?).
+5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
 1. osrinuto nicnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.

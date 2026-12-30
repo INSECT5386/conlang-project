@@ -32,8 +32,8 @@
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 [분류]' 로 사용한다.
 2. m/ŋ -> n, p/b/v/f -> p, g/k -> c, l -> r, w -> u, sh/z -> s, j/ch/d/th -> t, y -> i
-* nerin neha A. ~. : 만약 A 이라면 ~
-* (이전 문장). nerin enha ~ : 하지만, 그런데
+* nerin ne tere A. ~. : 만약 A 이라면 ~
+* (이전 문장). nerin en tere ~ : 하지만, 그런데
 ## 사전
 * **ra** : 이것, 저것
   * pira : 이것들, 저것들
@@ -178,20 +178,20 @@
   * set : 더러운 / 뱉어지다, 오염되다 / 오염, 폐기물
     * piset : 악한, 추악한, 역겨운 / 악해지다
     * ipset : 징그러운, 기괴한, 끔찍한 / 일그러지다, 기괴해지다
-* **si** : 잘리는, 나뉘는, 2
+* **si** : 잘리다, 나뉘다, 2
   * sise : 두 존재의, 서로, 양방향의
   * sinoh : 조각, 일부분
   * sinu : 단면
     * sinu piip : 굵은/두꺼운 정도
   * sihoncur : 날카로운
   * essihoncur : 무딘
-  * site : 베이는, 할퀴어지는
-  * is : 붙여진, 꿰매진, 통합된, 합쳐진, 1
+  * site : 베이다, 할퀴어지다
+  * is : 붙여지다, 꿰매지다, 통합되다, 합쳐지다, 1
     * isse : 한 존재의, 일방적인
     * is piip : 점성, 끈적이는 정도
-  * ipsi : 갈리는, 긁히는
+  * ipsi : 갈리다, 긁히다
     * ipsi piip : 갈린/긁힌 정도, 매끄러운/미끄러운 정도
-  * escursi : 찢기는, 터지는
+  * escursi : 찢기다, 터지다
   * sicur : 부드러운
   * essicur : 질긴
 * **기초 합성어**
@@ -228,8 +228,9 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipne. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입베우토(역겨운 악한 자)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipne. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입페우트(사악한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
 2. so istihonuto essaha nu tere nicut hon pineo nairsa. : 이스티호누트가 죽은 곳에서 니쿠트에 의해 피네(단체, 첫 국가)가 건설되었다.
+3. nerin en tere istihonut hon ir naancur. nicuto piset ippeut hon se utsa. : 하지만, 이스티호누트에 의해 감지되지 않은 현실. 니쿠트는 피세트 입페우트의 자식이다. 니쿠트에 의해 
 
 
 1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.

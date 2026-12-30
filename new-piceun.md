@@ -201,14 +201,14 @@
   * cati : 항성
   * actinu : 위성의 시간, 밤
   * catinu : 항성의 시간, 낮
-  * un ot : 비
-  * acun ot : 하늘에서 내리는 눈
+  * un nuruc : 비
+  * acun nuruc : 하늘에서 내리는 눈
   * acun nucur : 우박
-  * un othon : 구름
-  * ot uncur : 바람
+  * un nuruchon : 구름
+  * nuruc uncur : 바람
   * unse : 새, 조류
   * ipnuse : 곤충, 벌레
-  * otse : 물고기, 어류
+  * nurucse : 물고기, 어류
 ---
 | 양태 축 | 긍정 접미사 + sa | 부정 접미사 + sa |
 |---|---|---|
@@ -225,8 +225,8 @@
 2. naanuto ir teresa. : 너는 무엇에 위치한다(너는 어디에 있니?).
 3. ar uto irsa. : 그 자는 무엇이다(그 자는 누구니?).
 4. naanut hon iro risa. : 너에 의해 무엇은 감지된다(너는 뭘 감지하니?).
-5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
-6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
+5. ir hon nuruc uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
+6. un nurucnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
 1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipnesa. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입페우트(사악한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
 2. so istihonuto essaha nu tere nicut hon pineo nairsa. : 이스티호누트가 죽은 곳에서 니쿠트에 의해 피네(단체, 첫 국가)가 건설되었다.

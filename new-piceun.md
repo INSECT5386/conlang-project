@@ -101,7 +101,9 @@
     * ipnaan : 이상한 / 의심받다 / 의심받게 되다, 이상해지다
     * esnaan : 먼 / 멀어지다, 도망치다
 * **pa** : 우월한 / 개선되다, 발전하다, 우월해지다 / 긍정 의사 표시
+  * pa tere : 보다 우월하다
   * ap : 열등한 / 심각한 피해를 받다, 열등해지다 / 부정 의사 표시
+    * ap tere : 보다 열등하다
 * **ta** : 공개적인 / 공개[개방]되다
   * at : 비공개적인 / 비공개[폐쇄]되다, 숨겨지다
 * **ro** : 정적인 / 잠자다, 휴식하다 / 정지되다
@@ -113,7 +115,7 @@
     * ippete piip : 무게, 억압된 정도
   * ippe : 모호한, 헐거운, 혼란스러운 / 교란되다 / 혼돈
 * **ri** : 감지되다, 느껴지다 / 정보
-  * rite : 뒤쫓히다, 탐색[수색]당하는 / 목표, 소원
+  * rite : 뒤쫓히다, 탐색[수색]당하다 / 목표, 소원
   * ir : 감지되지 않다 / 무엇
     * 조어 접미사형 : 의미 확장
     * irte : 기피되다
@@ -225,7 +227,7 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. esnaan so ra nicnu tere pineo sesa. nicut hon pineo orsa naan ra
+1. nuun pa tere nicut  hon ippenuo 
 
 
 1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.

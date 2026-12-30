@@ -225,7 +225,7 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. osrinuto nicnu anha es utsa. nuunha ut hon arha uto naancursa naan arha ut hon seo nuunha ut taha pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
+1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받는 것이고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
 2. sonu raha pine taha ir ut hon se. nicut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nicut에 의해 모든 자는 지배받는 것이었다.
 3. 
 4. sonu taha nicut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippetesa. : nicut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.

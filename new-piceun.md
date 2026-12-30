@@ -204,6 +204,13 @@
   * escursi : 찢기다, 터지다
   * sicur : 부드러운
   * essicur : 질긴
+* **tarie** : 빠른, 성급한 / 빨라지다, 서두르다
+  * estarie : 느린, 성급하지 않은 / 느려지다
+  * tarie piip : 속력
+* **casie** : 새로운, 젊은 / 개조되다
+  * escasie : 오래된, 낡은, 늙은
+* **saccie** : 쉬운, 간단한 / 최적화되다
+  * essaccie : 어려운, 힘든, 복잡한 / 상황이 악화되다
 * **기초 합성어**
   * ipnu : 단기간
   * pinu : 장기간

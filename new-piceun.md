@@ -232,13 +232,3 @@
 2. so istihonuto essaha nu tere nicut hon pineo nairsa. : 이스티호누트가 죽은 곳에서 니쿠트에 의해 피네(단체, 첫 국가)가 건설되었다.
 3. nerin en tere istihonut hon ir naancur. nicuto piset ippeut hon se utsa. : 하지만, 이스티호누트에 의해 감지되지 않은 현실. 니쿠트는 피세트 입페우트의 자식이다.
 4. is uto sesa naan nicut hon pe. os tere ar is ut hon se nuun esneen. os tere ar is ut hon rin. ar is ut net esneen ne tere as nuun ut net ri. nerin en tere ar as nuun uto rihonut. is ut net nuun esneeno sise rihon nairsa naan nuun ut hon nerin. 'tuo rihonutsa. nerin en tere as nuun uto es rihonutsa.' nicut hon se ra nairo sise ri nairsa. : 한명이 존재하는 동시에 니쿠트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 다른 모든 자의 정보. 하지만, 그 다른 모든 자들은 리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 다른 모든 자는 비 감시자이다.' 니쿠트에 의해 존재하는 이 시스템은 시세 리 나이르(양방향 정보 시스템)이다
-
-
-1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.
-2. sonu raha pine taha ir ut hon se. nicut hon nuunha uto orsa. : 이 단체에서 누군가에 의해 존재했던 것. nicut에 의해 모든 자는 지배받는 것이었다.
-3. 
-4. sonu taha nicut hon nuunha uto ipansa naan arha ut hon nuunha nuo ippetesa. : nicut에 의해 모든 자가 하대받는 것이었고 그 자에 의해 모든 장소는 통제된 것이었다.
-5. ir nu taha osrinut hon nerin. 'nuun naha nicut hon nuuno sonu naha sesa. nerin enha tu hon ri. catinu taha tuuto eshonsa naan tuuto esnicha orsa naan actinu taha tuut tateo tesrucha tessa naan tuut naha ut tate. tuut hon seha nuun. arha hono irsa.' : 어느 곳에서 osrinut에 의해 생각된 것. '모든 것보다 더 우월한 nicut 에 의해 모든 것은 과거의 위에 위치하는(보다 개선된) 존재이다. 그런데, 나에 의해 느껴진 것. 낮에서 우리는 공격받는 것이고 우리는 안 자유로운 노동하는 것이다. 밤에서 우리에게 이동된 것은 독성의 음식이고 우리 보다 더 우월한 자에게 이동된 것. 우리에 의해 만들어진 모든 것. 그 이유는 무엇이다.'
-6. arha nu taha osrinut hon se. nicuto ipnaansaha nu taha arha ut hon seha nerin. 'raha nuo pisetsa. ir ut hon raha nuo securcinsa.' : 그 곳에서 osrinut에 의해 존재하는 것. nicut는 의심받는 것인 상황. 그 상황에서 그 자에 의해 만들어진 생각. '이 상황은 역겨운 것이다. 누군가에 의해 이 상황은 교정되어야 한다.'
-7. arha catinu pine taha osrinut hon ut tateha ri. 'es eshon. es ipen. securha sepinu. securha nic.' : 그 낮 단체에서 osrinut에 의해 사람들에게 알려진 정보. '비 폭력. 비 차별(배척). 안정적인 생존. 안정적인 자유'
-8. arha actinu taha nicut hon ir ut tateha ri. 'naanut hon osrinuto escinsa.' : 그 밤에서 nicut에 의해 누군가에게 알려진 정보. '너에 의해 osrinut는 죽어야 한다.'

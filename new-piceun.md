@@ -228,7 +228,8 @@
 5. ir hon ot uncuro teresa. : 무엇에 의해 바람은 이동하는 것이다(바람은 왜 이동하니?).
 6. un otnuo irsa. : 비 시간은 무엇이다(비는 언제 오니?).
 * 예문-3
-1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipne. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입베우토(역겨운 악한 자)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛은 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것은 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+1. so nuun pa tere istihonut hon piset ippeuto essa naan nuun ut hon ar uto ipne. so tere istihonut hon tio nicut teresa naan istihonuto essahao as pira ut hon risa. so tere nuun uto ap risa naan nuun uto pa risa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 피세트 입베우토(역겨운 악한 자)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 니쿠트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+2. so istihonuto essaha nu tere nicut hon pineo nairsa. : 이스티호누트가 죽은 곳에서 니쿠트에 의해 피네(단체, 첫 국가)가 건설되었다.
 
 
 1. osrinuto nicnu an esutsa. nuun ut hon ar uto naancursa naan ar ut hon seo nuunha ut tere pesa. : osrinut는 nicnu의 아래에 위치하는 시체이다. 모든 자에 의해 그 자는 신뢰받고 그 자에 의해 존재하는 것은 모든 자에게 약속된 것이다.

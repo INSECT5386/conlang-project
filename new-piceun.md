@@ -145,7 +145,7 @@
   * esrente : 그러면, 그렇다면
 * **cai** : 뒤쫓히다, 추적당하다, 원해지다 / 목표, 소원
   * escai : 기피되다, 원해지는 것이 아니다 / 기피 대상
-* **ir** : 질문되다 / 무엇, 누구, 어디, 언제, 왜, 어떻게
+* **ir** : 질문되다 / 질문, 궁금한 것 / 무엇, 누구, 어디, 언제, 왜, 어떻게
   * 조어 접미사형 : 의미 확장
 * **ci** : 자유롭지 않은 / 의존하다 / 종속되다, 도구가 되다, 고용되다 / 도구, 기계, 장치
   * 접미사형 : 의무가 있다
@@ -195,6 +195,9 @@
 2. tu tere aario escursa. : 나에게 남아 있는 정보는 모호한 것이다.
 3. oscua tere tu hon ar aario escursa. : 미래 나에 의해 그 정보는 교란될 것이다.
 4. escur aari hon escur peo tuut tere pecursa. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+5. tu hon ar natacur aari ci tere teprisa. : 나에 의해 그 사실이 정보-도구(책, 전자 책 등등)에 기록된다.
+6. aari ci por tuo terisa. : 정보-도구(대화형 AI) 함께 나는 대화한다.
+7. tu hon se. aari ci hon iro caisa. : 나에 의해 존재하는 것. 정보-도구(검색기, 탐색기)에 의해 궁금한 것이 추적당한다.
 * 예문-2
 1. socua nun na tere istihonut hon espui escuruto essa nata nun ut hon ar uto netesa. socua tere istihonut hon tio esciut teresa nata istihonuto essahao essa pira ut hon aarisa. socua tere nun uto an aarisa nata nun uto na aarisa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스쿠루트(끔찍한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
 2. socua istihonuto essaha nu tere esciut hon poro cassa. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 포르(단체, 첫 국가)가 건설되었다.

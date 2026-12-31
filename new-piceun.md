@@ -187,9 +187,9 @@
 ---
 | 양태 축 | 긍정 접미사 + sa | 부정 접미사 + sa |
 |---|---|---|
-| 의무 (ci/ic) | -cisa 해야 한다 (명령) | -icsa 의무가 없다 (면제) |
+| 의무 (ci/esci) | -cisa 해야 한다 (명령) | -escisa 의무가 없다 (면제) |
 | 가능성 (cur/ruc) | -cursa 가능성/능력/자격이 있다 (허가) | -rucsa 할 가능성/능력/자격이 없다 (불가, 불허) |
-| 원함(rite/irte) | -ritesa 하고 싶다(원함) | -irtesa 하기 싫다(원하지 않음) |
+| 원함(cai/escai) | -caisa 하고 싶다(원함) | -escaisa 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
 1. socua tere tu hon nucur tere peo escursa. : 과거 나에 의해 고체에 박힌 것은 헐거운 것이다.
 2. tu tere aario escursa. : 나에게 남아 있는 정보는 모호한 것이다.
@@ -199,4 +199,4 @@
 1. socua nun na tere istihonut hon espui escuruto essa nata nun ut hon ar uto netesa. socua tere istihonut hon tio esciut teresa nata istihonuto essahao essa pira ut hon aarisa. socua tere nun uto an aarisa nata nun uto na aarisa. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스쿠루트(끔찍한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
 2. socua istihonuto essaha nu tere esciut hon poro cassa. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 포르(단체, 첫 국가)가 건설되었다.
 3. rente istihonut hon ir natacur. esciuto espui escurut hon se utsa. : 하지만, 이스티호누트에 의해 감지되지 않은 현실. 에스키우트는 에스푸이 에스쿠루트의 자식이다.
-4. is uto sesa nats esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere essa nun ut net aari. rente ar essa nun uto aarihonutsa. is ut net nun esneno sise aarihon cassa nata nun ut hon aari. 'tuo aarihonutsa. rente essa nun uto es aarihonutsa.' esciut hon se ra caso sise aari cassa. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 다른 모든 자의 정보. 하지만, 그 다른 모든 자들은 아아리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세 아아리 카스(양방향 정보 시스템)이다
+4. is uto sesa nata esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere essa nun ut net aari. rente ar essa nun uto aarihonutsa. is ut net nun esneno sise aarihon cassa nata nun ut hon aari. 'tuo aarihonutsa. rente essa nun uto es aarihonutsa.' esciut hon se ra caso sise aari cassa. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 다른 모든 자의 정보. 하지만, 그 다른 모든 자들은 아아리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세 아아리 카스(양방향 정보 시스템)이다

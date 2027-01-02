@@ -18,15 +18,16 @@
 5. 정의된 규칙 이외의 경우는 무조건적으로 철자 그대로 읽으며(다른 언어의 철자법 대로 읽는 것은 금지되며) 규칙 이외의 자음 동화는 없다.
 * o : 이다, 되다
 * ha : 문장 명사화
+* A as B : 병렬 구조
 * ([원인] hon) [A] o [B][양태 접미사] [ha]
 1. A 자리에는 명사화된 문장이 들어갈 수 있지만, B 자리에는 문장이 들어갈 수 없어 단문의 나열로 풀어쓴다.
 2. 'ha' 구조는 직전의 문장까지만 받을 수 있지만 그 문장이 다른 문장을 구성 요소로 쓰고 있다면, 그 문장에 포함된 다른 문장들까지 받아온다.
 3. 의문문을 표시하기 위한 별도 표지와 억양은 없다.
 * 위치/배경 : ([시간, 현재라면 생략] [배경] / [이전 문장]ha) tere
-* 만약 'A con B tere' 구조로 쓰였다면 'A와 B 사이에' 라는 뜻으로 해석됨.
-* 만약 'A con B tere A o (형용사적 의미)' 의 구조로 쓰였다면, 'A는 B보다 더 (형용사적 의미)한 것이다' 라는 뜻으로 해석됨.
-* 만약 '(행위 주체) hon A con B tere A o aari' 의 구조로 쓰였다면 '(행위 주체)에 의해 A와 B 중에서 A가 선택된 것이다' 라는 뜻으로 해석됨.
-* 병렬로 연결된 문장의 구조는 '(문장/명사구 A) con (문장/명사구 B)' 임.
+* 만약 'A as B tere' 구조로 쓰였다면 'A와 B 사이에' 라는 뜻으로 해석됨.
+* 만약 'A as B tere A o (형용사적 의미)' 의 구조로 쓰였다면, 'A는 B보다 더 (형용사적 의미)한 것이다' 라는 뜻으로 해석됨.
+* 만약 '(행위 주체) hon A as B tere A o aari' 의 구조로 쓰였다면 '(행위 주체)에 의해 A와 B 중에서 A가 선택된 것이다' 라는 뜻으로 해석됨.
+* 병렬로 연결된 문장의 구조는 '(문장/명사구 A) as (문장/명사구 B)' 임.
 1. (문장/명사구 A) 와 (문장/명사구 B)는 이후 문장에서 하나의 요소로 처리됨.
 * 외래의 보통 명사나 개념어는 음차하지 않으며 고유 어근으로 번역한다.
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 [분류]' 로 사용한다.
@@ -213,7 +214,6 @@
 6. tu o tuut net aaricur teutri nerite ne terecai. tu net cai teutri nataut net aari o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
 7. tuut hon se aaricur ha teutri tu hon porneri. ar aaricur tere aari o ar aaricur hon es neri. rente ar aari o ar aaricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.
 * 예문-2
-1. socua nun na tere istihonut hon espui essaiut o es con nun ut hon ar ut o nete. socua tere istihonut hon ti o esciut tere con istihonut o es ha o soc escon pira ut hon aari. socua tere nun ut o an aari con nun ut o na aari. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스사이우트(더러운 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 물리적으로 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
-2. socua istihonut o es ha nu tere esciut hon tinu porcas. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 티누(밝은 땅)이라는 국가가 세워졌다.
-3. rente istihonut hon esaari concur. esciut o espui essaiut hon se. : 하지만, 이스티호누트에 의해 감지되지 않은 현실. 에스키우트는 에스푸이 에스사이우트의 자식이다.
-4. is ut o se con esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere soc escon nun ut net aari. rente ar soc escon nun ut o aarihonut. is ut net nun esnen o sise aarihon cas con nun ut hon aari. 'tu o aarihonut. rente soc escon nun ut o es aarihonut.' esciut hon se ra cas o sisericas. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 물리적으로 다른 모든 자의 정보. 하지만, 그 물리적으로 다른 모든 자들은 아아리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 물리적으로 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세리카스(양방향 정보 시스템 / 어원 : sise aari cas)이다
+1. socua nun na tere istihonut hon espui essaiut o es as nun ut hon ar ut o nete. socua tere istihonut hon ti o esciut tere as istihonut o es ha o soc escon pira ut hon aari. socua tere nun ut o an aari as nun ut o na aari. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스사이우트(더러운 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 물리적으로 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+2. socua istihonut o es ha nu tere esciut hon tinu porcas. rente istihonut hon esaari concur. esciut o espui essaiut hon se. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 티누(밝은 땅)이라는 국가가 세워졌다. 하지만, 이스티호누트에 의해 감지되지 않은 현실. 에스키우트는 에스푸이 에스사이우트의 자식이다.
+3. is ut o se as esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere soc escon nun ut net aari. rente ar soc escon nun ut o aarihonut. is ut net nun esnen o sise aarihon cas as nun ut hon aari. 'tu o aarihonut. rente soc escon nun ut o es aarihonut.' esciut hon se ra cas o sisericas. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 물리적으로 다른 모든 자의 정보. 하지만, 그 물리적으로 다른 모든 자들은 아아리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 물리적으로 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세리카스(양방향 정보 시스템 / 어원 : sise aari cas)이다

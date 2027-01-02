@@ -201,10 +201,10 @@
 | 가능성 (cur/ruc) | -cur 가능성/능력/자격이 있다 (허가) | -ruc 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(cai/escai) | -cai 하고 싶다(원함) | -escai 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. ar ut o tu net nu tere soc con. : 그는 내 공간에 물리적으로 가깝다. / 그는 내 옆에 있다
-2. ar ut o tu tere essoc con. : 그는 나와 정신적으로 가깝다. / 그는 나와 사이 좋다.
-3. ar ut o tu tere cas con. : 그는 나와 구조적[모양이]으로 비슷하다.
-4. ar ut tere isse esnen ha o ar ut hon ro ha tere cas con : 그 자에게 의존하는 것은 그 자에 의해 지배받는 것과 개념적으로 비슷하다.
+1. ar ut o tu con tere soc. : 그는 내 옆에 있는 물리적인 것이다. / 그는 내 옆에 있다
+2. ar ut o tu con tere essoc. : 그는 내 옆에 있는 정신적인 것이다. / 그는 나와 사이 좋다.
+3. ar ut o tu con tere cas. : 그는 내 옆에 있는 구조다. / 그는 나와 생김새가 닮았다.
+4. ar ut tere isse esnen ha o ar ut hon ro ha con tere cas. : 그 자에게 의존하는 것은 그 자에 의해 지배받는 것 옆에 있는 개념이다(과 같은 개념이다).
 5. tu hon concur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
 6. tu o tuut net ricur teutri nerite ne terecai. tu net cai teutri nataut net ri o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
 7. tuut hon se ricur ha teutri tu hon porneri. ar ricur tere ri o ar ricur hon es neri. rente ar ri o ar ricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.

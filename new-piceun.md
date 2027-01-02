@@ -216,6 +216,8 @@
 7. tu hon se. aari ci hon ippete o cai. : 나에 의해 존재하는 것. 정보-도구(검색기, 탐색기)에 의해 궁금한 것이 추적당한다.
 8. ar ut hon tu o ra nu ne tere ha hon tu o ci. : 그 자에 의해 나는 이 곳 안에 위치하는 것이기 때문에 나는 안 자유롭다. / 그가 나를 감금한다
 9. tu hon natacur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
+10. tu o tuut net aaricur teutri nerite ne terecai. tu net cai teutri nataut net aari o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
+11. tuut hon se aaricur ha teutri tu hon porneri. ar aaricur tere aari o ar aaricur hon es neri. rente ar aari o ar aaricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.
 * 예문-2
 1. socua nun na tere istihonut hon espui escurut o es nata nun ut hon ar ut o nete. socua tere istihonut hon ti o esciut tere nata istihonut o es ha o essa pira ut hon aari. socua tere nun ut o an aari nata nun ut o na aari. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스쿠루트(끔찍한 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
 2. socua istihonut o es ha nu tere esciut hon tinu porcas. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 티누(밝은 땅)이라는 국가가 세워졌다.

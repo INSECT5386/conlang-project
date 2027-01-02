@@ -214,7 +214,7 @@
 4. escur aari hon escur pe o tuut tere pecur. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
 5. tu hon ar natacur o aari ci tere tepri. : 나에 의해 그 사실이 정보-도구(책, 전자 책 등등)에 기록된다.
 6. aari ci por tu o teri. : 정보-도구(대화형 AI) 함께 나는 대화한다.
-7. tu hon se. aari ci hon ir o cai. : 나에 의해 존재하는 것. 정보-도구(검색기, 탐색기)에 의해 궁금한 것이 추적당한다.
+7. tu hon se. aari ci hon ippete o cai. : 나에 의해 존재하는 것. 정보-도구(검색기, 탐색기)에 의해 궁금한 것이 추적당한다.
 8. ar ut hon tu o ra nu ne tere ha hon tu o ci. : 그 자에 의해 나는 이 곳 안에 위치하는 것이기 때문에 나는 안 자유롭다. / 그가 나를 감금한다
 9. tu hon natacur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
 * 예문-2

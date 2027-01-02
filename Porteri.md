@@ -208,10 +208,9 @@
 | 가능성 (cur/ruc) | -cur 가능성/능력/자격이 있다 (허가) | -ruc 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(cai/escai) | -cai 하고 싶다(원함) | -escai 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. socua tere tu hon nucur tere pe o escur. : 과거 나에 의해 고체에 박힌 것은 헐거운 것이다.
-2. tu tere aari o escur. : 나에게 남아 있는 정보는 모호한 것이다.
-3. oscua tere tu hon ar aari o escur. : 미래 나에 의해 그 정보는 교란될 것이다.
-4. escur aari hon escur pe o tuut tere pecur. : 혼란스러운 생각에 의해 불안정한 규칙은 우리에게 약속될 수 있다.
+1. socua tere tu hon nucur tere pe o essai. : 과거 나에 의해 고체에 박힌 것은 불안정한 것이다.
+2. tu tere aari o conta. : 나에게 남아 있는 정보는 모호한 것이다.
+3. oscua tere tu hon ar aari o essai. : 미래 나에 의해 그 정보는 불안정해질 것이다.
 5. tu hon ar natacur o aari ci tere tepri. : 나에 의해 그 사실이 정보-도구(책, 전자 책 등등)에 기록된다.
 6. aari ci por tu o teri. : 정보-도구(대화형 AI) 함께 나는 대화한다.
 7. tu hon se. aari ci hon ippete o cai. : 나에 의해 존재하는 것. 정보-도구(검색기, 탐색기)에 의해 궁금한 것이 추적당한다.

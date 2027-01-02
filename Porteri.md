@@ -145,8 +145,8 @@
   * porri : 모두가 알고 있는
   * aaricur : 똑똑한, 지적인 / 지능
   * aariruc : 멍청한, 이상한
-  * na aari : 기쁜, 행복한, 좋은 감정의
-  * an aari : 슬픈, 우울한, 나쁜 감정의
+  * na aari : 좋은 감정의
+  * an aari : 나쁜 감정의
   * curi (어원 : cu) : 보인, 읽힌, 확인된
   * suri (어원 : su) : 들린, 청취된
 * **neri** (어원 : ne ri) : 이해된, 파악된

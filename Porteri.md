@@ -208,7 +208,7 @@
 1. ar ut o tu tere soc con. : 그는 나와 물리적으로 가깝다. / 그는 내 옆에 있다
 2. ar ut o tu tere essoc con. : 그는 나와 정신적으로 가깝다. / 그는 나와 사이 좋다.
 3. ar ut o tu tere cas con. : 그는 나와 구조적으로 비슷하다.
-4. se o eses tere cas con. : 존재는 안 부재와 개념적으로 같다.
+4. ar ut tere isse esnen ha o ar ut hon ro ha tere cas con : 그 자에게 의존하는 것은 그 자에 의해 지배받는 것과 개념적으로 비슷하다.
 5. tu hon concur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
 6. tu o tuut net aaricur teutri nerite ne terecai. tu net cai teutri nataut net aari o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
 7. tuut hon se aaricur ha teutri tu hon porneri. ar aaricur tere aari o ar aaricur hon es neri. rente ar aari o ar aaricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.

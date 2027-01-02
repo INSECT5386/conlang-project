@@ -77,7 +77,7 @@
   * cusai (어원 : cu) : 눈, 시각
   * susai (어원 : su) : 귀, 청각
   * risai (어원 : ri) : 우두머리가 된, 주도권을 잡은 / 머리
-  * essai : 안 건강한, 불안정한
+  * essai : 안 건강한, 불안정한 / 혼돈, 혼란
 * **cur** : 가능한, 용도로 적합한, 자격 있는 / 가능성, 능력, 힘, 권한(자격)
 * **ruc** : 불가능한, 용도로 부적합한, 자격 없는 / 불가능성, 무능력, 권한(자격) 없음
 * **hon** : 시작된 / 이유, 원인 / 에 의해, 때문에
@@ -205,10 +205,15 @@
 | 가능성 (cur/ruc) | -cur 가능성/능력/자격이 있다 (허가) | -ruc 할 가능성/능력/자격이 없다 (불가, 불허) |
 | 원함(cai/escai) | -cai 하고 싶다(원함) | -escai 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
-1. ar ut o tu tere soc con. : 그는 나와 물리적으로 가깝다. / 그는 내 옆에 있다
+1. ar ut o tu net nu tere soc con. : 그는 내 공간에 물리적으로 가깝다. / 그는 내 옆에 있다
 2. ar ut o tu tere essoc con. : 그는 나와 정신적으로 가깝다. / 그는 나와 사이 좋다.
-3. ar ut o tu tere cas con. : 그는 나와 구조적으로 비슷하다.
+3. ar ut o tu tere cas con. : 그는 나와 구조적[모양이]으로 비슷하다.
 4. ar ut tere isse esnen ha o ar ut hon ro ha tere cas con : 그 자에게 의존하는 것은 그 자에 의해 지배받는 것과 개념적으로 비슷하다.
 5. tu hon concur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
 6. tu o tuut net aaricur teutri nerite ne terecai. tu net cai teutri nataut net aari o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
 7. tuut hon se aaricur ha teutri tu hon porneri. ar aaricur tere aari o ar aaricur hon es neri. rente ar aari o ar aaricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.
+* 예문-2
+1. socua nun na tere istihonut hon espui essaiut o es con nun ut hon ar ut o nete. socua tere istihonut hon ti o esciut tere con istihonut o es ha o soc escon pira ut hon aari. socua tere nun ut o an aari con nun ut o na aari. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스사이우트(더러운 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 물리적으로 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+2. socua istihonut o es ha nu tere esciut hon tinu porcas. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 티누(밝은 땅)이라는 국가가 세워졌다.
+3. rente istihonut hon esaari concur. esciut o espui essaiut hon se. : 하지만, 이스티호누트에 의해 감지되지 않은 현실. 에스키우트는 에스푸이 에스사이우트의 자식이다.
+4. is ut o se con esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere soc escon nun ut net aari. rente ar soc escon nun ut o aarihonut. is ut net nun esnen o sise aarihon cas con nun ut hon aari. 'tu o aarihonut. rente soc escon nun ut o es aarihonut.' esciut hon se ra cas o sisericas. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 물리적으로 다른 모든 자의 정보. 하지만, 그 물리적으로 다른 모든 자들은 아아리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 물리적으로 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세리카스(양방향 정보 시스템 / 어원 : sise aari cas)이다

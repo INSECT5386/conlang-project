@@ -31,7 +31,6 @@
 1. 고유명사, 지역, 음식, 사람 이름은 '음차 [분류]' 로 사용한다.
 2. m/ŋ -> n, p/b/v/f -> p, g/k -> c, l -> r, w -> u, sh/z -> s, j/ch/d/th -> t, y -> i
 ## 단독 사용 불가 어휘 및 어원
-* **ri** : '감각적 행위, 머리', aari의 원형
 * **cu** : '눈', 음절이 짧아 구별하기 어려워 의존 명사화
 * **su** : '귀', 위와 같은 이유
 ## 사전
@@ -140,12 +139,12 @@
 * **pe** : 박힌, 고정[약속]된, 결정[결심]된 / 규칙, 못
   * pete : 찔린, 뚫린, 협상된 / 구멍, 문
   * ippete : 눌린, 질문된 / 질문, 궁금증 / 무엇, 누구, 어디, 언제, 왜, 어떻게
-* **aari** : 인식된, 생각된 / 정보[감각, 생각]
+* **ri** : 인식된, 생각된 / 정보[감각, 생각]
   * porri : 모두가 알고 있는
-  * aaricur : 똑똑한 / 지능
-  * aariruc : 멍청한, 이상한
-  * na aari : 좋은 감정의
-  * an aari : 나쁜 감정의
+  * ricur : 똑똑한 / 지능
+  * riruc : 멍청한, 이상한
+  * na ri : 좋은 감정의
+  * an ri : 나쁜 감정의
   * curi (어원 : cu) : 눈으로 인식된
   * suri (어원 : su) : 귀로 인식된
   * neri : 이해된, 파악된
@@ -207,9 +206,9 @@
 3. ar ut o tu tere cas con. : 그는 나와 구조적[모양이]으로 비슷하다.
 4. ar ut tere isse esnen ha o ar ut hon ro ha tere cas con : 그 자에게 의존하는 것은 그 자에 의해 지배받는 것과 개념적으로 비슷하다.
 5. tu hon concur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
-6. tu o tuut net aaricur teutri nerite ne terecai. tu net cai teutri nataut net aari o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
-7. tuut hon se aaricur ha teutri tu hon porneri. ar aaricur tere aari o ar aaricur hon es neri. rente ar aari o ar aaricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.
+6. tu o tuut net ricur teutri nerite ne terecai. tu net cai teutri nataut net ri o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
+7. tuut hon se ricur ha teutri tu hon porneri. ar ricur tere ri o ar ricur hon es neri. rente ar ri o ar ricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.
 * 예문-2
-1. socua nun na tere istihonut hon espui essaiut o es as nun ut hon ar ut o nete. socua tere istihonut hon ti o esciut tere as istihonut o es ha o soc escon pira ut hon aari. socua tere nun ut o an aari as nun ut o na aari. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스사이우트(더러운 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 물리적으로 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
-2. socua istihonut o es ha nu tere esciut hon tinu porcas. rente istihonut hon esaari concur. esciut o espui essaiut hon se. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 티누(밝은 땅)이라는 국가가 세워졌다. 하지만, 이스티호누트에 의해 감지되지 않은 현실. 에스키우트는 에스푸이 에스사이우트의 자식이다.
-3. is ut o se as esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere soc escon nun ut net aari. rente ar soc escon nun ut o aarihonut. is ut net nun esnen o sise aarihon cas as nun ut hon aari. 'tu o aarihonut. rente soc escon nun ut o es aarihonut.' esciut hon se ra cas o sisericas. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 물리적으로 다른 모든 자의 정보. 하지만, 그 물리적으로 다른 모든 자들은 아아리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 물리적으로 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세리카스(양방향 정보 시스템 / 어원 : sise aari cas)이다
+1. socua nun na tere istihonut hon espui essaiut o es as nun ut hon ar ut o nete. socua tere istihonut hon ti o esciut tere as istihonut o es ha o soc escon pira ut hon ri. socua tere nun ut o an ri as nun ut o na ri. : 과거 모든 것보다 우월한 이스티호누트(첫 빛의 원인인 자)에 의해 에스푸이 에스사이우트(더러운 혼돈)가 죽으며 모든 자들에 의해 그 자가 환영받았다. 이스티호누트에 의해 빛이 에스키우트(자유로운 자)에게 주어지는 동시에 이스티호누트가 죽었다는 것이 물리적으로 다른 이들에 의해 감지되었다. 모든 자들은 슬픈 동시에 기뻤다.
+2. socua istihonut o es ha nu tere esciut hon tinu porcas. rente istihonut hon esri concur. esciut o espui essaiut hon se. : 이스티호누트가 죽은 곳에서 에스키우트에 의해 티누(밝은 땅)이라는 국가가 세워졌다. 하지만, 이스티호누트에 의해 감지되지 않은 현실. 에스키우트는 에스푸이 에스사이우트의 자식이다.
+3. is ut o se as esciut hon pe. oscua tere ar is ut hon se nun esnen. oscua tere ar is ut hon tepri. ar is ut net esnen ne tere soc escon nun ut net ri. rente ar soc escon nun ut o rihonut. is ut net nun esnen o sise rihon cas as nun ut hon ri. 'tu o rihonut. rente soc escon nun ut o es rihonut.' esciut hon se ra cas o sisericas. : 한명이 존재하는 동시에 에스키우트에 의해 결정되는 것. 미래에 그 한명에 의해 만들어질 모든 관계. 그 한명에 의해 기록될 것. 그 한명이 가지는 관계 안에 위치하는 물리적으로 다른 모든 자의 정보. 하지만, 그 물리적으로 다른 모든 자들은 리호누트(감지의 원인인 자, 감시자)이다. 한명이 가지는 모든 관계는 양방향의 감지의 원인의 구조물인 동시에 모든 자들에 의해 생각되는 것. '나는 감시자이지만, 물리적으로 다른 모든 자는 비 감시자이다.' 에스키우트에 의해 존재하는 이 시스템은 시세리카스(양방향 정보 시스템 / 어원 : sise aari cas)이다

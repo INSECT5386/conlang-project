@@ -147,8 +147,8 @@
   * aariruc : 멍청한, 이상한
   * na aari : 좋은 감정의
   * an aari : 나쁜 감정의
-  * curi (어원 : cu) : 보인, 읽힌, 확인된
-  * suri (어원 : su) : 들린, 청취된
+  * curi (어원 : cu) : 눈으로 인식된
+  * suri (어원 : su) : 귀로 인식된
 * **neri** (어원 : ne ri) : 이해된, 파악된
   * porneri : 추론된, 추정된, 의심받는
   * nerite : 연구된, 실험된

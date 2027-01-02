@@ -131,7 +131,8 @@
     * esnata : 먼 / 도망치는
 * **con** : 친화적인, 우호적인, 평화적인
   * concur : 신뢰할 수 있는, 확실한, 투명한 / 신뢰받는 / 사실, 현실
-  * conta : 모호한, 반투명한 / 꿈, 환상, 환각
+  * conta : 중립적인, 편들지 않는
+  * contacur : 모호한, 반투명한 / 꿈, 환상, 환각
   * conruc : 신뢰할 수 없는, 불확실한, 불투명한 / 불신받는 / 거짓, 비현실
   * escon : 공격적인, 적대적인, 싸우는
 * **an** : 아래, 낮은[열등한] / 깊이 / '아니, 싫어' 등의 부정 의사 표시
@@ -209,10 +210,10 @@
 | 원함(cai/escai) | -cai 하고 싶다(원함) | -escai 하기 싫다(원하지 않음) |
 * 예문-1 : 단어의 다의성을 통제하는 방법
 1. socua tere tu hon nucur tere pe o essai. : 과거 나에 의해 고체에 박힌 것은 불안정한 것이다.
-2. tu tere aari o conta. : 나에게 남아 있는 정보는 모호한 것이다.
+2. tu tere aari o contacur. : 나에게 남아 있는 정보는 모호한 것이다.
 3. oscua tere tu hon ar aari o essai. : 미래 나에 의해 그 정보는 불안정해질 것이다.
 4. ar ut hon tu o ra nu ne tere ha hon tu o ci. : 그 자에 의해 나는 이 곳 안에 위치하는 것이기 때문에 나는 안 자유롭다. / 그가 나를 감금한다
-5. tu hon con o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
+5. tu hon concur o tericur ha o ar ut hon tu esnet ha hon tu o ci. : 나에 의해 진실이 말해질 수 있는 것은 그 자에 의해 나의 소유가 아니기 때문에 나는 안 자유롭다. / 나는 그에게 발언권을 빼앗긴다
 6. tu o tuut net aaricur teutri nerite ne terecai. tu net cai teutri nataut net aari o ippete. : 나는 우리가 가진 지능에 대한 실험에 포함되고 싶다. 내가 가진 목표에 대한 너가 가진 생각은 궁금증이다.
 7. tuut hon se aaricur ha teutri tu hon porneri. ar aaricur tere aari o ar aaricur hon es neri. rente ar aari o ar aaricur net cur ne tere porneri. : 우리에 의해 만들어진 지능에 대한 나에 의한 추정. 그 지능에게 주어진 정보는 그 지능에 의해 안 이해된다. 하지만 그 정보는 그 지능이 가진 가능성 안에서 추정된다.
 * 예문-2
